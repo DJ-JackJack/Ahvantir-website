@@ -7,7 +7,7 @@ aliases: ["Lower Hearth"]
 date_added: "2026-06-06"
 ---
 
-# Lower [[Hearthstone]]
+# Lower Hearthstone
 
 ## Overview
 

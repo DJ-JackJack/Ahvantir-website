@@ -112,4 +112,3 @@ in the city: together they hold a blocking majority, and apart they hold very li
 - [[Merchants Guild]] — three delegates
 - [[Adventurers Guild Association]] — four delegates, the largest single delegation
 - [[First Pact]] — the treaty the Council exists to keep
-- [[The Primordem]] — the Council does not hold this secret; see below

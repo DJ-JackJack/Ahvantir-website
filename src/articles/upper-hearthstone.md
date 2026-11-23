@@ -7,7 +7,7 @@ aliases: ["Upper Hearth"]
 date_added: "2026-06-06"
 ---
 
-# Upper [[Hearthstone]]
+# Upper Hearthstone
 
 ## Overview
 

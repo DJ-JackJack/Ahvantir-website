@@ -19,7 +19,7 @@ The Crownforged of [[Aru'Mas]]
 
 House Cryxis is the newest of the seven noble houses of Aru’Mas, raised to nobility not by ancestry but by sacrifice. Their dragonborn founders were heroes of the [[Shattered Strand]], a once-prosperous peninsula consumed in a spiritual calamity. While other houses trace their lineages to the companions of [[Marduk Sunspear]], Cryxis earned its station through valor and loss, having given up land, kin, and glory to save the city from being swallowed by the [[Faded Veil]].
 
-Today, House Cryxis stands as a house of builders, tacticians, and survivors. They embrace pragmatism, innovation, and civic utility, often clashing with older houses bound by tradition. Their base of operations lies in Lower [[Hearthstone]], where they coordinate city improvement projects and sponsor arcane-industrial research.
+Today, House Cryxis stands as a house of builders, tacticians, and survivors. They embrace pragmatism, innovation, and civic utility, often clashing with older houses bound by tradition. Their base of operations lies in [[Lower Hearthstone]], where they coordinate city improvement projects and sponsor arcane-industrial research.
 
 ## Political Role
 

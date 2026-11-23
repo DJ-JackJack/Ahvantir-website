@@ -31,7 +31,7 @@ Their longstanding ties to both the Order of Wisdom and Order of Harmony grant t
 
 Among the people of Aru’Mas, House Athram is widely respected for its consistency and restraint. While they do not inspire the same fiery devotion as Dale or the glamour of Ninetti, they are seen as trustworthy stewards of public welfare.
 
-Their libraries and legal halls in Upper [[Hearthstone]] are frequently visited by both aspiring scholars and those seeking ancestral records. While not flashy or flamboyant, Athram-sponsored events are meticulously planned and often tied to seasonal observances or religious milestones.
+Their libraries and legal halls in [[Upper Hearthstone]] are frequently visited by both aspiring scholars and those seeking ancestral records. While not flashy or flamboyant, Athram-sponsored events are meticulously planned and often tied to seasonal observances or religious milestones.
 
 ## Cultural Traditions
 

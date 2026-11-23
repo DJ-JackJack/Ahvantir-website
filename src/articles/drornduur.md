@@ -19,6 +19,12 @@ Their dynasty endured for roughly two and a half centuries, from approximately -
 
 When [[Marduk Sunspear]] and his exiled followers first arrived on Ahvantir's shores, weary and desperate, the Drorn'Duur met them with open arms. They offered food, shelter, and guidance through the treacherous channels of spirit diplomacy. They asked for nothing in return but peace.
 
+## The Hunters on the Cliffs
+
+Throughout those centuries the Drorn'Duur did not hold the [[Fend and the Fendfolk|Fend]] alone. The [[A'Khan'Divvi]], a winged people who nested along the cliffs of the [[Mountain Wall]], hunted the same land from above. Drorn'Duur history holds that they attacked unprovoked, and that they considered it their right to take beings who could not follow them into the air.
+
+The two peoples came into conflict many times before the settlers arrived. The Drorn'Duur were a largely timid and peaceful people and posed the hunters little danger, so the fighting was one-sided and it was the Drorn'Duur who absorbed it. The A'Khan'Divvi were destroyed by Marduk's forces early in the Landing War, and what the Drorn'Duur remembered of them became the only substantial account of them anyone kept. That account has been silenced along with everything else the Drorn'Duur knew.
+
 ## The Betrayal of [[Marduk Sunspear]]
 
 What happened next is a wound carved into the soul of the Drorn'Duur — a wound the surface world has long since chosen to forget. For reasons debated among the few scholars who know of them at all — be it ambition, paranoia, or the influence of darker forces — Marduk Sunspear turned on his hosts. The settlers launched a sudden, brutal assault on the Drorn'Duur during the [[Founding of Aru'Mas#Historical Background and the Journey of Marduk Sunspear|Days of Encroachment]] (-16 to -13 MC). Their aboveground sanctuaries were razed, their spirit-temples defiled, and entire clans eradicated. Some say Marduk feared their deep connection to Ahvantir and sought to secure dominion over the land without their interference. Others whisper of bargains with rival spirits or powers from beyond the veil of the known planes.
@@ -71,6 +77,7 @@ Only the stone remembers — and it does not speak easily.
 
 ## Connections
 - Territory: [[Fend and the Fendfolk]] — the Fend was the Drorn'Duur's surface domain; the Fendfolk occupy it today without knowledge of its original stewards
+- Old enemy: [[A'Khan'Divvi]] — the winged hunters of the cliffs, who preyed on the Drorn'Duur for centuries and whose only substantial record is Drorn'Duur testimony
 - Conflict: [[Founding of Aru'Mas]] — Marduk Sunspear's betrayal during the Days of Encroachment
 - War: [[The Primordem]] — Drorn'Duur fought alongside the spirit coalition in the Landing War
 - Treaty that excluded them: [[First Pact]]

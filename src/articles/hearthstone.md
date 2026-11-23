@@ -1,11 +1,15 @@
 ---
 title: "Hearthstone"
+description: "Hearthstone is the collective and older name for the pair of districts now called [[Upper Hearthstone]] and [[Lower Hearthstone]]. They have been separate districts since the [[The Spillway|Spillway]]'s expansion physically divided the original, and the city still uses the single name for the area the two of them make up. What follows is the older combined account of the district; the current detail for each half is in its own article."
 category: locations
 tags: [district, aru-mas]
 date_added: "2026-06-06"
 ---
 
 # Hearthstone
+
+The two halves are documented separately, and those articles carry the current detail:
+[[Upper Hearthstone]] and [[Lower Hearthstone]].
 
 Hearthstone is a lively residential district that embodies the industrious and hopeful spirit of Aru’Mas. Divided into two distinct sections—Upper Hearth and Lower Hearth—by the nearby Spillway, Hearthstone is home to a predominantly middle-class population. Its residents include skilled laborers, artisans, and their families, who have created a tightly knit community despite the challenges of being near the city’s more impoverished areas. Hearthstone serves as a metaphorical and literal bridge between the hardships of [[The Spillway|the Spillway]] and the opportunities of more prosperous districts like [[Temple Way]] and [[Spireview]].
 

@@ -1,6 +1,6 @@
 ---
 title: "History of Ahvantir"
-description: "A comprehensive historical record of Ahvantir from mythic prehistory through the present day (439 MC). This article presents the full historical record as known to the DM, including information suppressed from public knowledge. Where the official narrative diverges from documented truth, both are noted."
+description: "A record of Ahvantir from mythic prehistory through the present day (439 MC): the Divine War, the Drorn'Duur era, the Landing War, the First Pact and the centuries of the city that followed. Where the official narrative and the documented record diverge, both are noted."
 category: history
 tags: [history, timeline, meta, landing-war, first-pact, drorn-duur, marduk-sunspear]
 aliases: ["Ahvantir History", "Timeline of Ahvantir"]
@@ -34,6 +34,8 @@ Their dynasty lasted approximately two and a half centuries. They were a subterr
 
 They did not merely coexist with Ahvantir's spirits. They were woven into its spiritual infrastructure.
 
+They did not hold the Fend alone. The [[A'Khan'Divvi]] — a winged people who nested along the cliffs of the [[Mountain Wall]] — hunted the same land from the air across the same centuries, and the two peoples came into conflict many times. The Drorn'Duur were the ones who absorbed it. Everything known about the A'Khan'Divvi reaches us through Drorn'Duur testimony, because the A'Khan'Divvi kept no record of their own.
+
 When [[Marduk Sunspear]] and his fleet arrived on the southeastern shore, weary and desperate after forty-nine years in the Astral Sea, the Drorn'Duur met them with open arms. They offered food, shelter, and guidance through the complexities of spirit diplomacy, asking for nothing in return but peace.
 
 Marduk named the island **Fyrsteheim**. It is the name the city has used ever since — in its charters, its histories, its common speech — and the only one for the island that appears in any surviving record. The Drorn'Duur had lived there two and a half centuries before his fleet came over the horizon. What they called it is not written down anywhere the city kept.
@@ -48,9 +50,6 @@ Marduk Sunspear was not a conqueror who chose Ahvantir. He was a refugee fleet c
 
 > **Official History**
 > The official record presents Marduk as a visionary explorer drawn to Ahvantir by legend, who approached the land's spirits with humility and won their respect through diplomatic genius. The Drorn'Duur are not mentioned. The official history treats Ahvantir as untamed wilderness at the time of settlement.
-> **True History**
-> Marduk's fleet experienced forty-nine years of travel by his home planet's orbital record. During that time, his people felt the constant sensations of hunger and thirst without the biological need to eat or drink — a form of psychological starvation sustained across five decades. The fleet grew from roughly 680 able-bodied adults at Ahvantir's shore (a military tally; the true total population was likely higher) to 1,486 adults by the Year 0 census, through births, additional refugees encountered during travel, and the widespread use of resurrection magic during the Landing War.
-> When the Drorn'Duur welcomed Marduk's people, they welcomed a population that had been psychologically starving for fifty years. Marduk's subsequent betrayal — a sudden, brutal assault on Drorn'Duur settlements during the Days of Encroachment — likely reflected a calculation: that a people who understood Ahvantir's spiritual landscape better than he did represented an unacceptable risk to his claim on this land. By approximately -15 MC, the Drorn'Duur's above-ground civilization had been destroyed. Their spirit-temples were defiled. Their clans were eradicated or scattered. The survivors attempted to reclaim their settlements and failed.
 
 The desecration of Drorn'Duur spirit-temples did not go unnoticed. The native spirits of the archipelago had standing pacts with the Drorn'Duur — obligations that the defilement of those temples activated. Drorn'Duur survivors who had not yet withdrawn underground allied with the spirit coalition. Their knowledge of the land's geography, their legitimate grievance, and the formal breach of ancient agreements gave the spirit response both cause and structure.
 
@@ -65,6 +64,8 @@ The Landing War had begun.
 The Landing War was not a simple confrontation between settlers and spirits. It was a thirteen-year conflict between Marduk's settler coalition and an alliance of native spirits and Drorn'Duur survivors, fought across Fyrsteheim and into the Fend. The settler forces held together through a combination of [[Adobban Demoranza|Adobban Demoranza's]] divine magic — which gave mortal fighters a chance against opponents that functioned like forces of nature — and the widespread use of resurrection magic that prevented their numbers from declining despite significant casualties.
 
 Marduk's stated objective, never recorded in the official histories, was expansion beyond the [[Mountain Wall]] — the ring of impassable mountains and barrier reefs that encircles the archipelago's inner islands. Access to the interior was the thing he had fought toward for thirteen years and could not let go of. The war's moral complexity on the settler side was compounded by this drive: settlers fighting for survival in a conflict their leader's actions had caused, for a homeland that their leader also wanted to treat as a staging ground for further expansion.
+
+Early in the war, Marduk's forces destroyed the [[A'Khan'Divvi]]. The winged hunters had preyed on the Fend and its Drorn'Duur inhabitants for centuries without ever meeting an enemy that fought back, and their small numbers and inexperience of organised warfare left them no answer. A few scattered tribes escaped high into the mountains. No surviving account records why Marduk moved against them, and because they kept no writing and built nothing permanent, nothing of theirs remains to say.
 
 ### Named Events of the Landing War
 
@@ -95,12 +96,6 @@ The First Pact was the treaty that ended the Landing War. It established Aru'Mas
 The Pact mandated that access to the interior of the archipelago must be granted but also restricted and protected. The Spiritsway Passage was built as the physical expression of that mandate: a portal, not a gate, erected at the northern edge of what would become Stonegate. The city of Aru'Mas grew around it as a strategic and treaty obligation — concentrating the Crown's forces at the point it was most obligated to defend. Breach of the Pact's terms carried documented consequences that the city's leadership took seriously enough to build an entire governance structure around preventing.
 
 The first true census, taken at Year 0, recorded 1,486 adult citizens — nearly double the military tally from the fleet's arrival, reflecting births during the war years and the sustained use of resurrection magic.
-
-> **The Suppressed Terms**
-> The official history records the First Pact as a generous and honorable agreement. Two of its terms are not publicly known:
-> 1. **The Primordem sealing** — the twelve spirits sealed beneath Ahvantir as a prerequisite to the treaty. Their existence is known only to the ruling council of Aru'Mas.
-> 2. **The erasure of He Who Was Forgotten** — the removal of the spirit general's name from all records, written into the Pact as a condition. Whether this was demanded by Marduk's side, agreed to by the spirit delegation, or some combination of both has never been documented. He Who Was Forgotten was not directly involved in the negotiations. The extent of what he knew before stepping willingly into the seal is unclear.
-> The Drorn'Duur were not party to the negotiations. The peace made at Year 0 did not acknowledge them, restore their land, or recognize what had been done to them.
 
 [[Adobban Demoranza]]'s vision of the Pathite Pantheon had come during the war years, providing the settlers with a divine framework that both sustained their fighting capacity and planted the seeds of the Church's post-war structure. The [[The Church of the Threefold Path|Church of the Threefold Path]] was formally established in the years following Year 0, giving institutional form to what had been a battlefield faith.
 
@@ -149,6 +144,7 @@ The city faced no greater test between the Landing War and the present than the 
 ## Connections
 - [[Marduk Sunspear]] — founder; true origins in the Astral Sea
 - [[Drorn'Duur]] — the civilization present before the settlers; fought in the Landing War
+- [[A'Khan'Divvi]] — winged hunters of the cliffs; preyed on the Fend before the settlers and were destroyed early in the Landing War
 - [[The Primordem]] — condensed from the Landing War's emotional residue
 - [[First Pact]] — the treaty that ended the Landing War and founded the city
 - [[Founding of Aru'Mas]] — official public account of the founding era

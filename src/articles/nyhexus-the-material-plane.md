@@ -2,7 +2,7 @@
 title: "Nyhexus (The Material Plane)"
 category: cosmology
 tags: [plane, cosmology, material-plane, nyhexus, convergence, spirits]
-aliases: ["Material Plane", "the Material Plane", "Nyhexus", "the planet"]
+aliases: ["Material Plane", "the Material Plane", "Nyhexus", "Nyhexus (The Material Plane)", "the planet"]
 date_added: "2026-06-15"
 ---
 

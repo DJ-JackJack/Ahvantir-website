@@ -24,6 +24,8 @@ The Fend is not a gap through the Wall. It is a gap in the Wall's seaward defenc
 
 The [[Fend and the Fendfolk|Fendfolk]] who farm it today have no idea that their home was once the territory of the [[Drorn'Duur]], the ancient dwarven civilization that predated Aru'Mas by centuries and whose stone-priests maintained deep relationships with Ahvantir's native spirits.
 
+The Drorn'Duur were not the Wall's only former tenants. The [[A'Khan'Divvi]] nested along its cliffs above the Fend and hunted the land below, until Marduk's forces destroyed them early in the Landing War. They built nothing, so the cliffs show no sign that anyone was ever there.
+
 ---
 
 ## Spiritual Significance
@@ -58,12 +60,15 @@ The interior of Ahvantir beyond the Mountain Wall is largely unmapped from the A
 
 The Drorn'Duur, who once moved freely through the Wall and into the deep caverns beneath the archipelago, knew the interior in ways no surface-dweller currently does. Their underground civilization still exists, somewhere beneath the mountains.
 
+The scattered tribes of the [[A'Khan'Divvi]] who survived the Landing War fled high into the mountains rather than through them. Their descendants are known as the **A'Khan'Chkoi**, the *Hunters of the Tall Stones*.
+
 ---
 
 ## Connections
 - [[Spiritsway Passage]] — the only known safe crossing; a portal, not a physical gate
 - [[Fend and the Fendfolk]] — the archipelago's only landable shoreline; granted to Aru'Mas at the end of the Landing War; former Drorn'Duur territory
 - [[Drorn'Duur]] — the civilization that once knew the Wall and the interior most intimately
+- [[A'Khan'Divvi]] — nested along the Wall's cliffs above the Fend; the surviving tribes fled into the mountains as the A'Khan'Chkoi
 - [[First Pact]] — the treaty that governs mortal access through the Mountain Wall
 - [[Marduk Sunspear]] — his desire to cross the Wall drove much of the Landing War's trajectory
 - [[History of Ahvantir]] — full context for the Wall's role in the founding era

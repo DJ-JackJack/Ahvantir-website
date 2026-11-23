@@ -73,7 +73,7 @@ The Primordem are **entirely distinct** from the [[Primordial Lords Overview|Pri
 | 1 | [[He Who Was Forgotten]] | Leader; defeated [[Marduk Sunspear]] in honorable combat |
 | 2 | [[He Who Ceases Words]] | |
 | 3 | [[He Who Hardens the Heart]] | |
-| 4 | [[He Who Watches]] | First seal encountered in play; carries the seal chamber poem |
+| 4 | [[He Who Watches]] | Carries the seal chamber poem |
 | 5 | [[He Who Festers]] | |
 | 6 | [[He Who Breaks the Walls]] | |
 | 7 | [[He Who Burns]] | |

@@ -65,6 +65,14 @@ Yan Bo Tog’s dual nature as both a benevolent guardian and a destructive force
 - In another tale, a fisherman who was consistently greedy and dismissive of rituals found himself caught in a sudden whirlpool while returning from a bountiful but selfish catch. As the fisherman struggled, he saw the luminous form of Yan Bo Tog beneath the swirling waters, watching with cold, unblinking eyes. Only when the fisherman threw his entire catch back into the sea, offering a desperate prayer for forgiveness, did the whirlpool subside.
 - The fisherman survived but was haunted by dreams of Yan Bo Tog’s stern gaze, becoming a devoted follower of the harbor’s rituals from that day forward.
 
+## Divvi-Mun Atum
+
+The [[A'Khan'Divvi]], the winged hunters destroyed early in the [[History of Ahvantir#The Landing War (-13 to 0 MC)|Landing War]], held pacts with a few spirits of the air and the Hunt whom they treated as ancestor deities. Chief among them was [[Divvi-Mun Atum]], a great heron spirit whose name renders roughly as *Most High, Fisher King*, and who was said to bear a deep animosity toward Yan Bo Tog. The rivalry is ancient, one-sided and has no recorded beginning.
+
+What the Warden of the Harbor made of it, if anything, is not recorded, and may not be knowable. Yan Bo Tog rarely speaks, and the words are few and strained when they come; most of what the harbor receives arrives as rain, waves and storm rather than as speech. What Yan Bo Tog knows or does not know about almost anything is uncertain by nature.
+
+The people who told the story are gone, and almost nothing of what they believed is known in Aru'Mas today.
+
 ---
 
 ---

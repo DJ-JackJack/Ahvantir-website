@@ -1,6 +1,6 @@
 ---
 title: "He Who Watches"
-description: "Fourth of the eleven [[The Primordem|Primordem]]. Sealed 4 of 11 during the First Pact. The first seal the players encountered. He embodies the paranoia that turns neighbors into threats and allies into suspects. His aura strengthens with each sibling freed — if all eleven walk the isles together, the effect would blanket every spirit pact and old alliance in the archipelago."
+description: "Fourth of the eleven [[The Primordem|Primordem]]. Sealed 4 of 11 during the First Pact. He embodies the paranoia that turns neighbors into threats and allies into suspects. His aura strengthens with each sibling freed — if all eleven walk the isles together, the effect would blanket every spirit pact and old alliance in the archipelago."
 category: cosmology
 tags: [spirit, primordem]
 date_added: "2026-06-06"
@@ -28,7 +28,7 @@ He does not whisper suspicion. He does not plant specific doubts. He only watche
 
 ## Seal Chamber
 
-The first seal encountered by the players. The chamber's golem guard is stone and mute — the muteness intentional, in keeping with the naming mechanic that governs all Primordem containment.
+The chamber's golem guard is stone and mute — the muteness intentional, in keeping with the naming mechanic that governs all Primordem containment.
 
 A speaking glyph is set into the chamber wall, activated once per approach. It plays the following poem in a voice that sounds like the original Pact Scholars, preserved across centuries:
 
