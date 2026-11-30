@@ -1,6 +1,6 @@
 ---
 title: "Nodd the Monarch of Dreams"
-description: "Nodd is a spirit — specifically a [[Loci]] of extraordinary scale, and the Warden-sovereign of the [[The Dreaming|Dreaming]]. They are not a deity. Their power rivals that of some deities, and their ability to empower the Chosen functions in ways that superficially resemble divine clerichood, but the mechanisms are fundamentally different. Nodd does not require worship to exist or grow in power. They are the Dreaming given sovereign will."
+description: "Nodd is a spirit — specifically a [[Loci|Locus]] of extraordinary scale, and the Warden-sovereign of the [[The Dreaming|Dreaming]]. They are not a deity. Their power rivals that of some deities, and their ability to empower the Chosen functions in ways that superficially resemble divine clerichood, but the mechanisms are fundamentally different. Nodd does not require worship to exist or grow in power. They are the Dreaming given sovereign will."
 category: cosmology
 tags: [spirit, loci, warden, dreaming, deity-comparable]
 aliases: ["Monarch of Dreams", "the Monarch of Dreams"]
@@ -11,7 +11,7 @@ date_added: "2026-06-06"
 
 Nodd, the Monarch of Dreams, is the Warden-sovereign of the [[The Dreaming|Dreaming]] — a spirit of extraordinary power whose domain is not a territory within Ahvantir but a plane unto itself. As the Dreaming is shaped by the collective subconscious of all who have ever slept beneath Ahvantir's skies, Nodd is, in a meaningful sense, the spiritual embodiment of that accumulated inner life: every dream, aspiration, fear, and unresolved desire that has ever passed through a sleeping mind.
 
-In this regard Nodd is most precisely understood as a [[Loci]] — a spirit born not from a creature but from a place, gaining sentience and agency from the accumulated significance of what that place holds. The Dreaming is simply a Loci on a scale that has no parallel elsewhere in Ahvantir's spiritual catalogue. And as the Warden of that domain, Nodd's sovereignty over it is total.
+In this regard Nodd is most precisely understood as a [[Loci|Locus]] — a spirit born not from a creature but from a place, gaining sentience and agency from the accumulated significance of what that place holds. The Dreaming is simply a Locus on a scale that has no parallel elsewhere in Ahvantir's spiritual catalogue. And as the Warden of that domain, Nodd's sovereignty over it is total.
 
 Their power is comparable to that of a deity, and this comparison is made openly by theologians, dreamwalkers, and spirit-scholars alike. The ability to empower chosen mortals — granting abilities drawn from the Dreaming in ways that function much as divine power flows from a god to their clerics — makes the comparison easy to reach and difficult to dismiss. The distinction that matters is not one of scale but of origin and mechanism: Nodd does not require worship to persist. They were not called into being by devotion, and their continued existence does not depend on it. They are revered, widely, but that reverence follows from what they are rather than constituting it.
 
@@ -81,7 +81,7 @@ Dreamwalkers speak of a mythical library deep in the Dreaming said to contain ev
 
 ## Interactions with Other Spirits
 
-Most spirits regard Nodd with a form of respect particular to scale — the acknowledgment one gives something that is simply operating at a different order of magnitude. Some envy their power and influence. Spirits of chaos or darkness — such as The Dyri or Kuku-Lo — seek to corrupt or exploit the Dreaming, though none have succeeded. Within the Dreaming, Nodd's sovereignty is effectively absolute.
+Most spirits regard Nodd with a form of respect particular to scale — the acknowledgment one gives something that is simply operating at a different order of magnitude. Some envy their power and influence. Spirits of chaos or darkness — such as [[Dyri Spirits|The Dyri]] or [[Kuku-Lo of the many Faces|Kuku-Lo]] — seek to corrupt or exploit the Dreaming, though none have succeeded. Within the Dreaming, Nodd's sovereignty is effectively absolute.
 
 Nodd's relationship with the [[Pathite Pantheon]] is distant but amicable. The Pathite deities recognise that Nodd is not subject to the same mechanics as they are, and Nodd has no interest in their politics.
 

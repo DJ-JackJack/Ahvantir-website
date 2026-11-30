@@ -2,6 +2,7 @@
 title: "Heir Apparent"
 category: characters
 tags: [npc, royal-family]
+aliases: ["Kaelen Ilderas", "Crown Prince Kaelen", "Crown Prince Kaelen Ilderas", "Kaelen"]
 date_added: "2026-06-06"
 ---
 
@@ -23,7 +24,7 @@ Kaelen is both a charismatic leader and a controversial figure, admired for his 
 
 Kaelen’s upbringing was defined by rigorous military training and a strong emphasis on leadership. From a young age, he was trained not only in combat and tactics but also in the principles of governance and diplomacy. As the crown prince, he was prepared to take on the mantle of leadership, with a focus on expanding Aru’Mas’ influence beyond its current boundaries.
 
-Kaelen’s early accomplishments included leading successful military campaigns to secure Aru’Mas’ borders against rogue spirits and bandit factions. He quickly gained a reputation as a fearless warrior, often fighting on the front lines alongside his soldiers. His victories earned him both the loyalty of the [[The Sunspear Legion]] and the respect of the city’s inhabitants, solidifying his status as the future king.
+Kaelen’s early accomplishments included leading successful military campaigns to secure Aru’Mas’ borders against rogue spirits and bandit factions. He quickly gained a reputation as a fearless warrior, often fighting on the front lines alongside his soldiers. His victories earned him both the loyalty of the [[The Sunspear Legion|Sunspear Legion]] and the respect of the city’s inhabitants, solidifying his status as the future king.
 
 Despite his martial prowess and strategic acumen, Kaelen’s rise has not been without challenges. His focus on military dominance and expansion has often clashed with the more spiritually oriented policies of [[The Church of the Threefold Path|the Church of the Threefold Path]], particularly those advocated by [[High Priest Alabaster Sayn]]. Kaelen’s ambition to push beyond the limits set by the Old Pacts has made him a polarizing figure, seen by some as the strong leader Aru’Mas needs and by others as a potential threat to its spiritual harmony.
 

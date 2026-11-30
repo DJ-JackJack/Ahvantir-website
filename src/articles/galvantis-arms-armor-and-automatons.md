@@ -9,6 +9,8 @@ date_added: "2026-06-06"
 
 Galvantis Arms, Armor, and Automatons stands as a technological and cultural marvel in [[Aru'Mas]], embodying both innovation and tradition. Situated in the industrial heart of the city, the foundry is a towering structure of blackened steel and glowing forges, a constant hum of machinery echoing through its halls. Its Warforged staff are both its creators and its caretakers, seamlessly blending mechanical precision with artisanal craftsmanship.
 
+**A note on the words**, since the foundry deals in both and the difference is often misread. *Automaton* covers any mechanical being capable of moving and interacting with the world under its own power. *Warforged* are a type of intelligent automaton. These are not competing categories: every warforged is an automaton, and what separates a warforged from the golems and bespoke constructs Galvantis sells is intelligence, not kind.
+
 ## Key Features and Contributions
 
 - Specialization in Arms and Armor Galvantis produces weapons and armor of unparalleled quality, often integrating unique alloys and magical enhancements. Their work is sought after not only by the city’s military and the [[Order of Valor]] but also by adventurers, nobles, and collectors from across the realms. The foundry’s reputation for durability and reliability has cemented its place as a cornerstone of Aru'Mas’s defense industry.

@@ -21,22 +21,22 @@ The Order of Wisdom functions as the educational and archival branch of the Chur
 
 The Order of Wisdom has a structured hierarchy, designed to ensure that knowledge is both protected and shared responsibly.
 
-## 1. High Oracle
+### 1. High Oracle
 
 - The High Oracle is the leader of the Order, overseeing its mission and upholding the teachings of Orenn. This figure represents the Order on the Council of Aru’Mas and is responsible for guiding the Order’s direction and protecting its values.
 - Responsibilities: The High Oracle sets policies, consults with other branches of the Church, and provides guidance on important spiritual and ethical matters within the city. They also appoint and advise senior members within the Order, ensuring that its goals align with Orenn’s teachings.
 
-## 2. Loremasters
+### 2. Loremasters
 
 - Loremasters are senior members who act as custodians of knowledge and oversee the Order’s libraries and archives. They manage apprenticeships, mentor new members, and serve as the primary educators within the Order.
 - Responsibilities: Loremasters oversee preservation efforts, conduct advanced research, and lead important ceremonies within the Order. They are often consulted on matters of lore and history, and many serve as personal advisors to influential figures in the city.
 
-## 3. Seekers
+### 3. Seekers
 
 - Seekers are scholars and researchers dedicated to gathering and preserving knowledge. They work directly within the archives, conduct research, transcribe ancient texts, and assist Loremasters with teaching and guidance. They are also responsible for maintaining historical records and updating the archives.
 - Responsibilities: Seekers manage daily operations within libraries and archives, lead study groups, and conduct independent research on subjects pertinent to the Order. Seekers are considered full members of the Order and are respected for their commitment to learning and preservation.
 
-## 4. Lay Scholars
+### 4. Lay Scholars
 
 - Lay Scholars are entry-level members or volunteers who assist with various tasks within the Order. They perform transcription, copy manuscripts, and handle general upkeep within the Order’s facilities. Lay Scholars often aspire to become Seekers, as the Order offers training and opportunities for advancement.
 - Responsibilities: Lay Scholars perform clerical tasks, assist Seekers and Loremasters, and aid in organizing and cataloging records. Their work provides essential support to the Order’s daily functions, and many Lay Scholars transition into the role of Seeker with time and dedication.

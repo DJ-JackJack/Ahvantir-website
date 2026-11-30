@@ -54,7 +54,7 @@ Other Temples: Space in Temple Way is contested, and disputes often arise with n
 
 The Nobility: The Order’s popularity among the poor makes nobles uneasy, and some view the Chalice as a destabilizing political force.
 
-Criminal Gangs: Groups such as the [[Iron Boots]] and Dragon’s Claws regularly clash with the Order. To the gangs, the Chalice is both a hated enemy and a mark of honor to stand against.
+Criminal Gangs: Groups such as the [[Iron Boots]] and [[Dragon's Claws]] regularly clash with the Order. To the gangs, the Chalice is both a hated enemy and a mark of honor to stand against.
 
 ## Founder: Sir Ardan Marric
 
@@ -67,9 +67,6 @@ Legacy: Marric purchased the hall that became the Platinum Chalice’s temple an
 ## Prospects
 
 The Order of the Platinum Chalice remains small but influential, particularly in districts underserved by civic authority. Their willingness to confront both gangs and corruption has won them admiration among common folk and suspicion among elites. Should their numbers continue to grow, the Chalice could become a decisive force in the civic and spiritual life of Aru’Mas, challenging the monopoly of Pathite Orders. 
-
-- Type: Religious, Holy Order
-- Location: [[Temple Way]]
 
 ---
 

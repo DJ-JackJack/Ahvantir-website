@@ -46,17 +46,17 @@ The Order of the Keystone is led by Archdruid Elarion Vale, a veteran druid know
 
 The Spiritsway Passage is protected by multiple layers of arcane wards and spiritual blessings, each designed to secure the passage against potential threats from either side of the boundary.
 
-## 1. The Binding Ward
+### 1. The Binding Ward
 
 - The Binding Ward is the primary protective enchantment surrounding the Spiritsway Passage. It is woven directly into the stone structure, making it resistant to magical tampering and physical assault. This ward anchors the spiritual energies of Ahvantir, preventing them from overwhelming the passage or breaching its defenses.
 - The Wardweavers of the Order regularly conduct rituals to reinforce the Binding Ward, ensuring that its energy remains intact and potent. The ward is particularly effective against hostile spirits and disruptive magic, dispersing threats before they can affect the passage itself.
 
-## 2. The Veil of Concordance
+### 2. The Veil of Concordance
 
 - The Veil of Concordance establishes a spiritual boundary between the city and Ahvantir, harmonizing the energies on both sides and reducing the risk of spiritual agitation. This ward is maintained through the Ritual of Concordance, a monthly ceremony led by the Order of the Keystone.
 - The Veil acts as a filtering mechanism, repelling entities that do not align with the Old Pacts. Spirits that attempt to breach the passage without sanction are either turned away or weakened by the Veil’s influence, maintaining the balance of the boundary.
 
-## 3. The Blessing of the Trium
+### 3. The Blessing of the Trium
 
 - The Blessing of the Trium is a sacred enchantment granted by [[The Church of the Threefold Path|the Church of the Threefold Path]], imbuing the passage with the guiding virtues of harmony, wisdom, and valor. The blessing serves as both a spiritual alignment and a protective force, ensuring that the passage remains a place of balance and unity rather than conflict.
 - The blessing is linked to the keystone sigil, acting as a conduit for spiritual energy that sustains the overall protection of the passage. Members of the [[Order of Harmony]] from the church often participate in the rituals that maintain the blessing, strengthening the connection between the passage and the spiritual principles of Aru’Mas.
@@ -66,7 +66,7 @@ The Spiritsway Passage is protected by multiple layers of arcane wards and spiri
 ## Connections
 - [[Mountain Wall]] — the geographical barrier the Spiritsway is the only known safe crossing through
 - [[First Pact]] — the treaty that mandated the Passage's construction and governs its use
-- [[Order of the Keystone]] — the mage order responsible for its maintenance and operation
+- [[Order of the Keystone]] — the druid order responsible for its maintenance and operation
 - [[Stonegate]] — the district that grew around the Passage as the city's treaty obligation
 - [[History of Ahvantir]] — full context for the Passage's founding and purpose
 

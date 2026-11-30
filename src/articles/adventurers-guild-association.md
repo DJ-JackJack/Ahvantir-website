@@ -29,12 +29,12 @@ The Adventurers Guild Association serves multiple purposes:
 
 ## The Association Houses
 
-Each district in Aru'Mas features an Association House, tailored to the needs of its community. These Houses function as both administrative centers and social hubs for adventurers.
+Most districts in Aru'Mas feature an Association House, tailored to the needs of its community. These Houses function as both administrative centers and social hubs for adventurers.
 
 - [[Driftmoor Haven]] Association House: The largest and most prominent of the AGA Houses, located near the bustling docks and Far Farewell Market. It handles the bulk of the city's contracts and serves as the primary point of contact for new adventurers. Known for its lively atmosphere, the Driftmoor Haven House includes a spacious tavern where adventurers gather to share stories and network.
 - [[Luminous Reach]] Association House: Catering to elite adventurers and high-profile clients, this House offers exclusive contracts and high-quality resources. Its facilities include private meeting rooms for confidential negotiations.
 - [[The Spillway]] Association House: Despite limited resources, this House serves a critical role in providing opportunities for less experienced adventurers. It frequently collaborates with the [[Order of Harmony]] to address local issues and improve conditions in the district.
-- Aurora Song Association House: Known for its creative and eccentric adventurers, this House often handles unique contracts, such as entertainment security or artifact appraisals.
+- [[Aurora Song District|Aurora Song]] Association House: Known for its creative and eccentric adventurers, this House often handles unique contracts, such as entertainment security or artifact appraisals.
 - [[Stonegate]] Association House: A smaller but well-respected location, focusing on wilderness survival and exploration contracts due to its proximity to the [[Spiritsway Passage]] and the mountains.
 - [[Hearthstone]] Association House: Located in [[Upper Hearthstone]], this House serves as a training ground for adventurers specializing in urban security and civil defense. Its proximity to the city's wealthier districts means it frequently receives contracts for noble protection and high-risk investigations.
 - [[Spireview]] Association House: Positioned in the heart of Spireview, this House is known for its focus on research-based and arcane-related adventuring jobs. It collaborates with [[Arrandak Academy]], providing adventurers with access to scholars, magical experiments, and specialized missions involving lost artifacts or magical anomalies.

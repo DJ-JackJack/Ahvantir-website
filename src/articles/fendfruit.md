@@ -7,7 +7,7 @@ date_added: "2026-06-06"
 
 # Fendfruit
 
-The Fendfruit is one of [[Aru'Mas]]'s most iconic exports, valued for its striking appearance, rich flavor, and the unique ecosystem in which it thrives. Grown exclusively in the Fends, the sprawling farmlands outside the city’s western walls, Fendfruit has become synonymous with the resourcefulness and harmony of the Fendfolk. Beyond its culinary delights, the Fendfruit tangles serve as a critical economic and cultural cornerstone for the region.
+The Fendfruit is one of [[Aru'Mas]]'s most iconic exports, valued for its striking appearance, rich flavor, and the unique ecosystem in which it thrives. Grown exclusively in the Fend, the sprawling farmlands outside the city’s western walls, Fendfruit has become synonymous with the resourcefulness and harmony of the Fendfolk. Beyond its culinary delights, the Fendfruit tangles serve as a critical economic and cultural cornerstone for the region.
 
 ## Physical Characteristics
 
@@ -16,7 +16,7 @@ The Fendfruit is one of [[Aru'Mas]]'s most iconic exports, valued for its striki
 - Leaf Crown: At the top of the fruit is a star-shaped cluster of green leaves, adding to its aesthetic appeal.
 - Flavor Profile: The juicy flesh of the fruit is both tart and citrusy, often compared to a mix of lime and pomegranate.
 
-## Cultivation in the Fends
+## Cultivation in the Fend
 
 ## The Tangles
 

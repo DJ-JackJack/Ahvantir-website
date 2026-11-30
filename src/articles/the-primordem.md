@@ -1,6 +1,6 @@
 ---
 title: "The Primordem"
-description: "Twelve spirits sealed during the First Pact. Absolute separationists who believe coexistence between spirits and mortals is a fundamental error. Their existence is known only to the ruling council of Aru'Mas."
+description: "Twelve spirits sealed during the First Pact. Absolute separationists who believe coexistence between spirits and mortals is a fundamental error. Their existence is known only to three people: the Monarch, the Arbiter, and the Grand Speaker."
 category: factions
 tags: [primordem, spirits, cosmology, faction]
 aliases: ["Primordem"]

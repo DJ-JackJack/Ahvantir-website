@@ -24,9 +24,9 @@ Asgoraviel’s entry into Ahvantir tore through the spiritual fabric of the arch
 
 ## The Conflict
 
-Asgoraviel’s war on Aru’Mas was swift and brutal. His celestial legions, formed from corrupted spirits and mortals coerced into his service, assaulted the city’s defenses relentlessly. His forces wielded divine magic twisted into instruments of tyranny, striking fear into the hearts of even the bravest defenders.
+Asgoraviel’s war on Aru’Mas was long and brutal. His celestial legions, formed from corrupted spirits and mortals coerced into his service, assaulted the city’s defenses relentlessly. His forces wielded divine magic twisted into instruments of tyranny, striking fear into the hearts of even the bravest defenders.
 
-The conflict reached its peak when a coalition of [[The Sunspear Legion]]naires, [[Runeguard]], and a group of legendary adventurers confronted Asgoraviel directly. Though his power was overwhelming, the adventurers exploited his arrogance and managed to trap him within a cavern deep beneath the city, sealing him away with powerful wards.
+The conflict reached its peak when a coalition of [[The Sunspear Legion|Legionnaires]], [[Runeguard]], and a group of legendary adventurers confronted Asgoraviel directly. Though his power was overwhelming, the adventurers exploited his arrogance and managed to trap him within a cavern deep beneath the city, sealing him away with powerful wards.
 
 ## Asgoraviel’s Imprisonment
 
@@ -34,7 +34,7 @@ The conflict reached its peak when a coalition of [[The Sunspear Legion]]naires,
 
 The cavern where Asgoraviel is imprisoned lies beneath the [[Heartspire]], hidden behind layers of magical barriers and physical fortifications. Known as the Cavern of Chains, it is an imposing, otherworldly space suffused with oppressive energy.
 
-- The Seal: Asgoraviel is bound by runic chains crafted from [[Runic Steel]], etched with wards designed by the [[Order of Wisdom]] and reinforced by celestial magic. The chains pulse faintly, glowing brighter whenever the Archangel attempts to resist his bonds.
+- The Seal: Asgoraviel is bound by runic chains crafted from [[Rune Steel]], etched with wards designed by the [[Order of Wisdom]] and reinforced by celestial magic. The chains pulse faintly, glowing brighter whenever the Archangel attempts to resist his bonds.
 - The Cage: Surrounding him is a gilded cage of magical origin, designed to suppress his divine aura and prevent him from influencing the outside world. The cage is guarded by elite members of the Runeguard, who rotate shifts to ensure constant vigilance.
 
 ## The Role of the Order of Wisdom
@@ -77,15 +77,15 @@ The continued presence of Asgoraviel beneath the city is a point of contention f
 
 Despite being bound, Asgoraviel’s reputation as a fearsome being persists, and tales of his abilities are passed down with reverence and fear.
 
-## 1. Judgment’s Flame
+### 1. Judgment’s Flame
 
 Asgoraviel’s sword, Judgment’s Flame, is said to burn with divine fire that purifies as much as it destroys. It is rumored to still exist within his cage, a symbol of his relentless authority.
 
-## 2. Command of Celestial Legions
+### 2. Command of Celestial Legions
 
 Before his fall, Asgoraviel commanded vast legions of celestial beings. Though these legions have been scattered, his whispers are said to call to the remnants, tempting them to join him once again.
 
-## 3. Aura of Subjugation
+### 3. Aura of Subjugation
 
 Asgoraviel’s presence compels obedience and submission, a power so strong that even the most resolute individuals struggle to resist his influence when standing in his presence.
 

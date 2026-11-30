@@ -75,7 +75,7 @@ The calendar's solar structure provides the backbone for agricultural cycles, le
 | **Toris** | 43 days, matching a long month | Labour and growth |
 | **Keltas** | 66 days | Dreams, prophecy and death |
 
-Because the three cycles share no common factor smaller than their product, the moons return to the same phases together only once every 11,352 days — close to twenty-nine and a half years.
+Because the shortest span that is a whole number of all three cycles is 11,352 days, the moons return to the same phases together only once in a little over twenty-nine years.
 
 ## The Suns
 

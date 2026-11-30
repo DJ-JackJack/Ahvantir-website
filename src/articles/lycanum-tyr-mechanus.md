@@ -20,7 +20,7 @@ His form does not change. He is not a deity who shifts his appearance for contex
 
 ## The Plane of Mechanus
 
-Lycanum does not reside in [[The Ranjergon]] and does not reside in the mortal world. He operates from Mechanus — an infinite clockwork plane of perfect order, where the machinery of fate is not metaphor but literal architecture. Mechanus is composed of interlocking cogs, gears, and mechanisms of incomprehensible scale, each one turning in precise relation to every other. It is not hostile to visitors, but it is entirely indifferent to them. Its logic admits no accidents.
+Lycanum does not reside in [[The Ranjergon]] and does not reside in the mortal world. He operates from [[Mechanus]] — an infinite clockwork plane of perfect order, where the machinery of fate is not metaphor but literal architecture. Mechanus is composed of interlocking cogs, gears, and mechanisms of incomprehensible scale, each one turning in precise relation to every other. It is not hostile to visitors, but it is entirely indifferent to them. Its logic admits no accidents.
 
 Most planar scholars understand Mechanus as both Lycanum's domain and his working environment — the structure through which the machinery of fate moves and is maintained.
 

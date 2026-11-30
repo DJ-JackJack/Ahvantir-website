@@ -94,7 +94,7 @@ political shape:
 | Crown and Scepter together | 6 | No | Yes |
 
 Two consequences follow, and both are understood by everyone who has ever sat in the chamber. First, **no
-measure passes without at least two votes from the People**, because the remaining six delegates cannot
+measure passes without at least three votes from the People**, because the remaining six delegates cannot
 reach nine between them. Second, **the People cannot pass anything alone either**, because seven is not
 nine. Every consequential act of government in Aru'Mas is therefore a coalition between the People and at
 least one of the older bodies.

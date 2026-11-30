@@ -16,7 +16,7 @@ The Usurper Detection and Response System is a critical element of [[Aru'Mas]]'s
 The detection system is powered by an intricate network of magical sensors collectively known as the Arcane Resonance Array. These sensors are strategically embedded throughout the city, often disguised within architectural features such as streetlamps, statues, or decorative runes on walls.
 
 - Functionality: The array is attuned to the unique energy signatures of extraplanar entities. Usurpers emit a distinct type of magical resonance, which the sensors detect as soon as it begins to manifest.
-- Signal Processing: Once a signal is detected, it is relayed to a central control hub located in the [[Runeguard]] Command Center in [[Spireview]]. Advanced magical algorithms analyze the signal to determine its source, strength, and potential threat level.
+- Signal Processing: Once a signal is detected, it is relayed to a central control hub located in the [[Runeguard]] Citadel in the [[Heartspire]]. Advanced magical algorithms analyze the signal to determine its source, strength, and potential threat level.
 
 ## The Leyline Amplifier Network
 

@@ -7,7 +7,7 @@ date_added: "2026-06-06"
 
 # Creeping Green
 
-The Creeping Green is a radical and secretive criminal faction in [[Ragmarket]] that blends eco-terrorism with the drug trade. Unlike other gangs that focus purely on wealth and power, the Creeping Green operates under the belief that civilization has gone too far, poisoning the land and weakening the connection between the people of Aru’Mas and the [[Spirits of Ahvantir]] . They seek to reverse technological progress and sever the astral pathways that allow outsiders to reach Ahvantir, using guerrilla warfare, alchemical sabotage, and the spread of hallucinogenic drugs to manipulate and recruit new members.
+The Creeping Green is a radical and secretive criminal faction in [[Ragmarket]] that blends eco-terrorism with the drug trade. Unlike other gangs that focus purely on wealth and power, the Creeping Green operates under the belief that civilization has gone too far, poisoning the land and weakening the connection between the people of Aru’Mas and the [[Spirits of Ahvantir]]. They seek to reverse technological progress and sever the astral pathways that allow outsiders to reach Ahvantir, using guerrilla warfare, alchemical sabotage, and the spread of hallucinogenic drugs to manipulate and recruit new members.
 
 ## Operations and Criminal Activities
 
@@ -23,28 +23,28 @@ The Creeping Green’s illicit activities are deeply tied to their radical ideol
 
 - Initiation Ritual: Known as the Rite of Rebirth, the initiation process involves consuming an alchemical concoction that either grants the initiate heightened resilience and a deeper connection to nature or destroys their mind and body. Those who survive are then required to commit an act of sabotage against a technological or industrial target before being fully accepted into the gang.
 - Leadership Structure:
-- Verdant Father (or Mother) – The enigmatic and revered leader of the gang, rumored to have undergone numerous alchemical transformations, no longer fully human.
-- Thorned Elders – The highest-ranking members, often former alchemists or druids who have dedicated their lives to the gang’s cause.
-- Vines – Mid-tier commanders who oversee different cells and direct sabotage efforts.
-- Sprouts – Regular members who carry out the gang’s orders, from drug distribution to ecological sabotage.
-- Seedlings – New recruits who have survived the Rite of Rebirth but have yet to prove their worth.
+  - Verdant Father (or Mother) – The enigmatic and revered leader of the gang, rumored to have undergone numerous alchemical transformations, no longer fully human.
+  - Thorned Elders – The highest-ranking members, often former alchemists or druids who have dedicated their lives to the gang’s cause.
+  - Vines – Mid-tier commanders who oversee different cells and direct sabotage efforts.
+  - Sprouts – Regular members who carry out the gang’s orders, from drug distribution to ecological sabotage.
+  - Seedlings – New recruits who have survived the Rite of Rebirth but have yet to prove their worth.
 
 ## Relationships with Other Gangs
 
 The Creeping Green’s radical philosophy puts them at odds with nearly every other gang in Ragmarket:
 
-- Dragon’s Claws: The two factions are bitter enemies, constantly clashing over the trade of rare alchemical reagents. The Claws see the Creeping Green as a destabilizing force that threatens their business, while the Green considers them nothing more than parasites feeding on civilization’s decay.
-- [[All Are One]] : While the two groups share an interest in mind-altering substances, the Creeping Green sees All Are One’s forced indoctrination as abhorrent. There have been reports of clashes between the two gangs when the Green attempted to ‘liberate’ those under [[The Haze|the Haze]]’s influence.
-- [[Iron Boots]] : The paramilitary enforcers view the Creeping Green as a direct threat to stability. The gang, in turn, has placed the Iron Boots on their list of ‘tools of oppression’ that must be eradicated.
+- [[Dragon's Claws]]: The two factions are bitter enemies, constantly clashing over the trade of rare alchemical reagents. The Claws see the Creeping Green as a destabilizing force that threatens their business, while the Green considers them nothing more than parasites feeding on civilization’s decay.
+- [[All Are One]]: While the two groups share an interest in mind-altering substances, the Creeping Green sees All Are One’s forced indoctrination as abhorrent. There have been reports of clashes between the two gangs when the Green attempted to ‘liberate’ those under [[The Haze|the Haze]]’s influence.
+- [[Iron Boots]]: The paramilitary enforcers view the Creeping Green as a direct threat to stability. The gang, in turn, has placed the Iron Boots on their list of ‘tools of oppression’ that must be eradicated.
 
 ## Influence in Aru’Mas Beyond Ragmarket
 
 The Creeping Green has managed to expand its influence beyond Ragmarket, particularly in districts where their ideology finds fertile ground:
 
 - [[Temple Way]] – The gang has infiltrated certain fringe religious sects, spreading their beliefs under the guise of spiritual awakening. Some rogue priests and mystics secretly support their cause, using sacred spaces as hidden meeting points.
-- Spillway – Due to its impoverished state and lack of oversight, this district serves as a key recruitment ground. The Green provides food, shelter, and their version of ‘enlightenment’ to desperate individuals in exchange for loyalty.
+- [[The Spillway|Spillway]] – Due to its impoverished state and lack of oversight, this district serves as a key recruitment ground. The Green provides food, shelter, and their version of ‘enlightenment’ to desperate individuals in exchange for loyalty.
 - [[Aurora Song District]] – The gang has taken root among countercultural artists and alchemists who reject traditional authority. Through street performances and coded messages, they spread their message to those disillusioned with modern society.
-- [[Stonegate]] – The gang operates clandestinely in this district due to its proximity to the [[Spiritsway Passage]] , believing it to be a sacred site that must be protected from technological encroachment.
+- [[Stonegate]] – The gang operates clandestinely in this district due to its proximity to the [[Spiritsway Passage]], believing it to be a sacred site that must be protected from technological encroachment.
 
 ## Conclusion
 

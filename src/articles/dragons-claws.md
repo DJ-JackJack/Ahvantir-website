@@ -7,7 +7,7 @@ date_added: "2026-06-06"
 
 # Dragon's Claws
 
-The Dragon’s Claws are the most structured and disciplined criminal organization within [[Ragmarket]] , operating under a strict code of loyalty, hierarchy, and honor. Their leadership arrived in Aru’Mas from distant lands, bringing with them a centuries-old tradition of organized crime. Unlike the other gangs, who thrive on chaos or ideological fervor, the Dragon’s Claws cultivate an image of control and refinement, ensuring that their criminal empire remains stable, profitable, and respected.
+The Dragon’s Claws are the most structured and disciplined criminal organization within [[Ragmarket]], operating under a strict code of loyalty, hierarchy, and honor. Their leadership arrived in Aru’Mas from distant lands, bringing with them a centuries-old tradition of organized crime. Unlike the other gangs, who thrive on chaos or ideological fervor, the Dragon’s Claws cultivate an image of control and refinement, ensuring that their criminal empire remains stable, profitable, and respected.
 
 ## Operations and Criminal Activities
 
@@ -22,23 +22,23 @@ The Dragon’s Claws maintain a diverse portfolio of illicit activities, which t
 ## Initiation and Leadership Structure
 
 - Initiation Ritual: To join the Dragon’s Claws, a recruit must endure a rigorous threefold test:
-- The Trial of Loyalty – Committing a crime on behalf of the gang, often a theft or sabotage mission.
-- The Trial of Discipline – Withstanding a test of endurance and pain, proving their control over fear and weakness.
-- The Trial of Purpose – Demonstrating their personal skillset in a way that benefits the gang, be it through combat, strategy, trade, or espionage.
+  - The Trial of Loyalty – Committing a crime on behalf of the gang, often a theft or sabotage mission.
+  - The Trial of Discipline – Withstanding a test of endurance and pain, proving their control over fear and weakness.
+  - The Trial of Purpose – Demonstrating their personal skillset in a way that benefits the gang, be it through combat, strategy, trade, or espionage.
 - Leadership Structure:
-- First Fang – The mysterious and revered leader of the Dragon’s Claws, whose identity remains known only to the inner circle.
-- Five Fangs – Trusted lieutenants who oversee the different branches of the gang’s operations: Trade, Security, Enforcement, Information, and Assassinations.
-- Claws – Mid-level officers who manage local operations and ensure discipline among the ranks.
-- Talons – Experienced enforcers and specialists tasked with executing the gang’s will.
-- Hatchlings – New recruits undergoing training and probation before becoming full-fledged members.
+  - First Fang – The mysterious and revered leader of the Dragon’s Claws, whose identity remains known only to the inner circle.
+  - Five Fangs – Trusted lieutenants who oversee the different branches of the gang’s operations: Trade, Security, Enforcement, Information, and Assassinations.
+  - Claws – Mid-level officers who manage local operations and ensure discipline among the ranks.
+  - Talons – Experienced enforcers and specialists tasked with executing the gang’s will.
+  - Hatchlings – New recruits undergoing training and probation before becoming full-fledged members.
 
 ## Relationships with Other Gangs
 
 Despite their disciplined nature, the Dragon’s Claws must contend with the chaotic world of Ragmarket’s gang wars:
 
-- [[Creeping Green]] : The Claws view the eco-terrorist gang as an unpredictable nuisance, a radical force that threatens their lucrative trade. The two factions clash frequently over alchemical resources, as the Claws profit from selling rare reagents that the Creeping Green seeks to eradicate.
-- [[All Are One]] : The Claws despise All Are One’s cult-like ideology and their aggressive recruitment tactics. They have placed a standing bounty on known Whisperers and Guides of the cult, treating them as a corruption that must be purged from Ragmarket.
-- [[Iron Boots]] : While tensions exist, the Dragon’s Claws maintain an uneasy alliance with the Iron Boots. They respect the paramilitary gang’s role as an enforcer of order within Ragmarket, often hiring their services for security or mercenary work.
+- [[Creeping Green]]: The Claws view the eco-terrorist gang as an unpredictable nuisance, a radical force that threatens their lucrative trade. The two factions clash frequently over alchemical resources, as the Claws profit from selling rare reagents that the Creeping Green seeks to eradicate.
+- [[All Are One]]: The Claws despise All Are One’s cult-like ideology and their aggressive recruitment tactics. They have placed a standing bounty on known Whisperers and Guides of the cult, treating them as a corruption that must be purged from Ragmarket.
+- [[Iron Boots]]: While tensions exist, the Dragon’s Claws maintain an uneasy alliance with the Iron Boots. They respect the paramilitary gang’s role as an enforcer of order within Ragmarket, often hiring their services for security or mercenary work.
 
 ## Influence in Aru’Mas Beyond Ragmarket
 

@@ -29,15 +29,15 @@ Elira’s spectral form is both haunting and sorrowful, a figure whose presence 
 
 Elira’s spirit exists as a reminder of the collective responsibility of the Fendfolk and as a curse upon those who fail to uphold the principles of mutual aid.
 
-## 1. A Curse on the Selfish
+### 1. A Curse on the Selfish
 
 Elira is most active near those who hoard resources or fail to help their neighbors in times of need. Farmers who withhold food or water during a drought may find their fields inexplicably blighted, their stores spoiled, or their livestock dead without apparent cause. These events are seen as direct punishments from Widow Elira, who seeks to teach the selfish the pain of deprivation.
 
-## 2. A Mourning Presence
+### 2. A Mourning Presence
 
 In contrast, Elira is a quieter, mournful presence near families who are genuinely struggling. Her wailing can be heard near homes or fields where despair has taken hold, as if she is mourning for those who suffer as she once did. While unsettling, her presence in these instances is often seen as a warning to the wider community to step in and offer aid.
 
-## 3. A Test of Generosity
+### 3. A Test of Generosity
 
 Legends tell of instances where Elira has appeared to travelers in the form of a gaunt woman asking for food or water. Those who share what little they have are spared her curse and may even find their fortunes improved, while those who turn her away invite disaster upon themselves and their households.
 

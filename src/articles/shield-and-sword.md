@@ -7,7 +7,7 @@ date_added: "2026-06-06"
 
 # Shield and Sword
 
-The Shield and the Sword are the third and fourth ships of the [[Starleaper Fleet]], designed as a matching pair of heavily armed and magically fortified vessels. They are the fleet’s stalwart defenders, tasked with ensuring the safety of the other ships, particularly the [[Sunspear]] and the Goliath. In times of crisis, these vessels are the first line of defense, and their crews are renowned for their unmatched loyalty and courage.
+The Shield and the Sword are the third and fourth ships of the [[Starleaper Fleet]], designed as a matching pair of heavily armed and magically fortified vessels. They are the fleet’s stalwart defenders, tasked with ensuring the safety of the other ships, particularly the [[Sunspear]] and the [[Goliath]]. In times of crisis, these vessels are the first line of defense, and their crews are renowned for their unmatched loyalty and courage.
 
 Despite their symbolic names, both the Shield and the Sword are highly offensive in their design, equipped with state-of-the-art weaponry and manned by the fleet’s most skilled and dedicated personnel. Their missions are often dangerous, and their willingness to sacrifice themselves if necessary has earned them a place of reverence in Aru’Mas and among the Fleet’s allies.
 
@@ -26,7 +26,7 @@ Both ships are equipped with formidable armaments, designed to protect the fleet
 
 - Magical Ballistae: Each ship is armed with several magically enhanced ballistae capable of firing bolts that explode upon impact, releasing bursts of flame, electricity, or frost to disable enemies.
 - Arcane Turrets: Rotating magical turrets provide continuous firepower, launching concentrated energy blasts that can disrupt magical shields or damage large astral creatures.
-- Runic Reinforcements: Their hulls are reinforced with layers of [[Runic Steel]], making them highly resistant to both physical and magical attacks.
+- Runic Reinforcements: Their hulls are reinforced with layers of [[Rune Steel]], making them highly resistant to both physical and magical attacks.
 - Defensive Wards: A network of enchantments creates an energy barrier around each ship, capable of absorbing powerful magical or kinetic impacts.
 
 ## Complementary Coordination
@@ -35,18 +35,18 @@ The Shield and the Sword are often deployed in tandem, with the Shield focusing 
 
 ## Primary Roles and Missions
 
-## 1. Fleet Defense
+### 1. Fleet Defense
 
 The Shield and the Sword are tasked with defending the other ships of the Starleaper Fleet, particularly:
 
 - The Sunspear: As the royal family’s personal vessel, the Sunspear often finds itself at the center of dangerous diplomatic or exploratory missions. The Shield and the Sword act as its guardians, ensuring its safe passage through hostile territories.
 - The Goliath: When laden with refugees from endangered worlds, the Goliath becomes a prime target for aggressors. The Shield and the Sword provide an escort, using their formidable weaponry to deter or eliminate any pursuing threats.
 
-## 2. Offensive Operations
+### 2. Offensive Operations
 
 In situations where a direct threat to the fleet must be eliminated, the Shield and the Sword take on an aggressive role. They are deployed to engage and neutralize enemy forces, whether in the Astral Sea or within hostile territories. Their weaponry and enchantments are specifically designed to overwhelm and disable even the most dangerous foes.
 
-## 3. Sacrificial Guardianship
+### 3. Sacrificial Guardianship
 
 Perhaps the most solemn role of these ships is their willingness to sacrifice themselves to protect their charge vessels. This grim obligation is reserved for the direst of circumstances, where the survival of the Sunspear, the Goliath, or other critical ships outweighs their own preservation. Both the Shield and the Sword are equipped with self-destruct mechanisms designed to unleash devastating energy bursts, ensuring that their sacrifice leaves nothing to threaten the fleet.
 

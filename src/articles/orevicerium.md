@@ -15,7 +15,7 @@ It is also, in the hand and on the anvil, a metal. The fragments behave like one
 
 Orevicerium takes a smith's work. It can be shaped, panelled, joined and fitted the way any fine metal can, and whatever else it may be, that is what anyone handling it is handling.
 
-What makes it extraordinary is not difficulty but supply. [[Runic Steel]] — the metal Aru'Mas builds its constructs, its wards and its chains from — is rare but renewing: it forms over centuries where the ley lines converge, and the land has gone on making it. Orevicerium does not form at all. No process anywhere in the world produces it, and none ever will again. Every piece that exists was struck loose in a single event, and the total only ever decreases.
+What makes it extraordinary is not difficulty but supply. [[Rune Steel]] — the metal Aru'Mas builds its constructs, its wards and its chains from — is rare but renewing: it forms over centuries where the ley lines converge, and the land has gone on making it. Orevicerium does not form at all. No process anywhere in the world produces it, and none ever will again. Every piece that exists was struck loose in a single event, and the total only ever decreases.
 
 ## What the Fragments Retain
 
@@ -37,15 +37,23 @@ The [[Fend and the Fendfolk|Fend]] is known to hold Orevicerium. [[Charles]] rec
 
 ## Supply and Possession
 
-No record states how much Orevicerium exists, who holds it, or what it is worth. There is no established market, no named dealer and no quoted price, and the question appears never to have been pressed in any surviving account.
+No record states how much Orevicerium exists or who holds it, and there is no established market and no named dealer. There is a price. **On a market that understands what the material is, Orevicerium runs upwards of 4,200 gold pieces per pound.**
+
+The qualifier is the whole of it. That figure is what the metal fetches from a buyer who knows what they are being offered, and most buyers do not. A fragment can pass through hands that price it as a curiosity or as scrap, and the gap between those two valuations is the entire reason the trade in it is quiet.
 
 What is structurally certain is that the supply cannot grow. Anyone who wants Orevicerium has two options: find a fragment nobody has found yet, or take one from someone who already has. There is no third route, and there will never be a mine, a foundry or a substitute. This gives any known quantity of worked Orevicerium a value with nothing to do with what it has been made into.
+
+The seven [[Charles|Archangels]] are the sharpest case of that. Each is a walking quantity of the material at a price most of the world cannot name, and the danger to them turns on two things being known together: **that they are made of Orevicerium, and what Orevicerium is.** Either fact alone is inert. Anyone holding both could come after them for the metal, and nothing in the record says who holds both.
 
 ## The Archangels
 
 No other worked use of Orevicerium appears anywhere in the record, though the material's standing as a rare metal implies it has been worked before in small quantities. The one substantial use known is the seven [[Charles|Archangels of Charles]].
 
-Charles, an angel of a dead god, built their bodies out of what Orevicerium he could obtain and filled the gaps with what this world had to offer, spending years on each. Together the seven are the largest known concentration of the material anywhere. They are also the only concentration whose location anyone knows, and the man who could reliably find more is dead.
+Charles, an angel of a dead god, built their bodies out of what Orevicerium he could obtain and filled the gaps with what this world had to offer, spending years on each. He began the first in **361 MC** and finished the seventh in **426 MC**: sixty-five unbroken years of work, one body at a time. Together the seven are the largest known concentration of the material anywhere. They are also the only concentration whose location anyone knows, and the man who could reliably find more is dead.
+
+**Why he chose it.** Charles came across Orevicerium during the thirty-four years he spent travelling before he built anything, and was taken with its properties immediately. What he wanted it for was not its hardness or its rarity. He judged it the right thing to **hide and to harbour** the last of his god's life, and he was carrying a piece of that god in his own soul at the time. He had no idea how to do it, and did not work it out until he met Hershellman years later.
+
+That judgement was made by an angel about a material whose nature scholars have never settled, and it lands squarely inside the argument above. Charles did not treat the fragments as residue. He treated them as something capable of holding a god.
 
 ## The Divinity Conflict
 
@@ -57,7 +65,7 @@ The Divinity Conflict itself — the event during which these fragments were sca
 - [[Imwei, the Green Mother]] — whose act created the Gate the fragments were torn from
 - [[Charles]] — the only recorded worker of Orevicerium, and the builder of the Archangels
 - [[Fend and the Fendfolk]] — the one region known to hold it
-- [[Runic Steel]] — the renewing metal Aru'Mas builds with instead
+- [[Rune Steel]] — the renewing metal Aru'Mas builds with instead
 
 ---
 

@@ -50,7 +50,7 @@ Some humans originate from worlds where nature itself is an omnipresent force, r
 Humans' adaptability allows them to excel in nearly every walk of life within the city. From noble houses to the bustling markets, from scholarly institutions to criminal syndicates, their influence is pervasive. Some key areas where human influence is most felt include:
 
 - Politics and Trade: Humans are well-represented within the [[Merchants Guild|Merchants' Guild]] and among noble houses, their varied backgrounds making them adept at negotiation and diplomacy.
-- Magic and Innovation: Human inventors and arcane scholars have been among the foremost contributors to Aru’Mas’s technological and magical advancements, including the development of the Tetherjump network.
+- Magic and Innovation: Human inventors and arcane scholars have been among the foremost contributors to Aru’Mas’s technological and magical advancements, including the development of the [[Tetherjumps|Tetherjump]] network.
 - Martial Excellence: The diverse combat traditions humans bring have enriched the city’s military and gladiatorial culture, leading to innovative new fighting styles and weapon techniques.
 - Cultural Exchange: The festivals, foods, and philosophies humans bring from their myriad homeworlds have made Aru’Mas one of the most culturally rich cities in the known multiverse.
 

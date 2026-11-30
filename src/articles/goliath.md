@@ -19,7 +19,7 @@ The Goliath’s massive size dwarfs the other ships in the Fleet, allowing it to
 
 The Goliath is outfitted with state-of-the-art defensive measures, making it the most resilient ship in the Fleet:
 
-- Reinforced Hull: Crafted from [[Runic Steel]] and enchanted with layers of protective wards, the hull can withstand astral storms, hostile attacks, and even direct impacts from celestial debris.
+- Reinforced Hull: Crafted from [[Rune Steel]] and enchanted with layers of protective wards, the hull can withstand astral storms, hostile attacks, and even direct impacts from celestial debris.
 - Barrier Shields: The ship’s magical barrier can repel energy-based and physical assaults, ensuring the safety of its crew and passengers.
 - Arcane Turrets: While not primarily a combat vessel, the Goliath is equipped with defensive turrets capable of firing bursts of concentrated magical energy to deter attackers or clear obstacles in its path.
 
@@ -33,7 +33,7 @@ In addition to its cargo holds, the Goliath features specialized living quarters
 
 ## Primary Roles and Missions
 
-## 1. Cargo Transport
+### 1. Cargo Transport
 
 The Goliath is the backbone of the Starleaper Fleet’s trade operations, hauling goods between Aru’Mas and its multiversal allies. Its immense capacity allows it to carry a wide variety of items, including:
 
@@ -41,7 +41,7 @@ The Goliath is the backbone of the Starleaper Fleet’s trade operations, haulin
 - Cultural Artifacts: Unique crafts and goods from distant worlds, enriching the city’s markets and museums.
 - Humanitarian Supplies: Food, medicine, and tools for communities in need, often delivered to allies or struggling worlds.
 
-## 2. Refugee Evacuation
+### 2. Refugee Evacuation
 
 Perhaps the Goliath’s most noble role is its use as a lifeboat for endangered populations. When a world faces destruction—whether from natural disaster, war, or planar collapse—the Goliath is dispatched to evacuate as many people as possible. The ship’s immense capacity and robust defenses make it ideal for navigating hostile environments and providing sanctuary to those in need.
 

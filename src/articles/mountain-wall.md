@@ -66,6 +66,7 @@ The scattered tribes of the [[A'Khan'Divvi]] who survived the Landing War fled h
 
 ## Connections
 - [[Spiritsway Passage]] — the only known safe crossing; a portal, not a physical gate
+- [[Cascades]] — the falls stand against the Wall's westernmost arm, a week west of Aru'Mas along the curving coast
 - [[Fend and the Fendfolk]] — the archipelago's only landable shoreline; granted to Aru'Mas at the end of the Landing War; former Drorn'Duur territory
 - [[Drorn'Duur]] — the civilization that once knew the Wall and the interior most intimately
 - [[A'Khan'Divvi]] — nested along the Wall's cliffs above the Fend; the surviving tribes fled into the mountains as the A'Khan'Chkoi

@@ -7,7 +7,7 @@ date_added: "2026-06-06"
 
 # Xethodes: Natural Healing in Ahvantir
 
-Xethodes are an enigmatic form of microscopic spirit that permeates every living ecosystem within Ahvantir. These minuscule entities are responsible for the realm’s remarkably accelerated healing process, enabling living beings to recover from most non-lethal wounds within a single night. Though widely acknowledged as the cause of this phenomenon, the precise nature of Xethodes remains a subject of ongoing study and debate among scholars, healers, and spirit binders.
+Xethodes are an enigmatic form of microscopic spirit that permeates every living ecosystem within Ahvantir. These minuscule entities are responsible for the realm’s remarkably accelerated healing process, enabling living beings to recover from most non-lethal wounds within a single night. Though widely acknowledged as the cause of this phenomenon, the precise nature of Xethodes remains a subject of ongoing study and debate among scholars, healers, and spirit-binders.
 
 ## Healing Properties
 
@@ -25,13 +25,13 @@ There is no consensus on the origin of Xethodes, but several theories persist am
 - Spiritual Ecology Hypothesis: Some spirit scholars believe that Xethodes are a natural part of Ahvantir’s ecosystem, forming a symbiotic relationship with living organisms in a manner similar to bacteria or fungi. According to this view, their presence is a fundamental aspect of life on the archipelago.
 - Ancient Pact Theory: Given Ahvantir’s long history of spiritual agreements, certain researchers suspect that Xethodes were the result of an ancient pact between early settlers and a powerful spirit or group of spirits, designed to ensure the survival of the people in this isolated land.
 - Residual Aether Theory: Arcane theorists posit that Xethodes are the remnants of an ancient magical catastrophe, lingering fragments of an old enchantment that inadvertently granted accelerated healing to all living creatures.
-- Manifestations of the [[Vast Green]]: Some spirit binders argue that Xethodes originate from the Vast Green, Ahvantir’s counterpart to the Material Plane. If true, this would suggest that they are not merely spirits, but emissaries of the Green itself, influencing the mortal world in ways not yet fully understood.
+- Manifestations of the [[Vast Green]]: Some spirit-binders argue that Xethodes originate from the Vast Green, Ahvantir’s counterpart to the Material Plane. If true, this would suggest that they are not merely spirits, but emissaries of the Green itself, influencing the mortal world in ways not yet fully understood.
 
 ## Interaction with Magic and Healing Arts
 
 Despite their passive healing effects, Xethodes do not interfere with conventional magical or alchemical healing techniques. However, certain phenomena indicate that their influence can be augmented or disrupted under specific conditions:
 
-- Spirit Binders and Xethodes: Some advanced spirit binders have reported limited success in influencing Xethodes, either by directing their efforts toward specific injuries or temporarily enhancing their restorative capabilities. However, no known method allows full control over them.
+- Spirit-Binders and Xethodes: Some advanced spirit-binders have reported limited success in influencing Xethodes, either by directing their efforts toward specific injuries or temporarily enhancing their restorative capabilities. However, no known method allows full control over them.
 - Healing Magic Compatibility: Healing spells, potions, and rituals function as expected in Ahvantir, often working in tandem with Xethodes to provide even faster recovery.
 - Suppression Fields: Rare arcane effects have been observed to suppress Xethodic activity, causing wounds to heal at a normal rate. Some believe this phenomenon occurs in regions where spiritual imbalances exist.
 

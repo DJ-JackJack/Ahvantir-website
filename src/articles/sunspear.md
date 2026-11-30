@@ -36,17 +36,17 @@ The interior of the Sunspear is luxurious but practical, reflecting its dual pur
 
 ## Primary Roles and Missions
 
-## 1. Diplomatic Vessel
+### 1. Diplomatic Vessel
 
 The Sunspear’s primary function is to serve as the royal family’s personal ship during diplomatic missions across the multiverse. Its speed allows it to bypass potential dangers, ensuring the safety of its esteemed passengers while providing a striking first impression to potential allies and trading partners.
 
 The ship is often used in situations requiring discretion and urgency, such as delicate negotiations or the establishment of relations with newly discovered worlds.
 
-## 2. Scouting and Reconnaissance
+### 2. Scouting and Reconnaissance
 
 Despite its royal connections, the Sunspear is not merely a showpiece. Its speed and maneuverability make it an ideal choice for scouting missions to uncharted realms. These missions are fraught with danger, requiring the ship to navigate volatile planar phenomena and potential threats. The Sunspear is often deployed ahead of the larger ships in the fleet to gather intelligence on the conditions and dangers of a new world.
 
-## 3. Emergency Evacuation
+### 3. Emergency Evacuation
 
 A lesser-known but critical role of the Sunspear is its status as a lifeline for the royal family in the event of a crisis. Rumors abound that the palace in Aru’Mas houses a hidden teleportation circle keyed directly to the Sunspear. This powerful contingency measure ensures that the royal family can escape immediately to the safety of the ship should the city fall under siege or be otherwise compromised.
 
@@ -58,7 +58,7 @@ The Sunspear’s high-profile role and association with the Ilderas family have 
 
 - The Uncatchable Ship: Tales of the Sunspear’s speed claim that it has never been caught or overtaken in pursuit, earning it a reputation as an uncatchable phantom among planar pirates and astral predators.
 - The Royal Escape Plan: Many believe that the rumored teleportation circle connects to a hidden sanctuary world known only to the Ilderas family, ensuring their safety in the event of a catastrophe.
-- The Whispering Figurehead: The ship’s figurehead, a gleaming spear-shaped ornament crafted from [[Runic Steel]], is said to whisper warnings of impending danger to the crew, further enhancing the Sunspear’s mystique.
+- The Whispering Figurehead: The ship’s figurehead, a gleaming spear-shaped ornament crafted from [[Rune Steel]], is said to whisper warnings of impending danger to the crew, further enhancing the Sunspear’s mystique.
 
 ## Cultural and Strategic Importance
 

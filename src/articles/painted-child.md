@@ -27,15 +27,15 @@ The Painted Child’s spirit lingers in the Temple District, a silent and ethere
 
 The Painted Child does not speak or directly interact with the living, but their actions and presence convey a deep sense of longing and a desire to remind others of the beauty and fragility of life.
 
-## 1. A Beacon of Reflection
+### 1. A Beacon of Reflection
 
 The Painted Child’s art reflects the emotions of those who witness it. A grieving individual may see comforting images of hope or unity, while someone burdened with guilt might see scenes of sorrow or regret. The art is deeply personal, providing a fleeting moment of introspection.
 
-## 2. Guardian of the Overlooked
+### 2. Guardian of the Overlooked
 
 Though they do not actively intervene, the Painted Child seems drawn to those who are struggling or overlooked, particularly other children. Their silent presence often inspires acts of kindness from bystanders, who feel an inexplicable urge to help the vulnerable in their midst.
 
-## 3. A Reminder of Neglect
+### 3. A Reminder of Neglect
 
 The Painted Child also serves as a cautionary figure. Merchants, priests, and travelers who ignore the needy too often may find ghostly paintings appearing on their walls, depicting the faces of those they have wronged. These images fade only after the individual takes meaningful steps to aid those in need.
 

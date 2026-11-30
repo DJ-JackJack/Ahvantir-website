@@ -9,7 +9,7 @@ date_added: "2026-06-06"
 
 Kristoff Valkyr, known as "The King of Rags," is a shadowy and commanding figure in the criminal underworld of Aru’Mas, holding unparalleled sway over [[Ragmarket]]. His influence stretches across the city's hidden corridors and its most dangerous district, where his network of enforcers and intermediaries ensures his dominance. Despite his Oni heritage, Kristoff’s mastery of disguise allows him to pass as a tall, slender tiefling, a form he uses to navigate both the criminal and social spheres of Aru’Mas.
 
-Kristoff originates from a world consumed by demonic hordes, where his power was eclipsed by far greater threats. His escape aboard the astral vessel *Goliath* marked the beginning of his transformation. In Aru’Mas, he leveraged his cunning and monstrous strength to carve out a place among the city’s criminals, rapidly rising to the top of Ragmarket’s volatile ecosystem.
+Kristoff originates from a world consumed by demonic hordes, where his power was eclipsed by far greater threats. His escape aboard the astral vessel *[[Goliath]]* marked the beginning of his transformation. In Aru’Mas, he leveraged his cunning and monstrous strength to carve out a place among the city’s criminals, rapidly rising to the top of Ragmarket’s volatile ecosystem.
 
 ## Criminal Operations
 
@@ -25,7 +25,7 @@ Kristoff’s empire spans a variety of illicit activities, and his title as "The
 
 Ragmarket is Kristoff’s dominion, a chaotic district of shifting alliances and hidden dangers. While he holds no official title, his control is undeniable. Kristoff maintains a delicate balance among Ragmarket’s major gangs:
 
-- Dragon’s Claws: He provides intelligence and occasional assistance to this honor-driven syndicate, keeping their ambitions in check while using them to enforce his will.
+- [[Dragon's Claws]]: He provides intelligence and occasional assistance to this honor-driven syndicate, keeping their ambitions in check while using them to enforce his will.
 - [[Creeping Green]]: Though their eco-terrorist agenda runs counter to his interests, Kristoff trades in rare alchemical supplies they require, using their operations as a convenient distraction for his rivals.
 - [[All Are One]]: Kristoff views the cult as a volatile and useful asset. He occasionally allows their drug, Haze, to flow into specific areas of Ragmarket to destabilize potential threats to his control.
 - [[Iron Boots]]: He hires this paramilitary gang to enforce his rule when subtlety fails, ensuring Ragmarket never descends into unchecked chaos.

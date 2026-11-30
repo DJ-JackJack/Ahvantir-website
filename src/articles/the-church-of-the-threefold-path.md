@@ -26,7 +26,7 @@ The current Arbiter is **[[High Priest Alabaster Sayn]]**, who rose to the posit
 
 Below the Arbiter, the leaders of each Order — the **High Hierophant** ([[Order of Harmony]]), the **High Oracle** ([[Order of Wisdom]]), and the **High Warden** ([[Order of Valor]]) — represent the Church on the Council of Aru’Mas, helping to shape the city’s policies and guiding its citizens through both spiritual and practical challenges. They report to and are guided by the Arbiter.
 
-## 1. The Order of Harmony
+### 1. The Order of Harmony
 
 - Deity: Vesira, the Mother of Mercy
 - Mission: Compassion, Healing, and Forgiveness
@@ -36,7 +36,7 @@ Below the Arbiter, the leaders of each Order — the **High Hierophant** ([[Orde
 - Key Rituals: The Order of Harmony performs various rituals to honor Vesira and invoke her blessings. The Ritual of Healing Waters uses blessed water from the Blessing Pool to cleanse and heal, while the Lantern Vigil is held during times of illness or hardship, filling the city with lights that symbolize Vesira’s protective presence.
 - Doctrine and Teachings: Vesira’s followers believe in the sanctity of life, the importance of forgiveness, and the need to alleviate suffering. Her teachings encourage selfless acts of kindness, compassion, and charity. The Order of Harmony plays a key role in the Church’s mission to care for the community, acting as healers, counselors, and advocates for mercy.
 
-## 2. The Order of Wisdom
+### 2. The Order of Wisdom
 
 - Deity: Orenn, the Weaver of Fate
 - Mission: Knowledge, Destiny, and Enlightenment
@@ -46,12 +46,12 @@ Below the Arbiter, the leaders of each Order — the **High Hierophant** ([[Orde
 - Key Rituals: The Order of Wisdom performs rituals focused on understanding one’s path within the grand design of life. The Binding of Threads Ceremony symbolizes the interconnectedness of all life, while the Rite of Seeking is held for those about to embark on journeys of knowledge. The Night of Reflection, an annual event, encourages citizens to visit temples and libraries for an evening of meditation and introspection.
 - Doctrine and Teachings: Orenn’s teachings emphasize the pursuit of wisdom, the sharing of knowledge, and acceptance of one’s destiny. His followers believe that each person has a role within the grand tapestry of life, and that understanding this role leads to fulfillment. Through education and spiritual guidance, the Order of Wisdom helps citizens understand themselves and their place within the world.
 
-## 3. The Order of Valor
+### 3. The Order of Valor
 
 - Deity: Alor, the Sentinel and Shield of the People
 - Mission: Protection, Courage, and Justice
 - Leadership Role: High Warden
-- Role in the Church: The Order of Valor is dedicated to Alor, the deity of protection, courage, and justice. Its members are warriors and defenders, trained to uphold the city’s laws, protect its citizens, and serve as moral and physical shields against threats. The Order of Valor oversees both internal security and external defense, and it works closely with the city guard and the [[The Sunspear Legion]].
+- Role in the Church: The Order of Valor is dedicated to Alor, the deity of protection, courage, and justice. Its members are warriors and defenders, trained to uphold the city’s laws, protect its citizens, and serve as moral and physical shields against threats. The Order of Valor oversees both internal security and external defense, and it works closely with the city guard and the [[The Sunspear Legion|Sunspear Legion]].
 - Sacred Spaces: The primary temple of the Order, known as the Hall of Shields, is a fortified sanctuary where members train and worship. The Shrine of Oaths is a public space for pledges and personal vows, and the Sentinel’s Keep just outside the city serves as a site of vigil, reminding the Order of its commitment to watch over and defend Aru’Mas.
 - Key Rituals: The Order of Valor conducts rituals that strengthen resolve and honor their duty to protect others. The Oath of the Iron Gauntlet is sworn by new members, binding them to Alor’s principles of courage and integrity. The Vigil of Honor commemorates those who have fallen in defense of Aru’Mas, while the Rite of the Watchful Eye renews their commitment to vigilance.
 - Doctrine and Teachings: Alor’s teachings are centered on honor, duty, and protection of the weak. His followers are taught to uphold justice, act with courage, and embody integrity in all their actions. The Order of Valor is essential to the city’s stability, defending its people and standing as exemplars of Alor’s virtues of courage, strength, and justice.
@@ -60,19 +60,19 @@ Below the Arbiter, the leaders of each Order — the **High Hierophant** ([[Orde
 
 The Church of the Threefold Path reveres each deity as an essential force in maintaining balance and harmony within the lives of Aru’Mas’ people. Together, these deities guide the city in matters of health, wisdom, and protection.
 
-## 1. Vesira, the Mother of Mercy
+### 1. Vesira, the Mother of Mercy
 
 - Domain: Compassion, Healing, and Forgiveness
 - Iconography: Vesira is depicted as a radiant figure with open hands, holding a silver chalice that symbolizes renewal and mercy. Her symbols include the white lily for purity and blue lotus for healing.
 - Teachings: Vesira teaches the importance of compassion, selfless care, and the sanctity of life. Her followers are expected to offer mercy to all, heal the suffering, and promote peace. Her presence provides solace to those in pain, and her followers are seen as protectors of the community’s physical and emotional health.
 
-## 2. Orenn, the Weaver of Fate
+### 2. Orenn, the Weaver of Fate
 
 - Domain: Knowledge, Wisdom, and Destiny
 - Iconography: Orenn is depicted with a spindle and loom, symbolizing the weaving of all lives into a grand tapestry. The colors deep indigo and silver represent enlightenment and the pursuit of understanding amid life’s mysteries.
 - Teachings: Orenn’s followers believe in the pursuit of wisdom and understanding, seeing life as a journey toward enlightenment. His doctrine emphasizes self-reflection, the search for knowledge, and acceptance of one’s destiny. He is the guide for those who seek to understand their life’s purpose and make choices that reflect their place within the greater whole.
 
-## 3. Alor, the Sentinel and Shield of the People
+### 3. Alor, the Sentinel and Shield of the People
 
 - Domain: Protection, Courage, and Justice
 - Iconography: Alor is depicted in sturdy armor, holding a spear and shield, symbolizing both his strength in defense and his readiness to confront threats. The eye within a shield represents his vigilance over the people.

@@ -11,7 +11,41 @@ timeline_year: 0
 
 The First Pact — formally the treaty that ended the [[History of Ahvantir#The Landing War (-13 to 0 MC)|Landing War]] — is the foundational agreement between the settler leadership and the spirit coalition of the Ahvantir Archipelago. Signed at Year 0 of the [[Marducian Calendar]], it established the legal existence of [[Aru'Mas]], set the terms of mortal-spirit coexistence for the centuries that followed, and created the [[Spiritsway Passage]] as the sole sanctioned crossing through the [[Mountain Wall]].
 
+The First Pact is itself an Old Pact, the most consequential of the ancient spirit agreements that bind the archipelago, and in conversation it is often called simply the Old Pact for that reason. The usage is colloquial rather than exact: the Old Pacts are a body of agreements whose terms have largely blurred or been forgotten, and the First Pact is one of them rather than the whole. [[Spirit Pacts]] sets out what that category means.
+
 The spirits who negotiated this pact are ancient beyond the reckoning of any mortal calendar — the same primordial forces of land, sky, and sea that once resisted the gods themselves in the Divine War, long before the city existed. Their willingness to negotiate with [[Marduk Sunspear]] at all was historically unusual; that they negotiated as equals with a people carrying divine faith reflects the depth of their claim to this land. [[Imwei, the Green Mother]], whose act of sacrifice ended the Divine War, is sometimes acknowledged in theological discussions of the Pact’s deeper origins.
+
+---
+
+## True History: How the Pact Was Made
+
+The Pact was not a founding vision. It was a negotiated surrender following thirteen years of war.
+
+The [[History of Ahvantir#The Landing War (-13 to 0 MC)|Landing War]] began when the native spirits of the archipelago — already bound by ancient pacts to the [[Drorn'Duur]] — responded to the desecration of Drorn’Duur spirit-temples by Marduk’s forces. The conflict lasted from -13 to 0 MC. The settler coalition was held together through [[Adobban Demoranza]]’s divine magic and the widespread use of resurrection magic; the spirit coalition was led by [[He Who Was Forgotten]], a master tactician who inspired loyalty rather than fear.
+
+Near the war’s end, Marduk challenged He Who Was Forgotten to single combat. The spirit accepted, diminished himself to physical form to make the terms equal, and won. Rather than press his advantage, he honored the terms he had agreed to: the mortal army was permitted to retreat. That act of mercy opened the path to negotiation.
+
+The Pact that emerged established Aru’Mas’s legal existence, mandated the construction of the Spiritsway Passage as a joint spirit-mortal project, and set the city’s obligations to the spirits going forward. The city of Aru’Mas grew around the Passage as both a strategic and treaty obligation — concentrating the Crown’s forces at the point it was most bound to defend.
+
+### The Suppressed Terms
+
+Two of the Pact’s terms are not publicly known:
+
+**The Primordem Sealing.** Simultaneous with the signing of the Pact, eleven spirits — the [[The Primordem|Primordem]], formed from the emotional residue of the Landing War — were sealed beneath Ahvantir. Whether this was a prerequisite to the treaty or part of its terms is unclear. The Primordem’s existence is known only to three people: the Monarch, the Arbiter, and the Grand Speaker.
+
+**The Erasure of He Who Was Forgotten.** The removal of the spirit general’s name from all records was written into the Pact as a condition. Whether this was demanded by Marduk’s side, agreed to by the spirit delegation, or some combination of both has never been documented. He Who Was Forgotten was not directly involved in the negotiations. The extent of what he knew before stepping willingly into the seal is unclear. The result: the man who won the war, chose mercy, and opened the path to peace has no name in any surviving record.
+
+### Why the Fend Was Granted
+
+The land the spirits handed over was land Marduk’s people already held, and had held since they drove the [[Drorn'Duur]] off it years before the war ended. The spirit delegation was not surrendering territory it controlled. It was formalising an occupation it had failed to reverse, and charging a price for the formality.
+
+What the concession bought was quiet. Giving the settlers standing, a homeland, and room to grow comfortable reduced the pull to breach the Wall and push into the Spirit King’s domain. A people with land of their own and a legal claim to it press less hard against a border than a people with neither. The explorer provision served the same end from the other direction: rather than deny mortal curiosity and let it build, the delegation licensed a trickle of it, tested at both ends, and explicitly refused the licensees any protection once they were through.
+
+Both terms are concessions in form and containment in function. Neither required the spirits to give up anything they had not already lost, and both made the Wall easier to hold.
+
+### What the Pact Did Not Do
+
+The [[Drorn'Duur]] were not party to the negotiations. The peace made at Year 0 did not acknowledge them, restore their land, or recognize what had been done to them. The spirits agreed to terms that did not include the people whose mistreatment had started the conflict.
 
 ---
 

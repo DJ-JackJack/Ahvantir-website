@@ -42,7 +42,7 @@ The Witch of Whispers is said to wield terrifying powers:
 - Breath Stealing: She can suffocate her victims by drawing the breath from their lungs.
 - Soul Corruption: Her whispers drive her prey to despair or madness.
 - Frost Magic: She commands the cold, freezing rivers and creating ice storms.
-- Spirit Binding: She summons shadowy figures to do her bidding.
+- Spirit-Binding: She summons shadowy figures to do her bidding.
 
 ## Legends and Beliefs
 

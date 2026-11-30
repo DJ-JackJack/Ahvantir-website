@@ -20,13 +20,13 @@ Instead, he devoted years to crafting a star vessel of his own design, an elabor
 LaCroi’s arrival in Aru’Mas marked the beginning of a groundbreaking era of research. His keen observations and methodical experiments yielded a wealth of knowledge about the spiritual ecosystem of the archipelago. Among his most notable achievements are:
 
 - The Classification of Spirits: LaCroi developed the currently used taxonomy for spirits, dividing them into five categories:
-- The Once-Was: Spirits of those who have passed, embodying memories or lingering attachments to the living world.
-- Omens: Spirits whose presence is associated with prophecy, warnings, or significant events.
-- Loci: Powerful spirits bound to specific locations, often guardians or embodiments of their environment.
-- [[Hearth Spirits]]: Benevolent entities tied to households or communities, fostering harmony and protection.
-- [[Usurpers]]: Rogue or malicious spirits that disrupt the natural order and manipulate reality to harmful ends.
-- Understanding Usurpers: Perhaps LaCroi’s most significant contribution was his study of Usurper Spirits—rogue entities that disrupt the balance of the natural world. He was the first to describe the mechanisms by which Usurpers warp reality, outlining how they manipulate energies to bend physical laws, often at great cost to their surroundings. His theories not only demystified these dangerous spirits but also informed strategies for containing and banishing them, saving countless lives.
-- Revolutionizing Spirit Diplomacy: LaCroi’s work built upon the city’s existing practices of spiritual diplomacy, refining and revolutionizing Aru’Mas's understanding of how to interact with spirits. His research illuminated the subtleties of [[Spirit Pacts|spirit pacts]] and the importance of mutual respect in maintaining harmony. By documenting the nuances of spiritual relationships, he provided new tools and strategies for negotiating with spirits, significantly advancing the city’s ability to coexist with the supernatural entities that share its boundaries.
+  - The Once-Was: Spirits of those who have passed, embodying memories or lingering attachments to the living world.
+  - Omens: Spirits whose presence is associated with prophecy, warnings, or significant events.
+  - Loci: Powerful spirits bound to specific locations, often guardians or embodiments of their environment.
+  - [[Hearth Spirits]]: Benevolent entities tied to households or communities, fostering harmony and protection.
+  - [[Usurpers]]: Rogue or malicious spirits that disrupt the natural order and manipulate reality to harmful ends.
+  - Understanding Usurpers: Perhaps LaCroi’s most significant contribution was his study of Usurper Spirits—rogue entities that disrupt the balance of the natural world. He was the first to describe the mechanisms by which Usurpers warp reality, outlining how they manipulate energies to bend physical laws, often at great cost to their surroundings. His theories not only demystified these dangerous spirits but also informed strategies for containing and banishing them, saving countless lives.
+  - Revolutionizing Spirit Diplomacy: LaCroi’s work built upon the city’s existing practices of spiritual diplomacy, refining and revolutionizing Aru’Mas's understanding of how to interact with spirits. His research illuminated the subtleties of [[Spirit Pacts|spirit pacts]] and the importance of mutual respect in maintaining harmony. By documenting the nuances of spiritual relationships, he provided new tools and strategies for negotiating with spirits, significantly advancing the city’s ability to coexist with the supernatural entities that share its boundaries.
 
 ## A Life of Dual Passions
 
@@ -40,7 +40,9 @@ Erand LaCroi passed away peacefully in his adopted home of Aru’Mas at the age 
 
 Though remembered primarily for his scientific achievements, LaCroi’s warmth, humor, and culinary flair left an indelible mark on those who knew him. He exemplified the ideal of a life lived in pursuit of understanding and connection, both with the natural world and with his fellow beings.
 
-“The stars above, the spirits within, and the feast before us—let us explore them all.”— Motto inscribed on the helm of the Starbound Stag
+“The stars above, the spirits within, and the feast before us—let us explore them all.”
+
+— Motto inscribed on the helm of the Starbound Stag
 
 ---
 

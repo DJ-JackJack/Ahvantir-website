@@ -19,7 +19,7 @@ The star at the end of that line is **Heaven's Light** — the pole star, a degr
 
 Everything in the band sits above declination fifty-four. From Aru'Mas that means none of it sets. The three points swing round the pole through the night, dropping to four degrees above the northern horizon at their lowest and climbing to seventy-six at their highest, and Heaven's Light sits almost still at forty degrees while they go round it.
 
-**The suns do not pass through it.** They stand in its *sign*, the stretch of road named for it, from **30 Cindralis** to **11 Embrathen** — a stretch the Crown left behind. The figure is thirty degrees further north than the suns ever reach. It stands highest at midnight around **4 Ossandrel**, though for this figure that matters less than it does for the others, since it is never not there.
+**The suns do not pass through it.** They stand in its *sign*, the stretch of road named for it, from **28 Cindralis** to **11 Embrathen** — a stretch the Crown left behind. The figure is thirty degrees further north than the suns ever reach. It stands highest at midnight around **4 Ossandrel**, though for this figure that matters less than it does for the others, since it is never not there.
 
 ## The one that never goes off duty
 

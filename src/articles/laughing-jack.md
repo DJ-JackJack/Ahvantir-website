@@ -7,16 +7,16 @@ date_added: "2026-06-06"
 
 # Laughing Jack
 
-• Full Name: Unknown
-• Alias(es): Laughing Jack, The Smiling Shade, Jack the Butcher, Kristoff’s Hound
-• Race: Human (formerly)
-• Apparent Age: Early 20s
-• Actual Age: Estimated 70+
-• Profession: Assassin, Sadist, Trap Specialist
-• Status: Undying
-• Base of Operations: [[Aru'Mas]] (frequently seen near [[Ragmarket]])
-• Affiliations: [[Kristoff Valkyr]] (contractually and obsessively bound)
-• Known For: Unkillability, psychotic behavior, obsession with death, grotesque humor, loyalty to Kristoff
+- Full Name: Unknown
+- Alias(es): Laughing Jack, The Smiling Shade, Jack the Butcher, Kristoff’s Hound
+- Race: Human (formerly)
+- Apparent Age: Early 20s
+- Actual Age: Estimated 70+
+- Profession: Assassin, Sadist, Trap Specialist
+- Status: Undying
+- Base of Operations: [[Aru'Mas]] (frequently seen near [[Ragmarket]])
+- Affiliations: [[Kristoff Valkyr]] (contractually and obsessively bound)
+- Known For: Unkillability, psychotic behavior, obsession with death, grotesque humor, loyalty to Kristoff
 
 ## Overview
 
@@ -54,10 +54,10 @@ He rarely speaks of his past, but when he does, it’s fragmented — and always
 
 ## Rumors & Nightmares
 
-• Jack once cut off his own fingers to win a bet against a corpse. He lost and reattached them anyway.
-• He sleeps beneath the city, surrounded by piles of bones and wax mannequins of his former friends.
-• Kristoff once shot Jack in the head to silence him during a meeting. Jack thanked him.
-• Some say the King of Curses left a part of itself in Jack — and it’s still whispering.
+- Jack once cut off his own fingers to win a bet against a corpse. He lost and reattached them anyway.
+- He sleeps beneath the city, surrounded by piles of bones and wax mannequins of his former friends.
+- Kristoff once shot Jack in the head to silence him during a meeting. Jack thanked him.
+- Some say the King of Curses left a part of itself in Jack — and it’s still whispering.
 
 ## Legacy
 

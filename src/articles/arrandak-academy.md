@@ -20,7 +20,7 @@ Arrandak Academy maintains a rigorous selection process, ensuring that only thos
 - Successful performance in entrance trials, which include written exams, practical spellcasting, and spiritual attunement assessments.
 - Exceptions granted to those who display exceptional innate talent, regardless of background, though such cases remain rare.
 
-## 2. Fields of Study
+### 2. Fields of Study
 
 The academy offers a diverse curriculum that encompasses arcane studies, spirit-related disciplines, and scholarly research. Students often specialize in a particular field but are encouraged to develop a broad foundation of knowledge, befitting those who seek to distinguish themselves among the best and brightest.
 
@@ -33,7 +33,7 @@ The academy offers a diverse curriculum that encompasses arcane studies, spirit-
 - Comparative Theology and Cultural Studies: Study of religious systems and their role in magical and spiritual interactions.
 - Historical and Arcane Research: Exploration of ancient texts, lost magics, and Ahvantir’s unique magical evolution.
 
-## 3. Facilities and Resources
+### 3. Facilities and Resources
 
 Arrandak Academy is home to some of the most advanced learning and research facilities in Aru’Mas. Students have access to rare tomes, powerful magical artifacts, and state-of-the-art laboratories—resources that few outside its walls will ever lay eyes upon.
 
@@ -45,7 +45,7 @@ Arrandak Academy is home to some of the most advanced learning and research faci
 - Astral Observation Tower: Used for celestial studies and the analysis of planar influences on Ahvantir’s magic, an exclusive privilege of the academy’s scholars.
 - Training Grounds: Equipped for both martial and magical combat training, allowing students to refine their practical skills with some of the most accomplished fighters and spellcasters.
 
-## 4. Faculty and Mentorship
+### 4. Faculty and Mentorship
 
 The academy’s faculty is composed of distinguished scholars, master spellcasters, and revered spirit-binders. Many hold positions within the Order of Wisdom, ensuring that students receive not only technical instruction but also ethical and philosophical guidance that will prepare them for positions of influence and renown.
 
@@ -56,7 +56,7 @@ The academy’s faculty is composed of distinguished scholars, master spellcaste
 - High Seer of Spirits: Expert in spiritual interactions and a mediator between the mortal and spirit worlds, shaping the very fabric of spiritual diplomacy in Ahvantir.
 - Dean of Historical Studies: Leads research into Ahvantir’s past and the evolution of its magical traditions, ensuring that history remains in the hands of those who understand its weight.
 
-## 5. Student Life and Extracurricular Activities
+### 5. Student Life and Extracurricular Activities
 
 Life at Arrandak Academy is demanding, and while students have opportunities to explore personal interests, the pressure to excel is ever-present. The environment fosters camaraderie among those who thrive under rigorous expectations, reinforcing a sense of belonging among the academy’s select student body.
 
@@ -67,7 +67,7 @@ Life at Arrandak Academy is demanding, and while students have opportunities to 
 - Collaborative Research Projects: Opportunities for students to work with faculty on cutting-edge magical discoveries, a privilege earned through diligence and skill.
 - Guild and Order Affiliations: Many students form early connections with the Order of Wisdom, magical guilds, or scholarly societies, securing their place among the influential circles of Aru’Mas.
 
-## 6. Ethical and Legal Framework
+### 6. Ethical and Legal Framework
 
 Given the potential dangers of magic and spirit-binding, the academy enforces strict ethical guidelines. Students must abide by a code of conduct that emphasizes responsible magic use, respect for spirits, and adherence to the principles of the Old Pacts, ensuring that only those with the right temperament and discipline are allowed to wield knowledge of such power.
 

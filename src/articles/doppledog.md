@@ -29,7 +29,7 @@ When threatened, doppledogs exhibit a unique and startling defense mechanism. Me
 
 ## Interaction with Humans
 
-While doppledogs are rarely kept as pets due to their strong need for pack environments and their prolific reproduction, they are frequently encountered and even encouraged to live near human settlements, particularly among the Fendfolk. Packs of doppledogs provide an effective deterrent against predators, such as shadowpanthers and frostfang bears, and their presence is considered a boon to any community. Fendfolk often entice doppledog packs to remain nearby by providing scraps of food and maintaining areas of forest or open land for the animals to roam freely. These symbiotic relationships benefit both parties, with humans gaining protection and the doppledogs enjoying a reliable food source.
+While doppledogs are rarely kept as pets due to their strong need for pack environments and their prolific reproduction, they are frequently encountered and even encouraged to live near settlements, particularly among the Fendfolk. Packs of doppledogs provide an effective deterrent against predators, such as shadowpanthers and frostfang bears, and their presence is considered a boon to any community. Fendfolk often entice doppledog packs to remain nearby by providing scraps of food and maintaining areas of forest or open land for the animals to roam freely. These symbiotic relationships benefit both parties, with the Fendfolk gaining protection and the doppledogs enjoying a reliable food source.
 
 ## Ecological Role
 

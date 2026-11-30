@@ -28,17 +28,17 @@ Her growing influence within the Artisans’ Council of the Merchants’ Guild p
 
 As Grand Speaker, Artrice’s primary goals are focused on the economic prosperity of Aru’Mas and the expansion of the city’s trading influence across multiversal markets.
 
-## 1. Multiversal Trade Dominance
+### 1. Multiversal Trade Dominance
 
 - Artrice is determined to establish Aru’Mas as the leading multiversal trade hub, pushing for broader trade agreements, reduced tariffs, and increased investments in infrastructure that support commerce. She has spearheaded efforts to secure exclusive trade deals with other realms, allowing for the import and export of exotic goods, rare magical artifacts, and unique resources.
 - To achieve this goal, she has advocated for the expansion of the city’s port facilities and the construction of additional merchant districts to accommodate growing trade demands. Artrice believes that increasing the city’s commercial reach is essential not only for economic growth but also for solidifying its position as a center of power and influence.
 
-## 2. Strengthening Guild Influence
+### 2. Strengthening Guild Influence
 
 - As a staunch advocate for the Merchants’ Guild, Artrice seeks to expand the guild’s influence within Aru’Mas’ political landscape. She is focused on ensuring that economic policies favor the guild’s interests, lobbying for laws that encourage entrepreneurship, reduce bureaucratic hurdles, and promote the guild’s control over key markets and trade routes.
 - Artrice has also pushed for greater guild representation in diplomatic negotiations, arguing that the city’s economic interests should play a central role in Aru’Mas’ dealings with multiversal envoys and other governing bodies.
 
-## 3. Balancing Economic Growth with Spiritual Compliance
+### 3. Balancing Economic Growth with Spiritual Compliance
 
 - While Artrice is primarily driven by economic ambitions, she is aware of the need to respect the Old Pacts and the spiritual laws that govern Aru’Mas. She has initiated several initiatives to ensure that the guild’s expansion does not disrupt the city’s spiritual balance. This includes consulting with spiritual mediators from [[The Church of the Threefold Path|the Church of the Threefold Path]] and involving members of the [[Runeguard]] in trade negotiations that might impact spiritual boundaries.
 
@@ -46,12 +46,12 @@ As Grand Speaker, Artrice’s primary goals are focused on the economic prosperi
 
 Artrice’s personal life is marked by a blend of family loyalty and a fierce dedication to her role as Grand Speaker. While she keeps her personal affairs relatively private, her family connections are significant to her political influence.
 
-## 1. Family Ties
+### 1. Family Ties
 
 - Artrice comes from the influential Vanderbane family, known for its control over the textile trade and various artisan sectors within the city. Her family members occupy prominent positions within the guild’s Artisans’ Council, giving her an additional layer of political support.
 - She has two children, Elias and Selene, both of whom are being groomed to assume leadership roles within the guild. Elias has taken a more active role in the Artisans’ Council, showing promise as a skilled negotiator, while Selene is focusing on the port authority, managing logistics and maritime trade.
 
-## 2. Personal Beliefs and Practices
+### 2. Personal Beliefs and Practices
 
 - Artrice is known for her pragmatic approach to both life and leadership. She believes that prosperity and opportunity are the keys to the city’s success, often emphasizing the value of economic freedom in her speeches.
 - Despite her business-like demeanor, she is a devoted mother, frequently spending time with her children and involving them in guild affairs to prepare them for future roles. Her devotion to her family is sometimes seen as a vulnerability by political rivals, who question whether her decisions are always made with the city’s best interests at heart.

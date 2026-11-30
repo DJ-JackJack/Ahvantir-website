@@ -44,7 +44,7 @@ Common rumors include:
 
 - Illegal Poaching: Many believe that Kragg deals with hunters and trappers who capture rare creatures from their natural habitats without regard for conservation or balance.
 - Black Market Ties: Some claim that he has direct connections to the underground markets in [[Ragmarket]], where stolen or illegally obtained creatures are sold.
-- Spirit-Binding Exploitation: Whispered accusations suggest that he employs unscrupulous spirit binders to forcibly subjugate particularly dangerous creatures, making them more compliant for sale.
+- Spirit-Binding Exploitation: Whispered accusations suggest that he employs unscrupulous spirit-binders to forcibly subjugate particularly dangerous creatures, making them more compliant for sale.
 - Interplanar Smuggling: Others claim that he has contacts in other planes who supply him with creatures abducted from realms beyond Ahvantir.
 
 Despite these allegations, Kragg has never been formally charged with any wrongdoing. He maintains that his creatures are acquired through “perfectly legitimate means” and dismisses concerns about ethical treatment as irrelevant to business. While some in Aru’Mas oppose his practices, he has enough powerful clients that few dare to challenge him openly.
@@ -59,7 +59,7 @@ Points of Conflict:
 - Ethics: Miss Blossom ensures ethical treatment and responsible placement of creatures. Kragg sees creatures as commodities, with little regard for their long-term well-being.
 - Atmosphere: Miss Blossom’s shop is immersive, tranquil, and welcoming. Kragg’s is loud, chaotic, and built for spectacle.
 - Reputation: Miss Blossom is respected for her knowledge and empathy, while Kragg is feared for his ruthlessness.
-- Clientele: Miss Blossom attracts scholars, responsible pet owners, and spirit binders. Kragg caters to gladiators, collectors, and mercenaries.
+- Clientele: Miss Blossom attracts scholars, responsible pet owners, and spirit-binders. Kragg caters to gladiators, collectors, and mercenaries.
 - Public Perception: Miss Blossom’s Emporium is seen as a place of wonder and discovery. Kragg’s Menagerie is viewed as a necessary but morally dubious establishment.
 
 While the two rarely interact directly, their businesses exist in constant opposition. Some customers view them as two sides of the same coin—one representing compassion and care, the other raw power and commerce. Regardless of moral debates, Kragg’s Menagerie remains a force in Aru’Mas, proving that, for many, gold speaks louder than ethics.

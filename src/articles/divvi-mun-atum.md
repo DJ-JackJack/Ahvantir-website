@@ -20,7 +20,7 @@ It is a title rather than a name. His true name, if he ever had one, is lost.
 
 ## Nature
 
-He does not fit cleanly into any of the categories spirit-scholars recognise. He is not a Warden, not a [[Loci]], not an [[Omens|Omen]], not a [[Once-Was]], not an [[Usurpers|Usurper]]. He is the sensation itself: open air, the pull of a dive, the thing a hunter feels at the top of a climb.
+He does not fit cleanly into any of the categories spirit-scholars recognise. He is not a Warden, not a [[Loci|Locus]], not an [[Omens|Omen]], not a [[Once-Was]], not an [[Usurpers|Usurper]]. He is the sensation itself: open air, the pull of a dive, the thing a hunter feels at the top of a climb.
 
 He has never held a Claim and cannot. His nature is freedom, and freedom will not sit still long enough to own ground. This makes him unusual among spirits of any real power, since the Claim is the ordinary mechanism by which a spirit becomes mighty at all, and whatever he was at his height he was without one.
 

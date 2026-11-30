@@ -2,6 +2,7 @@
 title: "Scholar Princess"
 category: characters
 tags: [npc, royal-family]
+aliases: ["Lira Ilderas", "Princess Lira", "Lira"]
 date_added: "2026-06-06"
 ---
 

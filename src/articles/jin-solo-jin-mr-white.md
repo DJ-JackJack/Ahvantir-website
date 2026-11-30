@@ -2,18 +2,21 @@
 title: "Jin Solo/ Jin/ Mr. White"
 category: characters
 tags: [npc]
+aliases: ["Jin Solo", "Jin", "Mr. White"]
 date_added: "2026-06-06"
 ---
 
 # Jin Solo/ Jin/ Mr. White
 
-Not much is known about Jin Sollo. In fact, it is unclear if a person by that name ever existed at all. What is known is that someone using the name Jin Sollo boarded the Starleaper vessel, the Goliath, during one of its interplanar voyages through the astral sea. When the Goliath returned to its home port, however, Jin Sollo was gone, leaving no trace of their existence. What's more, the initial headcount upon arrival matched the manifest’s total despite Jin Sollo not being among the passengers. A recount later showed the number had mysteriously decreased by one.
+Not much is known about Jin Sollo. In fact, it is unclear if a person by that name ever existed at all. What is known is that someone using the name Jin Sollo boarded the Starleaper vessel, the [[Goliath]], during one of its interplanar voyages through the astral sea. When the Goliath returned to its home port, however, Jin Sollo was gone, leaving no trace of their existence. What's more, the initial headcount upon arrival matched the manifest’s total despite Jin Sollo not being among the passengers. A recount later showed the number had mysteriously decreased by one.
 
 ## The Rise of Jin
 
 Shortly after the Goliath returned, rumors began to swirl about an enigmatic figure simply called Jin. This individual quickly gained a reputation for extraordinary skill in illegal and covert activities. While whispers tied him to grand heists, manipulations of the underworld, and flawless infiltrations, no solid evidence ever surfaced. What made Jin’s rise even more peculiar was the connection drawn between his timing and the disappearance of Jin Sollo. Some speculated that Jin Sollo’s fate in the astral sea somehow granted this new persona supernatural abilities.
 
-Jin is a ghost among shadows, a name whispered but never grasped. He could be anyone—or no one at all.— Anonymous
+Jin is a ghost among shadows, a name whispered but never grasped. He could be anyone—or no one at all.
+
+— Anonymous
 
 Jin’s exploits across [[Aru'Mas]] and beyond were whispered like legends: infiltrating noble estates, destabilizing gang alliances, and eluding capture with an almost supernatural ease. Then, just as suddenly as he had appeared, Jin vanished, leaving behind only a trail of rumors and unanswered questions.
 

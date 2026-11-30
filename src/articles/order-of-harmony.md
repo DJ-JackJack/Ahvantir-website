@@ -21,22 +21,22 @@ The Order of Harmony functions as healers, spiritual guides, and social caretake
 
 The Order of Harmony is organized with a clear hierarchical structure that ensures efficient support and guidance for the people of Aru’Mas, from the highest-ranking leaders to local caretakers. Despite this hierarchy, each member is seen as integral to the Order’s mission.
 
-## 1. High Hierophant
+### 1. High Hierophant
 
 - The High Hierophant is the leader of the Order of Harmony, responsible for overseeing its operations and maintaining its alignment with Vesira’s teachings. This figure also represents the Order in the Council of Aru’Mas, where they advocate for the health and welfare of the people.
 - Responsibilities: The High Hierophant presides over major religious ceremonies, coordinates efforts with the city’s other organizations, and makes key decisions regarding the Order’s policies and outreach. They also engage in discussions with other branches of the Church of the Threefold Path to ensure a unified mission.
 
-## 2. Harmony Wardens
+### 2. Harmony Wardens
 
 - Harmony Wardens are senior members who act as administrators and overseers within the Order. They are responsible for managing the various temples and healing centers throughout the city, ensuring each facility has the necessary resources to serve the public.
 - Responsibilities: Wardens coordinate healing efforts, distribute resources to those in need, and train new acolytes in Vesira’s practices. They also oversee special rituals to consecrate Vesira’s blessings in areas affected by illness, misfortune, or strife.
 
-## 3. Healing Acolytes
+### 3. Healing Acolytes
 
 - Healing Acolytes are the primary caretakers and healers who serve directly in the temples and healing centers. They are skilled in Vesira’s blessings and trained in herbal remedies, first aid, and the spiritual practices of the Order. Acolytes often interact directly with the city’s residents, providing compassionate care and spiritual guidance.
 - Responsibilities: Acolytes handle the daily healing tasks, tend to the sick and injured, offer blessings for health and protection, and perform minor rituals to invoke Vesira’s mercy. They are also responsible for preparing remedies and supplies used in the Order’s healing practices.
 
-## 4. Lay Caretakers
+### 4. Lay Caretakers
 
 - Lay Caretakers are the entry-level members and volunteers who assist with general upkeep and care within the Order’s facilities. Many caretakers aspire to become Acolytes, while others are simply devoted to helping the Order fulfill its mission.
 - Responsibilities: Lay Caretakers perform practical tasks, such as preparing meals, cleaning, providing comfort to patients, and assisting with minor duties during ceremonies. They are a vital support for the Order, ensuring its facilities run smoothly and welcoming all who seek aid.

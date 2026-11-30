@@ -21,7 +21,7 @@ Her life took a tragic turn during a devastating fire that swept through the mar
 Arielle appears as a glowing, semi-transparent figure holding a softly flickering lantern. Her form is calm and serene, her features faintly illuminated by the lantern’s light. She wears the simple clothing of a market vendor, the hem of her dress perpetually singed, though she seems unaffected by it.
 
 - The Lantern’s Light: The light from her lantern is said to have supernatural qualities. It cuts through darkness, fog, or smoke, illuminating safe paths for those who follow her.
-- Accompanying Signs: Her presence is often heralded by the faint scent of fruit, the distant [[Crackle|crackle]] of flames, or the warm glow of firelight dancing in unexpected places.
+- Accompanying Signs: Her presence is often heralded by the faint scent of fruit, the distant crackle of flames, or the warm glow of firelight dancing in unexpected places.
 
 ## Behavior and Purpose
 

@@ -59,8 +59,8 @@ Tarran lives by a simple creed: helping others succeed is the greatest success o
 
 - The Rookie Adventurers: Tarran is beloved by the city’s adventuring rookies, many of whom owe their early successes to his guidance. His journal is filled with stories of the people he has mentored.
 - Skiv (Ratfolk Guide): A local guide and acquaintance of Tarran, Skiv is one of the few people Tarran watches over closely. Though currently embroiled in trouble with the [[All Are One]] Gang, Tarran holds out hope for Skiv’s redemption.
-- b]The All Are One Gang: Tarran has a wary awareness of this gang and their dangerous activities, particularly their use of the drug known as [[The Haze]] . His interactions with them often stem from protecting others rather than direct confrontations.
-- [[The Abode of Tarran Finn]]
+- The All Are One Gang: Tarran has a wary awareness of this gang and their dangerous activities, particularly their use of the drug known as [[The Haze]]. His interactions with them often stem from protecting others rather than direct confrontations.
+- [[The Abode of Tarran Finn]]: His home in [[Lower Hearthstone]], and a haven for travelers passing through.
 
 ---
 

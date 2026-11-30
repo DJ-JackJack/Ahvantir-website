@@ -30,7 +30,7 @@ Their presence shapes the Dreaming in ways that resist easy categorization. Drea
 
 The Dreaming is Nodd's domain. Their sovereignty within it is total.
 
-Nodd is not a deity. They do not reside in [[The Ranjergon]], are not bound by the [[Deification in Ahvantir|Divine Gate]], and do not require worship to persist. They are a [[Loci]] — a spirit born not from a creature but from the Dreaming itself, given sentience and agency by the accumulated significance of what that place holds. Their power is rooted in sovereignty over the plane, and within the Dreaming, nothing of consequence occurs without their awareness.
+Nodd is not a deity. They do not reside in [[The Ranjergon]], are not bound by the [[The Ranjergon|Divine Gate]], and do not require worship to persist. They are a [[Loci|Locus]] — a spirit born not from a creature but from the Dreaming itself, given sentience and agency by the accumulated significance of what that place holds. Their power is rooted in sovereignty over the plane, and within the Dreaming, nothing of consequence occurs without their awareness.
 
 Entry does not require permission. Sleep provides it, imperfectly and incompletely, to anyone who loses consciousness beneath Ahvantir's skies. What deliberate dreamwalking provides — what ritual entry, vision-seeking, and the abilities of Nodd's Chosen enable — is something closer to intention: the difference between drifting through a place and being able to navigate within it.
 

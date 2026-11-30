@@ -13,15 +13,33 @@ Bahamut, the Platinum Dragon, is a foreign deity of justice, honor, protection, 
 
 ## Influence in the Divine Order
 
-Bahamut does not draw from the natural essence of Ahvantir but from the fervor and faith of his followers. His presence expands as their number and devotion increase. At present, Bahamut’s power in the city is sufficient to sustain clerical miracles and the vows of paladins, though his manifestations are not as broad as those of the Pathite Pantheon. Relations with Other Powers: The Pathite Pantheon ([[Alor]], [[Orenn]], [[Vesira]]): Pathite clergy respect Bahamut’s concern for justice but treat his worship with caution, wary of a foreign deity growing too influential. Other Foreign Gods: Bahamut often appeals to the same faithful as Tyr, Helm, or Pelor, sometimes resulting in competition, sometimes in syncretism. Some worshippers regard these deities as allies of the Platinum Dragon rather than rivals. Local Spirits: Guardian spirits sometimes respect Bahamut’s alignment with protection, but others resent his presence as a foreign intrusion diverting belief that might otherwise flow to native powers.
+Bahamut does not draw from the natural essence of Ahvantir but from the fervor and faith of his followers. His presence expands as their number and devotion increase. At present, Bahamut’s power in the city is sufficient to sustain clerical miracles and the vows of paladins, though his manifestations are not as broad as those of the Pathite Pantheon.
+
+### Relations with Other Powers
+
+- The Pathite Pantheon ([[Alor]], [[Orenn]], [[Vesira]]): Pathite clergy respect Bahamut’s concern for justice but treat his worship with caution, wary of a foreign deity growing too influential.
+- Other Foreign Gods: Bahamut often appeals to the same faithful as Tyr, Helm, or Pelor, sometimes resulting in competition, sometimes in syncretism. Some worshippers regard these deities as allies of the Platinum Dragon rather than rivals.
+- Local Spirits: Guardian spirits sometimes respect Bahamut’s alignment with protection, but others resent his presence as a foreign intrusion diverting belief that might otherwise flow to native powers.
 
 ## Theology and Doctrine
 
-Bahamut’s worship in Aru’Mas emphasizes a balance between strength and compassion. His followers are expected not only to resist injustice but also to embody mercy and generosity. The Edicts of the Chalice Shield the Weak – Protect innocents, regardless of cost. Temper Justice with Mercy – Punishment must always allow for repentance. Act with Honor – Reject deception, corruption, and cowardice. Stand Against Tyranny – Resist oppression in all forms. Gather and Give – As dragons are fated to gather treasures, so too may Bahamut’s faithful amass wealth, skill, or influence. Yet they must give as generously as they receive, ensuring their “hoard” uplifts others as much as themselves.
+Bahamut’s worship in Aru’Mas emphasizes a balance between strength and compassion. His followers are expected not only to resist injustice but also to embody mercy and generosity.
+
+The Edicts of the Chalice:
+
+- Shield the Weak – Protect innocents, regardless of cost.
+- Temper Justice with Mercy – Punishment must always allow for repentance.
+- Act with Honor – Reject deception, corruption, and cowardice.
+- Stand Against Tyranny – Resist oppression in all forms.
+- Gather and Give – As dragons are fated to gather treasures, so too may Bahamut’s faithful amass wealth, skill, or influence. Yet they must give as generously as they receive, ensuring their “hoard” uplifts others as much as themselves.
 
 ## Worship and Rituals
 
-Bahamut’s rites in Aru’Mas are simple but communal, designed to be practiced even in the crowded streets of [[Temple Way]]. The Sharing of the Chalice: A silver cup filled with water is passed among the faithful, each participant reaffirming their vow to embody Bahamut’s light. Candle Vigils: Silver candles are lit at the sites of violence or oppression, symbolizing Bahamut’s unblinking watch over injustice until it is set right. Dragon’s Mercy: A ritual of judgment in which wrongdoers are offered the chance to repent or make amends before harsher consequences are imposed.
+Bahamut’s rites in Aru’Mas are simple but communal, designed to be practiced even in the crowded streets of [[Temple Way]].
+
+- The Sharing of the Chalice: A silver cup filled with water is passed among the faithful, each participant reaffirming their vow to embody Bahamut’s light.
+- Candle Vigils: Silver candles are lit at the sites of violence or oppression, symbolizing Bahamut’s unblinking watch over injustice until it is set right.
+- Dragon’s Mercy: A ritual of judgment in which wrongdoers are offered the chance to repent or make amends before harsher consequences are imposed.
 
 ## Holy Days
 
@@ -29,7 +47,9 @@ Day of Justice: The principal holy day of Bahamut’s faithful in Aru’Mas. On 
 
 ## Followers in Aru’Mas
 
-Primary Adherents: Dockworkers, laborers, and refugees who turn to Bahamut as a source of fairness in a society often stacked against them. Secondary Adherents: Adventurers, mercenaries, and sailors who admire Bahamut’s insistence on honorable conduct. Clergy: A modest number of clerics lead the faith, supported by paladins who embody Bahamut’s martial ideals. Their numbers are few compared to Pathite orders, but they are visible and respected in the city’s streets.
+- Primary Adherents: Dockworkers, laborers, and refugees who turn to Bahamut as a source of fairness in a society often stacked against them.
+- Secondary Adherents: Adventurers, mercenaries, and sailors who admire Bahamut’s insistence on honorable conduct.
+- Clergy: A modest number of clerics lead the faith, supported by paladins who embody Bahamut’s martial ideals. Their numbers are few compared to Pathite orders, but they are visible and respected in the city’s streets.
 
 ## Prospects
 

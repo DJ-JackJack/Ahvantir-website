@@ -19,37 +19,37 @@ At any given moment, the district is filled with the sounds of crackling magic, 
 
 The layout of the Far-Farewell is chaotic and unpredictable—a winding maze of colorful stalls and tents that seem to rearrange themselves overnight. While it is loosely divided into distinct districts, the market’s ever-changing nature makes exploration a journey in itself. Key sections include:
 
-## 1. The Arcane Quarter
+### 1. The Arcane Quarter
 
-- Here, magic thrives in abundance, with vendors offering everything from enchanted relics to potent spell scrolls. The air is thick with the tang of burning herbs, the scent of arcane incense, and the [[Crackle|crackle]] of magic in the air.
+- Here, magic thrives in abundance, with vendors offering everything from enchanted relics to potent spell scrolls. The air is thick with the tang of burning herbs, the scent of arcane incense, and the crackle of magic in the air.
 - Pavilions of Note:
-- Grynn’s Emporium of Arcane Oddities, run by a three-eyed merchant from the distant plane of K’Thryn, offers time-warping charms, dimension-hopping tokens, and cursed relics.
-- The Glittering Altar, a tent of shimmering veils, houses Calista Vae, a fortune-teller who offers glimpses of possible futures, veiled in both mystery and heavy prices.
-- Wandering through this district feels like stepping into an arcane whirlwind—spells shimmer in the air, potions bubble in glass vials, and the very ground seems to pulse with hidden energy.
+  - Grynn’s Emporium of Arcane Oddities, run by a three-eyed merchant from the distant plane of K’Thryn, offers time-warping charms, dimension-hopping tokens, and cursed relics.
+  - The Glittering Altar, a tent of shimmering veils, houses Calista Vae, a fortune-teller who offers glimpses of possible futures, veiled in both mystery and heavy prices.
+  - Wandering through this district feels like stepping into an arcane whirlwind—spells shimmer in the air, potions bubble in glass vials, and the very ground seems to pulse with hidden energy.
 
-## 2. The Exotic Eats Alley
+### 2. The Exotic Eats Alley
 
 - This part of the market is a culinary adventure, filled with stalls offering delicacies from realms beyond. Bright, fragrant fruits glow faintly, meats shift in color as they cook, and potent drinks bubble with magic.
 - Stalls of Interest:
-- The Spiral Fruit Cart, run by a gnome from the elemental plane of Air, sells fruits that make you float briefly upon consumption.
-- The Cauldron of Syna, operated by a fiery tiefling cook known for her potent soups made from infernal ingredients, promises a spicy kick that lingers for hours.
-- The atmosphere here is filled with sizzling pans, the bubbling of enchanted broths, and the joyful cries of adventurers sampling strange and unusual dishes.
+  - The Spiral Fruit Cart, run by a gnome from the elemental plane of Air, sells fruits that make you float briefly upon consumption.
+  - The Cauldron of Syna, operated by a fiery tiefling cook known for her potent soups made from infernal ingredients, promises a spicy kick that lingers for hours.
+  - The atmosphere here is filled with sizzling pans, the bubbling of enchanted broths, and the joyful cries of adventurers sampling strange and unusual dishes.
 
-## 3. The Tinkers’ Square
+### 3. The Tinkers’ Square
 
 - This part of the district is a haven for inventors, artificers, and technomancers who blend arcane arts with mechanical innovation. It’s a chaotic mix of clockwork creations, golems, and strange devices that hum, whir, and click.
 - Points of Interest:
-- Mad Mirna’s Contraptions, where a goblin inventor sells bizarre creations, each hiding a surprising—sometimes useful—feature.
-- The Geargrind Forge, managed by Clanker, a sentient construct who specializes in enchanted metalwork and golem parts.
-- The air is filled with the smell of burning oil, the clatter of tools, and the hiss of steam-powered creations that occasionally rattle across the cobblestone paths.
+  - Mad Mirna’s Contraptions, where a goblin inventor sells bizarre creations, each hiding a surprising—sometimes useful—feature.
+  - The Geargrind Forge, managed by Clanker, a sentient construct who specializes in enchanted metalwork and golem parts.
+  - The air is filled with the smell of burning oil, the clatter of tools, and the hiss of steam-powered creations that occasionally rattle across the cobblestone paths.
 
-## 4. The Wildborn Market
+### 4. The Wildborn Market
 
 - This section of the market is dedicated to living creatures, from exotic animals to magical familiars and summoned spirits. It’s a controversial but intriguing part of the Far-Farewell, where everything from harmless creatures to fierce predators can be found for the right price.
 - Notable Vendors:
-- Elyra’s Emporium of Familiars, run by an eladrin who specializes in summoning and selling spirit companions, often consulting with buyers to ensure a proper match.
-- Rokk’s Bestiary, a massive pavilion operated by a minotaur beastmaster who offers everything from spirit-bound hounds to ethereal predators, each kept in heavily warded cages.
-- The air is filled with the calls of exotic birds, the roars of caged beasts, and the eerie whispering of bound spirits.
+  - Elyra’s Emporium of Familiars, run by an eladrin who specializes in summoning and selling spirit companions, often consulting with buyers to ensure a proper match.
+  - Rokk’s Bestiary, a massive pavilion operated by a minotaur beastmaster who offers everything from spirit-bound hounds to ethereal predators, each kept in heavily warded cages.
+  - The air is filled with the calls of exotic birds, the roars of caged beasts, and the eerie whispering of bound spirits.
 
 ## Inhabitants and Traders
 

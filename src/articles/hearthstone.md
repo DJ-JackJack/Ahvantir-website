@@ -20,26 +20,26 @@ Hearthstone is a lively residential district that embodies the industrious and h
 The Upper Hearth, located on slightly elevated ground, is the more established and affluent section of Hearthstone.
 
 - Architecture and Streets:
-- Homes in the Upper Hearth are neatly arranged and constructed from sturdy stone and polished wood, reflecting the pride and craftsmanship of the district’s residents. Narrow cobblestone streets wind through the area, lined with small parks, community gardens, and local gathering spaces.
+  - Homes in the Upper Hearth are neatly arranged and constructed from sturdy stone and polished wood, reflecting the pride and craftsmanship of the district’s residents. Narrow cobblestone streets wind through the area, lined with small parks, community gardens, and local gathering spaces.
 - Community Life:
-- Upper Hearth residents organize frequent events, including harvest festivals, artisan showcases, and charity drives to support their neighbors in the Lower Hearth and the Spillway. The community gardens are often tended collectively, providing fresh produce for local families and reinforcing the district’s strong sense of unity.
+  - Upper Hearth residents organize frequent events, including harvest festivals, artisan showcases, and charity drives to support their neighbors in the Lower Hearth and the Spillway. The community gardens are often tended collectively, providing fresh produce for local families and reinforcing the district’s strong sense of unity.
 - Notable Areas:
-- The Hearth Square: A bustling plaza where neighbors gather for celebrations, markets, and public meetings.
-- Stonemason’s Guildhall: A modest but important building where skilled laborers coordinate work and apprenticeships, contributing to the district’s reputation for craftsmanship.
+  - The Hearth Square: A bustling plaza where neighbors gather for celebrations, markets, and public meetings.
+  - Stonemason’s Guildhall: A modest but important building where skilled laborers coordinate work and apprenticeships, contributing to the district’s reputation for craftsmanship.
 
 ## Lower Hearth
 
 The Lower Hearth, located south of the Spillway, has a grittier but no less vibrant character.
 
 - Architecture and Streets:
-- Homes in the Lower Hearth are smaller and more modest, often built with reclaimed materials or simpler designs. The streets are lively but less polished, with colorful murals and street art reflecting the creativity and resilience of the residents.
+  - Homes in the Lower Hearth are smaller and more modest, often built with reclaimed materials or simpler designs. The streets are lively but less polished, with colorful murals and street art reflecting the creativity and resilience of the residents.
 - Markets and Street Fairs:
-- The Lower Hearth is known for its vibrant open-air markets and spontaneous street fairs. These gatherings showcase everything from handcrafted goods to exotic foods, with merchants, performers, and artisans adding to the district’s lively atmosphere.
+  - The Lower Hearth is known for its vibrant open-air markets and spontaneous street fairs. These gatherings showcase everything from handcrafted goods to exotic foods, with merchants, performers, and artisans adding to the district’s lively atmosphere.
 - Challenges and Resilience:
-- While the Lower Hearth struggles with the economic and social challenges of its proximity to the Spillway, its residents take immense pride in their ability to persevere. The strong sense of community ensures that neighbors look out for one another, sharing resources and support when needed.
+  - While the Lower Hearth struggles with the economic and social challenges of its proximity to the Spillway, its residents take immense pride in their ability to persevere. The strong sense of community ensures that neighbors look out for one another, sharing resources and support when needed.
 - Notable Areas:
-- The Spillgate Bazaar: A semi-permanent market near the border of the Spillway where vendors sell wares ranging from practical tools to handcrafted jewelry.
-- The Lantern Walk: A path lit by hanging lanterns at night, providing a safe and inviting route through the district while symbolizing the residents’ determination to find light in the darkness.
+  - The Spillgate Bazaar: A semi-permanent market near the border of the Spillway where vendors sell wares ranging from practical tools to handcrafted jewelry.
+  - The Lantern Walk: A path lit by hanging lanterns at night, providing a safe and inviting route through the district while symbolizing the residents’ determination to find light in the darkness.
 
 ## Life in Hearthstone
 
@@ -74,7 +74,7 @@ Hearthstone’s proximity to Temple Way allows its residents to participate in t
 
 ## Spireview
 
-Hearthstone’s skilled laborers and artisans often work on contracts for the [[The Sunspear Legion]] and other military operations in Spireview, creating weapons, armor, and other supplies.
+Hearthstone’s skilled laborers and artisans often work on contracts for the [[The Sunspear Legion|Sunspear Legion]] and other military operations in Spireview, creating weapons, armor, and other supplies.
 
 ## The Spillway
 

@@ -53,7 +53,7 @@ The Cult of the Flowing Tide is dedicated to Tirilan’s principles of transform
 - Domain: Decay, entropy, inevitability, and the end.
 - Symbol: A wilted flower or a crumbling stone.
 
-Mordrith, the Shadow of Entropy, is a deity of decay, representing the slow but inevitable breakdown of all things. While often feared, Mordrith is not seen as malicious; rather, he is an impartial force that embodies the natural end of all things, from life and material to dreams and ambitions. His followers, the Ashbound, believe that everything must one day return to the earth, honoring Mordrith by embracing simplicity, humility, and detachment from the material. They see their god as a reminder of life’s impermanence, approaching life with a reverence for decay and an understanding of its necessity.
+Mordrith, the Shadow of Entropy, is a deity of decay, representing the slow but inevitable breakdown of all things. While often feared, Mordrith is not seen as malicious; rather, they are an impartial force that embodies the natural end of all things, from life and material to dreams and ambitions. Their followers, the Ashbound, believe that everything must one day return to the earth, honoring Mordrith by embracing simplicity, humility, and detachment from the material. They see their god as a reminder of life’s impermanence, approaching life with a reverence for decay and an understanding of its necessity.
 
 ## Cult of the Ashbound
 
@@ -74,7 +74,7 @@ Vaylis, the Weaver of Paradox, embodies the concept of duality and contradiction
 The Paradox Seekers embrace the mysteries of duality, often living lives that balance contradictory principles. They believe that wisdom is found through understanding opposites and that embracing both sides of any situation leads to true insight. Paradox Seekers are philosophers, mystics, and artists who view the blending of opposites as a pathway to enlightenment. They often gather in secret to debate and explore paradoxes, using riddles and puzzles as a means to honor Vaylis.
 
 - Practices and Beliefs: The Paradox Seekers use meditation, debate, and art to explore dualities, creating symbols and stories that reflect the tension between opposing forces. They may take on contradictory roles, such as healer and warrior, to explore balance in all aspects of life.
-- Holy Days: The Eclipse of Paradox is celebrated when one of Ahvantir’s moons eclipses the other, symbolizing the coexistence of light and shadow. Followers gather to discuss paradoxes, exchange riddles, and perform rituals that embody opposites, such as mixing fire and water or silence and sound.
+- Holy Days: The Eclipse of Paradox is celebrated when one of Ahvantir’s moons eclipses another, symbolizing the coexistence of light and shadow. Followers gather to discuss paradoxes, exchange riddles, and perform rituals that embody opposites, such as mixing fire and water or silence and sound.
 
 ## Interactions Among the Four Primordials
 

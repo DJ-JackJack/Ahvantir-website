@@ -19,24 +19,24 @@ These pylons allow users to “jump” from one point to another within seconds,
 
 Using a Tetherjump is a simple but thrilling process that combines arcane technology, spiritual alignment, and a touch of the unexpected:
 
-## 1. Activation and Connection
+### 1. Activation and Connection
 
 - To initiate a jump, travelers step onto a runic platform at the base of the Tetherjump pylon. The platform is a circular space inscribed with glowing runes that resonate with the city's ley energy. Travelers can feel a subtle hum of magic underfoot, a faint tingling that signals the pylon's connection to the ley lines.
 - At the center of the platform stands a crystal terminal, which acts as the control interface for selecting the desired destination. Users interact with the terminal by placing their hand on its surface, which causes a display of holographic runes to appear, listing the available destinations.
 - Authorized users, such as city officials, guild members, and those carrying the appropriate Tetherjump tokens, are able to access the system. Tokens are small, arcane-infused charms issued by the [[Runeguard]], encoded with a user’s identity and permissions.
 
-## 2. Charging and Alignment
+### 2. Charging and Alignment
 
 - Once the destination is selected, the pylon begins to charge, drawing arcane energy from the ley lines below. The runes on the platform start to glow brighter, shifting colors to match the energy signature of the target destination. This process, called alignment, typically takes only a few seconds but is crucial to ensure a safe and accurate teleportation.
 - During alignment, a protective aura forms around the traveler, creating a temporary shield against the unpredictable effects of ley line energy. The air around the platform becomes charged, with sparks of blue and silver light flickering in the air, creating an atmosphere that is both electrifying and slightly unsettling.
 - As the energy reaches its peak, a soft chime signals that the jump is ready.
 
-## 3. The Jump
+### 3. The Jump
 
 - When the jump is initiated, the traveler experiences a moment of weightlessness as their body is enveloped in a burst of ethereal light. The sensation is like being pulled gently through a narrow tunnel of shimmering energy, with the edges of reality blurring and shifting around them.
 - Within seconds, the traveler reappears at their destination, landing on a corresponding runic platform at the target pylon. The entire process is disorienting but surprisingly smooth, akin to passing through a veil of liquid light.
 
-## 4. Stabilization and Exit
+### 4. Stabilization and Exit
 
 - Upon arrival, there is a brief moment of disorientation as the traveler’s senses readjust to their new surroundings. The protective aura dissipates gradually, leaving behind a faint smell of ozone and a lingering tingle from the teleportation magic.
 - The runic platform at the arrival point flashes briefly to confirm a successful transit, and the traveler is free to step off and continue their journey.
@@ -45,21 +45,21 @@ Using a Tetherjump is a simple but thrilling process that combines arcane techno
 
 The Tetherjump network in Aru’Mas is divided into different types of pylons, each serving a specific function and audience:
 
-## 1. Public Tetherjumps
+### 1. Public Tetherjumps
 
 - These pylons are accessible to the general public and are strategically located in major districts like the Far-Farewell Market, [[Heartspire]], and Guild Row.
 - Public Tetherjumps are designed for convenience and high capacity, with larger runic platforms capable of handling groups of travelers. They are frequently used by traders, tourists, and residents looking to move quickly between the city’s bustling areas.
 - Public pylons have more limited destinations, usually restricted to popular areas within the city. They operate with a small fee, often paid using multiversal currency or special tokens that can be purchased from kiosks near the pylons.
 
-## 2. Restricted Tetherjumps
+### 2. Restricted Tetherjumps
 
 - These pylons are reserved for official use, accessible only to government officials, the Runeguard, and authorized guild leaders. They are located in sensitive areas like the Council Chambers, Runeguard Citadel, and military barracks.
 - Restricted Tetherjumps are equipped with additional security measures, including arcane wards, identity checks, and monitoring by the Runeguard. They allow for quick deployment of personnel to critical locations in times of emergency or diplomatic urgency.
 - Access requires a special arcane token encoded with the user’s rank, purpose, and permissions, preventing unauthorized use.
 
-## 3. Emergency Tetherjumps
+### 3. Emergency Tetherjumps
 
-- Designed for rapid evacuation or emergency response, these pylons are located in areas prone to danger, such as the [[The Sunspear Legion]] barracks, the [[Order of Valor]] headquarters, and certain key outposts along the city’s borders.
+- Designed for rapid evacuation or emergency response, these pylons are located in areas prone to danger, such as the [[The Sunspear Legion|Sunspear Legion]] barracks, the [[Order of Valor]] headquarters, and certain key outposts along the city’s borders.
 - Emergency Tetherjumps can be activated by designated personnel and are designed for quick deployment of troops, medical evacuations, or urgent responses to spiritual breaches. They are equipped with powerful stabilizers to ensure safe transit even during magical anomalies.
 
 ## Tetherjump Tokens

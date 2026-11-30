@@ -16,7 +16,9 @@ This article discusses sensitive topics, including
 - The physical and psychological dangers of substance misuse
 - Exploitation and manipulation related to drug use
 
-Readers who may find these subjects distressing are encouraged to proceed with caution. The Haze is a potent, alchemically refined narcotic used by the cult-like gang [[All Are One]] to dominate the minds of their victims. Derived from the natural hallucinogen [[Crackle]], the Haze amplifies its predecessor’s effects into a more deliberate and insidious tool of control. Unlike Crackle, which is chaotic and unpredictable, the Haze is a focused weapon, crafted to serve as a means of indoctrination and spiritual manipulation.
+Readers who may find these subjects distressing are encouraged to proceed with caution.
+
+The Haze is a potent, alchemically refined narcotic used by the cult-like gang [[All Are One]] to dominate the minds of their victims. Derived from the natural hallucinogen [[Crackle]], the Haze amplifies its predecessor’s effects into a more deliberate and insidious tool of control. Unlike Crackle, which is chaotic and unpredictable, the Haze is a focused weapon, crafted to serve as a means of indoctrination and spiritual manipulation.
 
 ## Refinement and Effects
 

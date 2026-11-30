@@ -7,8 +7,6 @@ date_added: "2026-06-06"
 
 # Vast Green
 
-## The Vast Green
-
 The Vast Green is a plane of existence suffused with an abundance of positive energy and raw emotion. Though often mistaken for an idyllic paradise, it is a realm of overwhelming emotional intensity, untamed magic, and wild, shifting landscapes. The Vast Green is the polar opposite of the [[Faded Veil]], embodying vibrancy where its counterpart is bleakness. However, the dangers of this realm are no less potent, as its beauty can easily ensnare the unwary.
 
 ## Nature and Environment
@@ -23,18 +21,18 @@ The Vast Green is in constant motion, shaped by the emotions and energies within
 
 Despite its beauty, the Vast Green is not without peril. Many who enter find themselves lost in its emotional extremes or trapped by its inhabitants.
 
-## 1. Emotional Overload
+### 1. Emotional Overload
 
 - The Green’s magic amplifies all emotions, sometimes to dangerous levels. Even the most composed individuals may find themselves in fits of laughter, rage, or sorrow.
 - Long exposure can permanently alter a person’s emotional state, making it difficult for them to function in the Material Plane.
 
-## 2. Fey and Spirit Trickery
+### 2. Fey and Spirit Trickery
 
 - The realm is home to powerful fey, spirits, and other beings, many of whom see mortals as mere playthings.
 - Time in the Green flows unpredictably. A visitor may believe they’ve stayed for days, only to find years have passed in their world—or vice versa.
 - Fey bargains are dangerous. Some mortals must trade memories, emotions, or years of their life to escape the Green.
 
-## 3. The Call of the Green ("The Longing")
+### 3. The Call of the Green ("The Longing")
 
 - Many who leave the Green find the Material Plane dull and lifeless in comparison.
 - This longing manifests as melancholy, emotional detachment, or an obsession with returning.
@@ -44,7 +42,7 @@ Despite its beauty, the Vast Green is not without peril. Many who enter find the
 
 The Green is home to a variety of mystical beings, ranging from benevolent to cruel.
 
-## 1. The Fey Courts
+### 1. The Fey Courts
 
 The courts are a fey contrivance. Fey organise into them and no other kind of
 spirit does, binding themselves by allegiance, shared purpose and fealty — all
@@ -68,11 +66,11 @@ and the greater courts answer at last to the four that rule the Green:
 Within the Green the four monarchs act with complete authority. Above them stands
 only the King of Spirits, whom they are bound to obey as every spirit is.
 
-## 2. The Wild Spirits
+### 2. The Wild Spirits
 
 Unlike the fey, these beings are intrinsic parts of the Green itself. Some manifest as walking trees or whispering winds, while others remain unseen, influencing the world through visions and dreams.
 
-## 3. The Lost and the Changed
+### 3. The Lost and the Changed
 
 Many mortals who linger in the Green too long are transformed, becoming fey creatures or emotional beings with no memory of their past selves. Others return home but carry strange powers and unstable emotions.
 

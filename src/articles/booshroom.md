@@ -29,24 +29,24 @@ It flourishes in environments rich in decaying organic matter, feeding off the r
 
 When consumed, the Booshroom grants the user a temporary state of etherealness, allowing them to interact with ghosts and move through solid objects as though they were a spirit themselves. This effect lasts for up to 10 minutes, during which the user can experience the world as a wandering soul, slipping past barriers and communicating with lingering spirits.
 
-[spoiler=The Price of the Booshroom]
+### The Price of the Booshroom
+
 However, this experience comes at a steep cost. 1d8 hours after ingestion, the consumer falls into a deep unconscious state, as if teetering on the edge of life and death. They immediately begin making death-saving throws, even if they are otherwise unharmed. During this state, the user's spirit is believed to momentarily slip into the afterlife, and with a successful roll, they may encounter a deity or planar being who imparts guidance or a cryptic message that could alter their fate.
 
 The Booshroom’s effects are unpredictable, and many who consume it do not return from the experience. Though stabilizing the affected individual is theoretically possible, some healers report that those who ingest the fungus have already begun their journey into the beyond, and only divine intervention or extraordinary measures can truly save them.
-[/spoiler]
 
 ## Cultural Significance
 
 Throughout Ahvantir, the Booshroom holds a place of reverence, superstition, and controversy.
 
-- Shamans, spirit binders, and necromancers see it as a powerful tool for communing with the dead. Some sects of [[The Church of the Threefold Path|the Church of the Threefold Path]], particularly those devoted to [[Orenn]], believe consuming the fungus allows individuals to glimpse the weave of fate itself.
+- Shamans, spirit-binders, and necromancers see it as a powerful tool for communing with the dead. Some sects of [[The Church of the Threefold Path|the Church of the Threefold Path]], particularly those devoted to [[Orenn]], believe consuming the fungus allows individuals to glimpse the weave of fate itself.
 - The Fendfolk view the Booshroom as a sacred gift, meant only for those who wish to seek the wisdom of their ancestors. Its collection is often restricted to spiritual elders, who perform elaborate rites before harvesting one.
 - Criminals and thrill-seekers sometimes take the risk of consuming a Booshroom as a reckless act of bravado, hoping to return with knowledge or visions that could give them an edge.
 - Many scholars of Aru’Mas seek the fungus for study, fascinated by its connection to the afterlife and its apparent ability to pierce the veil between planes. However, the dangers associated with its use make it highly controversial in academic circles.
 
 ## Harvesting & Availability
 
-Due to its spectral nature, harvesting a Booshroom is no simple task. The fungus often vanishes at the slightest disturbance, fading into nothingness if not approached with care. Skilled foragers and spirit binders use specialized rituals or enchanted tools to stabilize the mushrooms long enough to collect them.
+Due to its spectral nature, harvesting a Booshroom is no simple task. The fungus often vanishes at the slightest disturbance, fading into nothingness if not approached with care. Skilled foragers and spirit-binders use specialized rituals or enchanted tools to stabilize the mushrooms long enough to collect them.
 
 Because of its extreme rarity and potent effects, a single Booshroom commands an exorbitant price on the black market. Some alchemists have attempted to extract its essence to create a safer alternative, but all known attempts have either failed or resulted in unstable, lethal concoctions.
 

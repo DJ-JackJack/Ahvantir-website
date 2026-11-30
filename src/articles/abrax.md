@@ -39,7 +39,7 @@ For children, the market stalls offer tiny amulets with carvings of a dog’s pa
 
 To comfort their children, many parents in Ahvantir have a gentle blessing they say, asking Abrax for his guidance and protection:
 
-"Wherever you wander, wherever you roam,
+“Wherever you wander, wherever you roam,
 
 May Abrax the Friendly bring you safely home.
 

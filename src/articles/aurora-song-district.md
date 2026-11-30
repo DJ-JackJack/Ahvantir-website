@@ -15,45 +15,45 @@ At the district’s heart lies the Oasis of Spirits, a lush park where spiritual
 
 The Aurora Song District is divided into several subdistricts, each with its own unique character and contributions to the district’s overall vibrancy.
 
-## 1. The Artisan’s Alley
+### 1. [[Artisan's Alley|The Artisan’s Alley]]
 
 A maze of workshops, studios, and galleries, Artisan’s Alley is where the city’s most skilled craftsmen and artists create and display their work.
 
 - Notable Features:
-- The Woven Canvas: A public gallery showcasing rotating collections of paintings, sculptures, and experimental art from both local and visiting artists.
-- Craftsmen’s Market: A weekly gathering where artisans sell handmade goods, from intricate jewelry to custom-forged weapons, each piece imbued with the maker’s personal flair.
+  - The Woven Canvas: A public gallery showcasing rotating collections of paintings, sculptures, and experimental art from both local and visiting artists.
+  - Craftsmen’s Market: A weekly gathering where artisans sell handmade goods, from intricate jewelry to custom-forged weapons, each piece imbued with the maker’s personal flair.
 - Atmosphere:
-- The air is filled with the hum of tools, the splash of paint, and the murmur of collaboration. The Alley is a place of tireless creativity, where projects take shape under the eager hands of their creators.
+  - The air is filled with the hum of tools, the splash of paint, and the murmur of collaboration. The Alley is a place of tireless creativity, where projects take shape under the eager hands of their creators.
 
-## 2. The Performers’ Quarter
+### 2. [[The Performers' Quarter|The Performers’ Quarter]]
 
 The Performers’ Quarter is a hub of music, theater, and dance. Every corner of this subdistrict seems to echo with melodies or ring with applause.
 
 - Notable Venues:
-- The Gilded Stage: A renowned amphitheater that hosts large-scale performances, including plays, operas, and magical displays.
-- The Wandering Minstrel Tavern: A lively establishment where musicians and storytellers can perform in exchange for meals and drinks.
+  - The Gilded Stage: A renowned amphitheater that hosts large-scale performances, including plays, operas, and magical displays.
+  - The Wandering Minstrel Tavern: A lively establishment where musicians and storytellers can perform in exchange for meals and drinks.
 - Atmosphere:
-- The Quarter is a whirlwind of sound and movement. Street performers draw crowds with their acts, while laughter and applause spill from every tavern and theater.
+  - The Quarter is a whirlwind of sound and movement. Street performers draw crowds with their acts, while laughter and applause spill from every tavern and theater.
 
-## 3. The Inventor’s Haven
+### 3. The Inventor’s Haven
 
 A subdistrict dedicated to innovation and experimentation, Inventor’s Haven is where tinkerers, artificers, and alchemists push the boundaries of possibility.
 
 - Notable Features:
-- The Arcane Foundry: A workshop where magical and mechanical inventions are crafted, tested, and occasionally explode.
-- The Tinkerer’s Bazaar: A marketplace for unique gadgets, potions, and prototypes.
+  - The Arcane Foundry: A workshop where magical and mechanical inventions are crafted, tested, and occasionally explode.
+  - The Tinkerer’s Bazaar: A marketplace for unique gadgets, potions, and prototypes.
 - Atmosphere:
-- The Haven is alive with the clatter of gears, the [[Crackle|crackle]] of arcane energy, and the occasional startled yelp as an experiment goes awry. Its chaotic energy is a testament to the district’s adventurous spirit.
+  - The Haven is alive with the clatter of gears, the crackle of arcane energy, and the occasional startled yelp as an experiment goes awry. Its chaotic energy is a testament to the district’s adventurous spirit.
 
-## 4. The Oasis of Spirits
+### 4. [[The Oasis of Spirits]]
 
 At the heart of the district lies the Oasis of Spirits, a lush park that serves as both a sanctuary and a stage.
 
 - Notable Features:
-- The Dual Fountains: Symbolizing the harmony between the material and spiritual worlds, these fountains are a source of inspiration and wonder.
-- The Green Amphitheater: An open-air stage surrounded by flowering trees, hosting nightly performances that draw crowds from across the city.
+  - The Dual Fountains: Symbolizing the harmony between the material and spiritual worlds, these fountains are a source of inspiration and wonder.
+  - The Green Amphitheater: An open-air stage surrounded by flowering trees, hosting nightly performances that draw crowds from across the city.
 - Atmosphere:
-- During the day, the Oasis is a tranquil haven where artists sketch and musicians rehearse. At night, it transforms into a vibrant gathering space, illuminated by lanterns and filled with music and laughter.
+  - During the day, the Oasis is a tranquil haven where artists sketch and musicians rehearse. At night, it transforms into a vibrant gathering space, illuminated by lanterns and filled with music and laughter.
 
 ## Life in the Aurora Song District
 

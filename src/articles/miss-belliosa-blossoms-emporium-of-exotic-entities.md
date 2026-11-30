@@ -9,7 +9,7 @@ date_added: "2026-06-06"
 
 Miss Belliosa Blossom’s Emporium of Exotic Entities is a renowned pet shop in the [[Aurora Song District]] of Aru’Mas, specializing in the sale of rare, unusual, and sometimes dangerous creatures. The shop is famous for its immersive atmosphere, the mysterious origins of its stock, and the strict process by which prospective buyers are evaluated before acquiring a companion.
 
-The Emporium caters to a diverse clientele, including adventurers, scholars, spirit binders, and collectors of rare magical creatures. Many of its offerings are not native to the Material Plane, leading to speculation regarding Miss Blossom’s methods of procurement. The shop’s strict adoption policies ensure that only the most suitable owners are entrusted with its often magical and otherworldly inhabitants.
+The Emporium caters to a diverse clientele, including adventurers, scholars, spirit-binders, and collectors of rare magical creatures. Many of its offerings are not native to the Material Plane, leading to speculation regarding Miss Blossom’s methods of procurement. The shop’s strict adoption policies ensure that only the most suitable owners are entrusted with its often magical and otherworldly inhabitants.
 
 ## Proprietor: Miss Belliosa Blossom
 

@@ -27,7 +27,9 @@ The back of the home opens into a quaint courtyard, framed by a low stone wall w
 
 ## The Guestbook
 
-Prominently displayed on a small pedestal near the front door, Tarran's guestbook is a testament to the vibrant history of his home. Over the past eight years, nearly two hundred adventurers, merchants, and travelers have left their marks within its pages. Each entry tells a unique story—from heartfelt thanks written in flowing script to simple initials and crude sketches of swords, shields, or mythical creatures. Some pages bear the stains of long journeys: a splash of seawater, a smudge of ash, or the faint scent of exotic spices. One notable entry, penned by Clauchard Martenzel, a bard famously known by the mononym "Lyric," includes a short limerick that has since become a favorite tale among regulars. Tarran keeps the guestbook open to a fresh page, always ready to welcome the next story, ensuring that the legacy of his home continues to grow with every passing traveler. There once was a ranger named Finn
+Prominently displayed on a small pedestal near the front door, Tarran's guestbook is a testament to the vibrant history of his home. Over the past eight years, nearly two hundred adventurers, merchants, and travelers have left their marks within its pages. Each entry tells a unique story—from heartfelt thanks written in flowing script to simple initials and crude sketches of swords, shields, or mythical creatures. Some pages bear the stains of long journeys: a splash of seawater, a smudge of ash, or the faint scent of exotic spices. One notable entry, penned by Clauchard Martenzel, a bard famously known by the mononym "Lyric," includes a short limerick that has since become a favorite tale among regulars. Tarran keeps the guestbook open to a fresh page, always ready to welcome the next story, ensuring that the legacy of his home continues to grow with every passing traveler.
+
+There once was a ranger named Finn
 
 Whose kindness brought travelers in.
 
@@ -38,10 +40,6 @@ Left him bound to his bed,
 His friends had to leave him tucked in.
 
 — Clauchard Martenzel
-
-- Type: House
-- Parent Location: [[Lower Hearthstone]]
-- Owner: [[Tarran Finn]]
 
 ---
 

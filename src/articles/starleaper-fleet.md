@@ -11,19 +11,19 @@ The Starleaper Fleet is one of the most prestigious and enigmatic facets of Aru�
 
 ## Primary Missions of the Fleet
 
-## 1. Recruitment of Heroes
+### 1. Recruitment of Heroes
 
 The most public-facing role of the Starleaper Fleet is to seek out potential adventurers, scholars, and heroes from across the multiverse and invite them to Aru’Mas. The captains and crew of these vessels are charismatic representatives of the city, spreading tales of Aru’Mas’s opportunities for glory, fortune, and adventure. Their visits often inspire wonder and curiosity, drawing the bold and ambitious to follow them back to Fyrsteheim, the southeastern island of Ahvantir.
 
 In doing so, the Fleet not only reinforces the city’s reputation as a beacon for adventurers but also ensures a steady influx of talent to tackle the challenges of Ahvantir and beyond.
 
-## 2. Transport Across the Realms
+### 2. Transport Across the Realms
 
 In addition to recruiting new arrivals, the Starleaper Fleet serves as a transport system for adventurers and dignitaries. Their routes often include stops in allied realms or newly discovered worlds, offering safe passage to and from Aru’Mas. Each vessel is outfitted with accommodations to ensure passengers are well-cared for during their journey, often reflecting the city’s emphasis on hospitality and inclusivity.
 
 This transport role extends to the city’s broader diplomatic efforts, with the Fleet frequently carrying envoys, negotiators, and emissaries who represent Aru’Mas in multiversal politics.
 
-## 3. Exploration and Intelligence Gathering
+### 3. Exploration and Intelligence Gathering
 
 Behind the Fleet’s glamorous exterior lies a more covert purpose: the collection of data on the worlds they visit. Crews meticulously record information about:
 
@@ -33,7 +33,7 @@ Behind the Fleet’s glamorous exterior lies a more covert purpose: the collecti
 
 In worlds deemed of particular interest or concern, the Fleet discreetly leaves behind informants or agents who integrate into local societies to gather intelligence over time. These agents report back to Aru’Mas through secure and magical means, ensuring the city remains informed about potential dangers or opportunities in the multiverse.
 
-## 4. Multiversal Trade and Commerce
+### 4. Multiversal Trade and Commerce
 
 The Starleaper Fleet plays a critical role in Aru’Mas’s economy, acting as couriers for goods traded between the city and its far-flung partners across the realms. These goods often include:
 

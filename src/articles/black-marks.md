@@ -84,7 +84,7 @@ rust. A mark that looks deliberate has failed before it has been read.
 | **The Hook** | Buyable, and knows exactly what they are | Approach direct, bring coin, assume they will sell you to the next buyer. |
 | **The Collar** | Owed to the Grasp through debt | Do not rob, harm or frighten. A faucet, not a purse. |
 | **The Dry Well** | Looks fat, is empty. Already bled | Spend your time elsewhere, and know the Legion may still be watching it. |
-| **The Open Mouth** | Talks to the [[The Sunspear Legion]] | Nothing said in front of them, nothing sold to them. |
+| **The Open Mouth** | Talks to the [[The Sunspear Legion|Sunspear Legion]] | Nothing said in front of them, nothing sold to them. |
 | **The Bent Spear** | A Legionnaire who takes coin | Approachable, at a price, and never in daylight. |
 | **The Scar** | The [[Hand of Throk]] is working this | Expect interference, expect no killing, expect them to be better at it than you. |
 | **The Net** | Bait. Somebody is watching | Walk past. |
@@ -291,7 +291,7 @@ are and how awkwardly it sits beside its neighbours. Who coined it is almost nev
 
 ## What the Legion Sees
 
-Nothing. The [[The Sunspear Legion]] holds no codebook and has never assembled one. There is no
+Nothing. The [[The Sunspear Legion|Sunspear Legion]] holds no codebook and has never assembled one. There is no
 office that collects marks, no file of glyphs matched to names, no officer whose duty it is to walk
 a lane and read the doorframes.
 

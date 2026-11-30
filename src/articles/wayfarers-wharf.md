@@ -2,6 +2,7 @@
 title: "Wayfarers Wharf"
 category: locations
 tags: [district-site, driftmoor-haven, aru-mas]
+aliases: ["Wayfarer's Wharf", "Wayfarer’s Wharf", "The Wayfarer's Wharf"]
 date_added: "2026-06-06"
 ---
 
@@ -13,12 +14,12 @@ Nestled within the bustling district of [[Driftmoor Haven]], Wayfarer’s Wharf 
 
 ## Floating Platforms
 
-The centerpiece of the Wharf is its floating platforms, immense structures of wood and enchanted metal that hover above the waterline. These platforms are suspended by a combination of [[Runic Steel]] tethers and gravity-defying enchantments, allowing them to adjust height depending on the size of the vessel being serviced.
+The centerpiece of the Wharf is its floating platforms, immense structures of wood and enchanted metal that hover above the waterline. These platforms are suspended by a combination of [[Rune Steel]] tethers and gravity-defying enchantments, allowing them to adjust height depending on the size of the vessel being serviced.
 
 - Platform Size and Purpose:
-- Each platform is large enough to accommodate even the most imposing astral vessels. Smaller platforms are reserved for nimble planar craft or ferries shuttling goods to and from larger ships.
+  - Each platform is large enough to accommodate even the most imposing astral vessels. Smaller platforms are reserved for nimble planar craft or ferries shuttling goods to and from larger ships.
 - Enchanted Stability:
-- The platforms hum faintly with magic, ensuring that they remain stable even under heavy loads. However, violent storms or magical interference can disrupt their balance, making work on the Wharf a high-risk endeavor.
+  - The platforms hum faintly with magic, ensuring that they remain stable even under heavy loads. However, violent storms or magical interference can disrupt their balance, making work on the Wharf a high-risk endeavor.
 
 ## Precarious Walkways
 
@@ -33,11 +34,11 @@ Massive cranes, operated both manually and magically, loom over the platforms, l
 Wayfarer’s Wharf is a sensory overload, filled with the sights, sounds, and smells of a multiversal hub.
 
 - The Vessels:
-- From sleek planar skimmers to colossal astral dreadnoughts, the ships moored at the Wharf are as varied as the worlds they hail from. Their designs are as much a spectacle as their cargo: hulls of shimmering crystal, sails that catch the wind of the Astral Sea, and figureheads carved to resemble otherworldly beasts.
+  - From sleek planar skimmers to colossal astral dreadnoughts, the ships moored at the Wharf are as varied as the worlds they hail from. Their designs are as much a spectacle as their cargo: hulls of shimmering crystal, sails that catch the wind of the Astral Sea, and figureheads carved to resemble otherworldly beasts.
 - The Air:
-- The air hums with magic and crackles faintly from the static discharge of planar energy. The scent of saltwater mingles with exotic spices, oils, and the occasional acrid tang of alchemical reagents.
+  - The air hums with magic and crackles faintly from the static discharge of planar energy. The scent of saltwater mingles with exotic spices, oils, and the occasional acrid tang of alchemical reagents.
 - The People:
-- Adventurers fresh from voyages rub elbows with planar traders in vibrant garb, while dockworkers haul crates under the watchful eye of crane operators. The Wharf is alive with a cacophony of shouts, laughter, and the clinking of coins changing hands.
+  - Adventurers fresh from voyages rub elbows with planar traders in vibrant garb, while dockworkers haul crates under the watchful eye of crane operators. The Wharf is alive with a cacophony of shouts, laughter, and the clinking of coins changing hands.
 
 ## Life and Work on the Wharf
 
@@ -82,7 +83,7 @@ The Wharf is a frequent subject for the city’s artists and storytellers, who a
 ## Superstitions and Practices
 
 - Blessings of [[Yan Bo Tog]]: Before setting sail or unloading cargo, workers often pour a small measure of water from the harbor into the sea as an offering to Yan Bo Tog, the spirit of the harbor, for safe passage and success.
-- The Charm of the Tethers: Many wear small charms crafted from scraps of Runic Steel used in the tethers, believing they protect against accidents and planar disruptions.
+- The Charm of the Tethers: Many wear small charms crafted from scraps of Rune Steel used in the tethers, believing they protect against accidents and planar disruptions.
 
 ---
 

@@ -31,14 +31,14 @@ The Fadu-Asai are bound by their own ancient and unbreakable code. They do not a
 The Fadu-Asai manifest as towering, ape-like beings, their imposing forms designed to strike awe and terror.
 
 - Physical Form:
-- Massive, muscular bodies covered in coarse fur that ranges in color from obsidian black to deep ash gray.
-- Arms disproportionately long and powerful, capable of shattering even the most resilient spiritual forms.
-- A hunched gait that belies their immense speed and agility.
+  - Massive, muscular bodies covered in coarse fur that ranges in color from obsidian black to deep ash gray.
+  - Arms disproportionately long and powerful, capable of shattering even the most resilient spiritual forms.
+  - A hunched gait that belies their immense speed and agility.
 - Masked Faces:
-- Each Fadu-Asai wears a carved mask depicting a mythical or symbolic figure. The masks are intricately detailed, appearing ancient and weathered, as if carved from stone or bone. These masks are believed to hold spiritual significance, embodying concepts such as judgment, mercy, or wrath.
-- Expressionless Yet Piercing: Though the masks have no moving features, their presence conveys an unsettling sense of being watched, weighed, and judged.
+  - Each Fadu-Asai wears a carved mask depicting a mythical or symbolic figure. The masks are intricately detailed, appearing ancient and weathered, as if carved from stone or bone. These masks are believed to hold spiritual significance, embodying concepts such as judgment, mercy, or wrath.
+  - Expressionless Yet Piercing: Though the masks have no moving features, their presence conveys an unsettling sense of being watched, weighed, and judged.
 - Aura of Authority:
-- Fadu-Asai radiate an overwhelming aura of authority and inevitability. Their mere presence can silence even the most chaotic of spirits and compel reluctant entities to confess their transgressions.
+  - Fadu-Asai radiate an overwhelming aura of authority and inevitability. Their mere presence can silence even the most chaotic of spirits and compel reluctant entities to confess their transgressions.
 
 ## Behavior and Actions
 
@@ -47,20 +47,20 @@ The Fadu-Asai manifest as towering, ape-like beings, their imposing forms design
 The Fadu-Asai are highly active in the spiritual realm, their movements and judgments often the subject of hushed whispers among spirits. When a spirit violates a Pact, the Fadu-Asai appear without warning, descending upon the offender with unerring precision.
 
 - Judgment Ritual:
-- Before enacting punishment, the Fadu-Asai perform a ritualistic act of judgment. This may involve marking the transgressor with glowing runes or speaking in an ancient, indecipherable tongue that resonates with the force of law itself.
+  - Before enacting punishment, the Fadu-Asai perform a ritualistic act of judgment. This may involve marking the transgressor with glowing runes or speaking in an ancient, indecipherable tongue that resonates with the force of law itself.
 - Punishment:
 - The Fadu-Asai’s punishments vary in severity depending on the breach:
-- Lesser Transgressions: The offending spirit may be marked with a curse, limiting their power or binding them to a servitude pact.
-- Grievous Violations: Spirits who cause widespread harm or disrupt the balance of Ahvantir are unmade entirely, their essence scattered to the winds.
+  - Lesser Transgressions: The offending spirit may be marked with a curse, limiting their power or binding them to a servitude pact.
+  - Grievous Violations: Spirits who cause widespread harm or disrupt the balance of Ahvantir are unmade entirely, their essence scattered to the winds.
 
 ## Rare Mortal Interactions
 
 Though their domain is primarily the spiritual realm, the Fadu-Asai occasionally appear in the mortal world. These encounters are rare and often coincide with grave breaches of Pacts involving mortals or widespread spiritual imbalance.
 
 - Presence in the Mortal World:
-- When the Fadu-Asai manifest physically, their arrival is often accompanied by unnatural phenomena—shifts in weather, oppressive silence, or flickering light. Mortals who witness them report feeling an overwhelming sense of dread.
+  - When the Fadu-Asai manifest physically, their arrival is often accompanied by unnatural phenomena—shifts in weather, oppressive silence, or flickering light. Mortals who witness them report feeling an overwhelming sense of dread.
 - Mortal Perceptions:
-- To mortals, the Fadu-Asai represent both hope and fear. While their actions are just, their methods are relentless, and their appearance often portends great upheaval.
+  - To mortals, the Fadu-Asai represent both hope and fear. While their actions are just, their methods are relentless, and their appearance often portends great upheaval.
 
 ## Legends and Stories
 

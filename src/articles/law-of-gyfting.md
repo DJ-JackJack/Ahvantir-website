@@ -27,7 +27,7 @@ The [[Spirits of Ahvantir|spirits of Ahvantir]] are believed to closely observe 
 ## Signs of Spirit Displeasure
 
 - Hauntings: Offenders may experience unsettling hauntings. The Once-Was, for example, may appear to those who fail to assist the vulnerable, acting as a reminder of lives lost due to neglect.
-- Mischief and Sabotage: Trickster spirits like the Nyrbi or other local entities may turn against those who break the Law, spoiling food stores, breaking tools, or creating minor disasters.
+- Mischief and Sabotage: The [[Nomads Hovel|Nyrbi]] or other local entities, offended, may turn against those who break the Law, spoiling food stores, breaking tools, or creating minor disasters.
 - Failed Crops: Farmers who hoard supplies during times of need may find their fields withering or their livestock falling ill, believed to be the work of angered [[Hearth Spirits|hearth spirits]] or Loci.
 - Personal Misfortune: Individuals may find themselves plagued by bad luck, accidents, or a sense of unease that refuses to lift until they make amends.
 

@@ -25,19 +25,19 @@ Unlike most gangs, the Iron Boots do not engage in traditional criminal enterpri
 
 - Initiation Ritual: Known as the March of Iron, new recruits must endure an unrelenting trial of endurance, carrying heavy loads over long distances while facing staged ambushes from senior members. Those who collapse or surrender are cast out, while those who endure are given their first iron-plated boots—a symbol of their new rank.
 - Leadership Structure:
-- The Commander – The supreme leader of the Iron Boots, ruling through sheer strength and tactical prowess.
-- Captains – High-ranking officers who oversee different districts and manage the deployment of their forces.
-- Sergeants – Field commanders who lead squads in enforcing gang laws, handling bounties, and securing contracts.
-- Grunts – The rank-and-file members, each trained in combat, tactics, and survival.
-- Treads – New initiates undergoing their trials before being granted full membership.
+  - The Commander – The supreme leader of the Iron Boots, ruling through sheer strength and tactical prowess.
+  - Captains – High-ranking officers who oversee different districts and manage the deployment of their forces.
+  - Sergeants – Field commanders who lead squads in enforcing gang laws, handling bounties, and securing contracts.
+  - Grunts – The rank-and-file members, each trained in combat, tactics, and survival.
+  - Treads – New initiates undergoing their trials before being granted full membership.
 
 ## Relationships with Other Gangs
 
 As the unofficial enforcers of Ragmarket, the Iron Boots maintain a complex relationship with the city’s other criminal factions:
 
-- Dragon’s Claws: A grudging respect exists between these two structured organizations. While the Claws focus on profit and control, the Boots ensure that their dealings do not lead to total anarchy. They occasionally work together to suppress upstart factions that threaten the status quo.
-- [[Creeping Green]] : The Iron Boots view the Creeping Green as dangerous extremists whose attacks on industry and infrastructure threaten the stability of Ragmarket. Whenever the Green strikes against an establishment under the Boots’ protection, swift retribution follows.
-- [[All Are One]] : The gang sees All Are One as the single greatest threat to Ragmarket. [[The Haze]]’s ability to break minds and remove individual will is an existential danger to their leadership structure, and the Iron Boots aggressively hunt down any suspected cult activity in their territory.
+- [[Dragon's Claws]]: A grudging respect exists between these two structured organizations. While the Claws focus on profit and control, the Boots ensure that their dealings do not lead to total anarchy. They occasionally work together to suppress upstart factions that threaten the status quo.
+- [[Creeping Green]]: The Iron Boots view the Creeping Green as dangerous extremists whose attacks on industry and infrastructure threaten the stability of Ragmarket. Whenever the Green strikes against an establishment under the Boots’ protection, swift retribution follows.
+- [[All Are One]]: The gang sees All Are One as the single greatest threat to Ragmarket. [[The Haze]]’s ability to break minds and remove individual will is an existential danger to their leadership structure, and the Iron Boots aggressively hunt down any suspected cult activity in their territory.
 
 ## Influence in Aru’Mas Beyond Ragmarket
 
@@ -45,7 +45,7 @@ While their strongest presence remains in Ragmarket, the Iron Boots have extende
 
 - [[The Spillway]] – The gang operates here as de facto law enforcement, offering protection to the desperate and enforcing an uneasy order in exchange for payment.
 - [[Driftmoor Haven]] – The Boots maintain ties with mercenary companies and dockworkers who rely on their strength to keep their operations secure. While not dominant here, their presence is significant.
-- [[Stonegate]] – Given its proximity to the [[Spiritsway Passage]] , the Boots maintain a small force here to watch over key travelers and ensure that no trouble spills into their domain.
+- [[Stonegate]] – Given its proximity to the [[Spiritsway Passage]], the Boots maintain a small force here to watch over key travelers and ensure that no trouble spills into their domain.
 - [[Temple Way]] – The Iron Boots have begun making inroads among certain militant religious factions who see their strength as a necessary force for maintaining order.
 
 ## Conclusion

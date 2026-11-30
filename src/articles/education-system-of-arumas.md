@@ -24,7 +24,7 @@ The city mandates free public education for all children between the ages of 5 a
 
 Students who excel in particular subjects are encouraged to pursue further education through apprenticeships, trade schools, or specialized academies.
 
-## 2. Adult Education & Literacy Programs
+### 2. Adult Education & Literacy Programs
 
 Aru’Mas offers a variety of programs to ensure that adults who missed early schooling or immigrants unfamiliar with local customs can integrate effectively into society. These classes are primarily held in public schools and temples, often taught by volunteers or clergy members.
 
@@ -36,7 +36,7 @@ Aru’Mas offers a variety of programs to ensure that adults who missed early sc
 
 Specialized evening courses are also available for adults seeking professional advancement in areas such as commerce, advanced mathematics, and spirit negotiations.
 
-## 3. Specialized Trade Schools
+### 3. Specialized Trade Schools
 
 For those who complete basic education, Aru’Mas offers an extensive network of trade schools that provide practical training for a nominal fee. Many of these institutions are affiliated with professional guilds, ensuring a seamless transition from education to employment.
 
@@ -50,7 +50,7 @@ For those who complete basic education, Aru’Mas offers an extensive network of
 
 Many trade schools operate apprenticeship programs that place students in established businesses for hands-on experience.
 
-## 4. Arrandak Academy for the Gifted Few
+### 4. Arrandak Academy for the Gifted Few
 
 The pinnacle of education in Aru’Mas, Arrandak Academy for the Gifted Few, is a prestigious university dedicated to magical, scholarly, and spiritual studies. Entry into the academy is highly competitive, requiring exceptional talent, noble sponsorship, or outstanding academic achievement.
 
@@ -72,7 +72,7 @@ The pinnacle of education in Aru’Mas, Arrandak Academy for the Gifted Few, is 
 
 Arrandak Academy serves as a center for innovation and scholarship, drawing some of the brightest minds from across Ahvantir and beyond.
 
-## 5. Additional Educational Institutions & Mentorship Programs
+### 5. Additional Educational Institutions & Mentorship Programs
 
 Beyond formal schooling, various mentorship and independent study programs exist within Aru’Mas.
 

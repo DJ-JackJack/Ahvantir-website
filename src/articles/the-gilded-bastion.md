@@ -13,7 +13,7 @@ Seat of the [[Ilderas Dynasty]], Center of Governance, and Jewel of Aru’Mas
 
 Perched on its own island off the northeastern shore of the bay, the Gilded Bastion stands as the heart of governance, culture, and power within the city. Home to the Ilderas Royal Family and the Council of Aru’Mas, it is where laws are forged, alliances brokered, and the city’s future shaped. Its towering spires and gleaming domes reflect the grandeur of the ruling dynasty, a visible reminder of their enduring influence on Aru’Mas.
 
-A single, heavily guarded bridge connects the island to the mainland, serving as the only legal passage to the palace grounds. Wards of formidable magic shield the structure from threats both mortal and arcane, ensuring that neither sea nor sky offers an alternative route for unwelcome visitors. The surrounding waters are patrolled by elite guards, while ancient pacts with the spirits provide an additional layer of protection.
+The Royal Archway, a single heavily guarded bridge, connects the island to the mainland, serving as the only legal passage to the palace grounds. Wards of formidable magic shield the structure from threats both mortal and arcane, ensuring that neither sea nor sky offers an alternative route for unwelcome visitors. The surrounding waters are patrolled by elite guards, while ancient pacts with the spirits provide an additional layer of protection.
 
 ## Origins
 
@@ -37,7 +37,7 @@ Though the monarch of Aru’Mas shares power with the Council, the Ilderas famil
 - Legislation & Law Enforcement – The monarch’s influence over legislation ensures that laws align with both the city’s traditions and its evolving needs. The [[Order of Valor]] serves as the primary force implementing these laws, enforcing order and overseeing justice within the city.
 - Trade & Commerce – Economic prosperity is a key priority of the ruling family. By maintaining strong ties with the Merchants’ Guild, the monarchy ensures the regulation of tariffs, taxation, and trade policies, all while negotiating with foreign merchants to sustain Aru’Mas’s economic dominance.
 - Spiritual & Cultural Guidance – [[The Church of the Threefold Path]] is closely tied to the royal family, acting as a moral compass and guiding the spiritual well-being of the people. The monarch regularly attends ceremonies and ensures that different faiths are represented in [[Temple Way]], maintaining balance and unity.
-- Defense & Military Oversight – While the [[The Sunspear Legion]] commands the city’s forces, the royal family holds the ultimate authority in military affairs. From fortifying defenses to managing wartime logistics, the monarchy ensures that Aru’Mas remains safe from both external and internal threats.
+- Defense & Military Oversight – While the [[The Sunspear Legion|Sunspear Legion]] commands the city’s forces, the royal family holds the ultimate authority in military affairs. From fortifying defenses to managing wartime logistics, the monarchy ensures that Aru’Mas remains safe from both external and internal threats.
 - Crisis Management – The Gilded Bastion serves as the command center for handling crises, from natural disasters to political upheavals. The ruling family works with their advisors, spiritual leaders, and military commanders to devise solutions in times of unrest.
 
 ## Cultural Significance

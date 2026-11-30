@@ -30,14 +30,14 @@ While the Church’s temples remain the dominant centers of worship within the c
 
 Despite the Church’s largely open-minded stance, some groups within Aru’Mas are less accepting of the growing multiversal influence. Conservative factions within the Church and certain citizen-led groups express concerns over the potential dilution of the city’s spiritual identity and the risk of foreign ideologies undermining the unity of Aru’Mas.
 
-## 1. The Iron Banner Society
+### 1. The Iron Banner Society
 
 The Iron Banner Society is a faction of citizens and former Order of Valor members who believe in preserving Aru’Mas’ traditions and spiritual purity. They advocate for restricting foreign religions within the city, arguing that the presence of other deities could lead to moral decay or spiritual confusion. The Iron Banner Society sees the influence of otherworldly faiths as a possible threat to the teachings of Alor and a challenge to the city’s historical values of honor and resilience.
 
 - Key Beliefs: The Society argues that the influx of other beliefs undermines the values of [[Aru'Mas]] and poses a risk to the city’s sense of purpose. They advocate for tighter restrictions on foreign temples, emphasizing loyalty to the city’s original deities and traditions.
 - Actions and Influence: Although the Iron Banner Society does not have formal power, its members often voice their opinions at public gatherings, calling on the city’s leaders to limit the growth of foreign religions. They work quietly to promote their views, sometimes clashing with the Order of Wisdom over the importance of cultural exchange.
 
-## 2. The True Path Advocates
+### 2. The True Path Advocates
 
 A small but vocal group within the Church, the True Path Advocates are conservative followers of the Church of the Threefold Path who believe that Aru’Mas should focus exclusively on the teachings of Vesira, Orenn, and Alor. They argue that other deities distract from the path laid out by the Church’s deities, and they worry that the city’s prosperity has come at the expense of spiritual integrity.
 
@@ -48,14 +48,14 @@ A small but vocal group within the Church, the True Path Advocates are conservat
 
 To address these tensions and facilitate positive relations with other faiths, the Church of the Threefold Path has created a framework for multiversal dialogue and collaboration. This approach is intended to honor the city’s role as a multiversal hub while preserving the integrity of the Church’s teachings.
 
-## 1. The Circle of Unity
+### 1. The Circle of Unity
 
 The Circle of Unity is an interfaith council established by the Church, consisting of representatives from various foreign religions as well as members of each Order within the Church of the Threefold Path. This council meets regularly to discuss issues affecting Aru’Mas, share cultural knowledge, and promote mutual understanding among faiths.
 
 - Purpose and Mission: The Circle’s mission is to foster harmony and cooperation among the diverse beliefs within the city. By providing a forum for open dialogue, the Circle works to prevent misunderstandings and find solutions to potential conflicts between different religious groups.
 - Projects and Initiatives: The Circle of Unity organizes cultural exchanges, educational events, and cooperative projects. For instance, they sponsor interfaith charity drives and provide spiritual counseling to those navigating conflicts between their beliefs and the customs of Aru’Mas.
 
-## 2. Festivals and Cultural Events
+### 2. Festivals and Cultural Events
 
 To celebrate the diversity of Aru’Mas and promote respect among cultures, the Church and the city organize annual festivals where citizens and visitors can experience the traditions of other realms. These events often feature rituals, dances, and displays from various faiths, giving people the chance to explore foreign beliefs in a respectful environment.
 

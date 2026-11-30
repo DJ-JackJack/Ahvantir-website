@@ -19,7 +19,7 @@ The brightest star is the kicked foot — magnitude −0.89, nineteenth in the s
 
 It is a low figure. Everything in it lies between declination −25 and −43, which from Aru'Mas means the whole dancer tops out around twenty-five degrees and the planted foot never gets above seven. For a few hours on the right nights it is clear of the hills and complete; the rest of the time some part of it is in the murk or under the horizon.
 
-**The suns do not pass through it.** They stand in its *sign*, the stretch of road named for it, from **12 Embrathen** to **39 Embrathen** — the whole of the sign inside a single month. The dancer herself is nearly fifty degrees south of them.
+**The suns do not pass through it.** They stand in its *sign*, the stretch of road named for it, from **12 Embrathen** to **41 Embrathen** — the whole of the sign inside a single month. The dancer herself is nearly fifty degrees south of them.
 
 ## The Festival of Folly
 

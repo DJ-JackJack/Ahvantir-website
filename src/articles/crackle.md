@@ -27,8 +27,8 @@ Crackle is both a recreational drug and a tool for manipulation, exploited by cr
 - Appearance: Crackle is a brittle, crystalline substance that resembles rock candy, often shimmering with a faint metallic sheen.
 - Taste: It has a salty, irony taste that many users describe as unpleasant, though its effects quickly override any distaste.
 - Sources:
-- Natural Deposits: Found in veins deep within the mountains of Ahvantir, particularly in areas with high spiritual activity.
-- Cultivated Growth: Criminal organizations in Aru'Mas have developed methods to "grow" Crackle in controlled environments using alchemical processes and magical enhancements.
+  - Natural Deposits: Found in veins deep within the mountains of Ahvantir, particularly in areas with high spiritual activity.
+  - Cultivated Growth: Criminal organizations in Aru'Mas have developed methods to "grow" Crackle in controlled environments using alchemical processes and magical enhancements.
 
 ## Methods of Use
 
@@ -46,8 +46,8 @@ When shards of Crackle are crushed and pressed into a fresh wound, the substance
 - Catatonic State: Users enter a deep, unresponsive trance that can last for days.
 - Hallucinations: In this state, users experience vivid and immersive hallucinations that seem real to them. These visions can be actively manipulated by someone speaking into their ear, guiding the user’s perception of their dream-like world.
 - Risks:
-- Dehydration and Death: Extended trances can lead to death by dehydration if no one intervenes.
-- Overdose: Excessive use can cause internal organ failure, seizures, or cardiac arrest.
+  - Dehydration and Death: Extended trances can lead to death by dehydration if no one intervenes.
+  - Overdose: Excessive use can cause internal organ failure, seizures, or cardiac arrest.
 
 ## Cultural and Criminal Impact
 

@@ -28,17 +28,17 @@ Alabaster became High Priest of the Church of the Threefold Path after leading t
 
 As High Priest, Alabaster’s primary goals are deeply tied to the spiritual well-being of Aru’Mas and the preservation of the Old Pacts.
 
-## 1. Preservation of the Old Pacts
+### 1. Preservation of the Old Pacts
 
 - Alabaster is committed to maintaining the Old Pacts, the foundational agreements between the city’s people and the [[Spirits of Ahvantir|spirits of Ahvantir]]. He believes that these pacts are not just ancient traditions, but living agreements that ensure the city’s safety and prosperity.
 - He is actively involved in the annual Ritual of Renewal at the Heartspire, a grand ceremony that reinforces the Old Pacts and secures the spiritual balance of the city. Alabaster also leads negotiations with spirits when new pacts are needed, either for expanded spiritual protection or to resolve conflicts that arise within the city’s boundaries.
 
-## 2. Expansion of Spiritual Influence
+### 2. Expansion of Spiritual Influence
 
 - While Alabaster prioritizes maintaining balance, he also seeks to expand the church’s influence within the city. He has initiated several programs that offer free healing, education, and ritual training to residents, aiming to strengthen the city’s spiritual foundation.
 - Alabaster wants to ensure that the Church of the Threefold Path plays a more active role in the city’s diplomacy, both with multiversal visitors and with the various guilds and factions that shape Aru’Mas. He believes that spiritual guidance should inform not just internal policies, but also Aru’Mas’ interactions with the broader multiverse.
 
-## 3. Strengthening Spiritual Alliances
+### 3. Strengthening Spiritual Alliances
 
 - Alabaster believes that the spiritual forces of Ahvantir are key allies, not obstacles, in the city’s growth. He advocates for diplomatic engagement with powerful spirits, aiming to form new pacts that could provide arcane insights or enhanced protection against multiversal threats.
 - He seeks to build stronger alliances with the [[Order of Wisdom]], encouraging cooperation between scholars and spiritual mediators in understanding and harnessing Ahvantir’s spiritual energy.
@@ -47,12 +47,12 @@ As High Priest, Alabaster’s primary goals are deeply tied to the spiritual wel
 
 Despite his role as High Priest, Alabaster maintains a complex personal life, balancing his spiritual duties with personal connections that have significant implications for Aru’Mas’ political landscape.
 
-## 1. Family Ties
+### 1. Family Ties
 
 - Alabaster has a son, Kallian Sayn, who is a prominent member of the [[Order of Valor]]. Kallian is a talented warrior-priest, known for his skill in spiritual combat and his dedication to defending the city. The relationship between father and son is one of mutual respect, but also marked by tension—Kallian’s aggressive tactics often clash with Alabaster’s more diplomatic approach.
 - Alabaster is also rumored to have a distant cousin, Miryen Sayn, who is involved with the Nightblades, an adventurers' guild known for its shadowy dealings. While Alabaster publicly distances himself from Miryen’s activities, their family connection complicates his political alliances, particularly with factions wary of the Nightblades’ methods.
 
-## 2. Personal Beliefs and Practices
+### 2. Personal Beliefs and Practices
 
 - Alabaster is a devout practitioner of the Threefold Path, adhering strictly to its principles of harmony, wisdom, and valor. He regularly participates in personal rituals to maintain his spiritual attunement, often spending hours in meditation at the Heartspire.
 - Despite his position of power, Alabaster remains approachable, often seen engaging directly with citizens during festivals or rituals. He believes in the importance of being a visible leader, fostering trust between the church and the people of Aru’Mas.

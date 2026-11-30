@@ -29,15 +29,15 @@ Kadrin’s spectral presence is striking, his form a faintly glowing echo of the
 
 Kadrin’s spirit lingers not out of bitterness, but out of a desire to protect the integrity of the Horizon Watch Arena and inspire those who share his love of honorable combat. His actions are guided by a quiet sense of duty.
 
-## 1. A Guardian of Honor
+### 1. A Guardian of Honor
 
 Kadrin watches over the arena with an unseen vigilance, ensuring that combat within its walls adheres to the principles of fairness and respect. Fighters who cheat, use forbidden magic, or act dishonorably may feel an overwhelming sense of dread, as if they are being watched. In rare cases, Kadrin has appeared to confront those who commit such acts, his glowing rapier raised in silent judgment.
 
-## 2. A Mentor to Fighters
+### 2. A Mentor to Fighters
 
 Kadrin is believed to guide fighters who demonstrate exceptional dedication to their craft and principles. Some claim to have dreamt of Kadrin teaching them techniques or offering advice before critical matches. Others say they’ve felt his hand guiding their blade in moments of great need.
 
-## 3. A Warning to the Dishonorable
+### 3. A Warning to the Dishonorable
 
 Fighters who violate the arena’s rules may find ghostly footprints following them, hear the faint clink of a sword being drawn, or feel a cold breeze that seems to whisper disapproval. Those who persist in dishonor often find their careers mysteriously cut short, as though Kadrin himself has intervened.
 

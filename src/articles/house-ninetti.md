@@ -13,7 +13,7 @@ The Gilded Vein of [[Aru'Mas]]
 - Motto: “All Secrets Flow to Us”
 - Species: Officially Human and Elven Lineage
 - District Influence: [[Driftmoor Haven]], Crowns Approach
-- Allied Organizations: Far Farewell Trade Co-op, select branches of the Crown’s Civil Service
+- Allied Organizations: [[Far Farewell Trade Co-op]], select branches of the Crown’s Civil Service
 
 ## Overview
 

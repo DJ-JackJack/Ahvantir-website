@@ -35,15 +35,15 @@ The Yongrel’s power extends far beyond its physical form. It thrives on the ps
 
 The Yongrel rarely attacks directly, preferring to toy with its victims and feed on their growing despair. Its hunting patterns are methodical and cruel, designed to maximize the suffering of those it targets:
 
-## 1. Luring the Lost
+### 1. Luring the Lost
 
 The Yongrel often begins by targeting individuals who are already lost or stranded in the mountains. It disorients them further, leading them away from rescue by mimicking familiar voices or creating illusions of safety, such as the appearance of a cabin or campsite in the distance.
 
-## 2. Amplifying Desperation
+### 2. Amplifying Desperation
 
 Once isolated, the Yongrel intensifies its victims’ sense of hopelessness. Supplies seem to vanish, the weather grows colder, and hunger becomes unbearable. At this stage, the spirit delights in watching its prey spiral into despair and paranoia.
 
-## 3. The Final Chase
+### 3. The Final Chase
 
 When it finally chooses to reveal itself, the Yongrel pursues its victims relentlessly, herding them deeper into the wilderness. It rarely delivers the killing blow itself, preferring to let its prey succumb to the elements, hunger, or their own madness. For those it does kill, the Yongrel leaves no trace of their bodies, as though they were consumed entirely.
 

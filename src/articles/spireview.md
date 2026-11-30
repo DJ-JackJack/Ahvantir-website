@@ -7,34 +7,34 @@ date_added: "2026-06-06"
 
 # Spireview
 
-Spireview is the militarized heart of Aru’Mas, a district steeped in discipline, order, and purpose. It serves as the headquarters for the [[The Sunspear Legion]], the city’s military force, and the hub for strategic planning, law enforcement, and governance. Unlike the artistic vibrance of the [[Aurora Song District]] or the mercantile chaos of [[Driftmoor Haven]], Spireview is defined by its strict organization and unyielding focus on efficiency. Its residents, a mix of soldiers, administrators, and support staff, embody the spirit of duty that ensures Aru’Mas remains secure and resilient.
+Spireview is the militarized heart of Aru’Mas, a district steeped in discipline, order, and purpose. It hosts the operational command of the [[The Sunspear Legion|Sunspear Legion]], the city’s military force, and the hub for strategic planning, law enforcement, and governance. Unlike the artistic vibrance of the [[Aurora Song District]] or the mercantile chaos of [[Driftmoor Haven]], Spireview is defined by its strict organization and unyielding focus on efficiency. Its residents, a mix of soldiers, administrators, and support staff, embody the spirit of duty that ensures Aru’Mas remains secure and resilient.
 
 ## District Layout
 
 Spireview is divided into several subdistricts, each serving a distinct purpose. These areas are seamlessly integrated, forming a cohesive system that supports both military and civilian needs.
 
-## 1. The Command Quarter
+### 1. The Command Quarter
 
 The Command Quarter lies at the heart of Spireview, dominated by the towering [[Heartspire]], the district’s most iconic landmark.
 
-- The Heartspire: Rising high above the city, the Heartspire serves as the command center for the [[The Sunspear Legion]] and houses its leadership, war rooms, and training facilities. Its grandeur reflects the unity and strength of Aru’Mas, with banners displaying the Sunspear Legion’s crest fluttering from its walls.
+- The Heartspire: Rising high above the city, the Heartspire serves as the command center for the [[The Sunspear Legion|Sunspear Legion]] and houses its leadership, war rooms, and training facilities. Its grandeur reflects the unity and strength of Aru’Mas, with banners displaying the Sunspear Legion’s crest fluttering from its walls.
 - Administrative Offices: Surrounding the Heartspire are a series of administrative buildings where strategic plans are devised, citywide security is coordinated, and relations with other districts are managed. These offices are staffed by bureaucrats and strategists who work tirelessly to ensure the city runs smoothly.
 
-## 2. The Barracks District
+### 2. The Barracks District
 
 This subdistrict houses the majority of Spireview’s residents, primarily soldiers of the Sunspear Legion and their families.
 
 - Military Barracks: The barracks are practical and well-maintained, designed to accommodate soldiers of all ranks. They include shared mess halls, armories, and recreation areas where soldiers can unwind after long shifts.
 - Family Housing: Modest yet sturdy homes line the quieter streets of the Barracks District, providing residences for the families of legionnaires. These homes are functional but warm, reflecting the sense of community among the district’s residents.
 
-## 3. The Logistics Ward
+### 3. The Logistics Ward
 
 The Logistics Ward is the operational backbone of Spireview, where supplies are stored, managed, and distributed.
 
 - Warehouses: Massive warehouses store military equipment, trade goods, and supplies critical to the city’s operations. These warehouses are heavily guarded, ensuring the safety of valuable resources.
 - Merchant Leasing: Influential merchant guilds maintain contracts with the military to lease storage space in the warehouses, strengthening the economic ties between Spireview and other districts.
 
-## 4. The Central Control Hub
+### 4. The Central Control Hub
 
 This subdistrict is home to the [[Tetherjumps]] Central Control Building, a key facility for managing the city’s transportation network.
 

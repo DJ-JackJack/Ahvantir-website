@@ -25,7 +25,9 @@ Agatha’s life took a dramatic turn when she met Arthur Green, a skilled but lo
 
 Despite vehement opposition from House Chromewell, Agatha married Arthur, choosing love and companionship over her family’s rigid traditions. The marriage was widely regarded as scandalous among the nobility, as it broke centuries of elven lineage within the Chromewell family. Publicly, the family disapproved of the union, while privately they declared Arthur unworthy of their name. However, in a bold act of defiance, both Arthur and their eventual daughter, Elizabeth, adopted the Chromewell surname.
 
-Agatha's decision to marry Arthur Green became a symbol of her defiance against noble traditions, sparking both admiration and outrage.— Anonymous Historian
+Agatha's decision to marry Arthur Green became a symbol of her defiance against noble traditions, sparking both admiration and outrage.
+
+— Anonymous Historian
 
 While Agatha remained steadfast in her love and loyalty to her husband, the Chromewells refused to recognize the marriage as legitimate and declared that neither Arthur nor Elizabeth would be acknowledged as members of the house. This decision deepened the rift between Agatha and her family, as well as igniting public debates about the rigidity of noble traditions and the role of individuality within aristocratic families.
 

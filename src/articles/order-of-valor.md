@@ -7,7 +7,7 @@ date_added: "2026-06-06"
 
 # Order of Valor
 
-The Order of Valor is one of the three primary branches of [[The Church of the Threefold Path|the Church of the Threefold Path]] in [[Aru'Mas]], dedicated to [[Alor]], the Sentinel and Shield of the People. This Order is charged with the defense of the city, the protection of its people, and the upholding of justice. They operate as both elite defenders and moral guides, instilling a sense of duty, honor, and courage in their members. The Order of Valor is integral to the security of Aru'Mas, supporting both the city guard and the [[The Sunspear Legion]], and is often called upon during times of crisis or conflict.
+The Order of Valor is one of the three primary branches of [[The Church of the Threefold Path|the Church of the Threefold Path]] in [[Aru'Mas]], dedicated to [[Alor]], the Sentinel and Shield of the People. This Order is charged with the defense of the city, the protection of its people, and the upholding of justice. They operate as both elite defenders and moral guides, instilling a sense of duty, honor, and courage in their members. The Order of Valor is integral to the security of Aru'Mas, supporting both the city guard and the [[The Sunspear Legion|Sunspear Legion]], and is often called upon during times of crisis or conflict.
 
 ## Role and Responsibilities
 
@@ -21,27 +21,27 @@ The Order of Valor serves as the military and judicial arm of the Church, uphold
 
 The Order of Valor is a disciplined and hierarchical organization, structured to ensure that its members are well-trained, organized, and able to protect Aru’Mas effectively.
 
-## 1. High Warden
+### 1. High Warden
 
 - The High Warden is the leader of the Order of Valor, responsible for overseeing its operations and representing the Order within the Council of Aru'Mas. As the chief authority on military and law-enforcement matters, the High Warden is a respected figure who ensures the Order’s alignment with Alor’s values.
 - Responsibilities: The High Warden sets strategic goals, oversees major decisions, and maintains the Order’s standards of justice and protection. They also work closely with other city leaders to coordinate defense efforts and address any security threats facing Aru’Mas.
 
-## 2. Knight-Commanders
+### 2. Knight-Commanders
 
 - Knight-Commanders are experienced leaders who command sections of the Order within different districts or focus on specific tasks, such as law enforcement, patrols, or the protection of important landmarks. They ensure that the Order’s presence is felt across the city and provide tactical leadership in times of crisis.
 - Responsibilities: Knight-Commanders oversee the daily operations of their assigned districts, lead specialized units, and coordinate with other city forces. They also mentor Wardens and help enforce discipline, ensuring that members uphold the high standards of the Order.
 
-## 3. Wardens
+### 3. Wardens
 
 - Wardens are veteran members with significant combat experience. They act as trainers, mentors, and law enforcers, guiding recruits and ensuring the Order’s values are upheld. Wardens are skilled in both physical combat and moral discernment, exemplifying the virtues of Alor.
 - Responsibilities: Wardens manage training programs, oversee the armories, and lead patrols or special missions. They are also responsible for resolving local disputes and maintaining order within their assigned areas, acting as role models for newer members.
 
-## 4. Shields
+### 4. Shields
 
 - Shields are the core soldiers and protectors of the Order. They are skilled fighters trained to defend Aru'Mas and its people, acting as the first line of defense during times of conflict. They are also responsible for assisting in law enforcement and supporting the city guard.
 - Responsibilities: Shields perform regular patrols, respond to emergencies, and guard important locations. They work alongside Wardens and Knight-Commanders, ensuring the safety of citizens and helping uphold the Order’s mission of protection.
 
-## 5. Novices
+### 5. Novices
 
 - Novices are entry-level members and trainees who are undergoing intensive training in the Order’s combat techniques, moral teachings, and code of honor. They aspire to become full-fledged members of the Order and are mentored closely by Wardens.
 - Responsibilities: Novices perform practical tasks, assist in training exercises, and support senior members. They also engage in rigorous combat training and studies of Alor’s teachings, preparing themselves for future roles within the Order.

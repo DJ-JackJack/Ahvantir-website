@@ -19,11 +19,11 @@ It is a low figure and a dim one. Nothing in it beats magnitude 0.68, and the wh
 
 That is not a defect of the drawing. A memorial to people who drowned lies down where the water is.
 
-**The suns do not pass through it.** They stand in its *sign*, the stretch of their road named for it, from **19 Thirivale** to **3 Cindralis**. The figure itself is better than fifty degrees south of them. It stands highest at midnight around **6 Myrnselt**, and if you want to see it, that is the night and you will want a clear southern horizon.
+**The suns do not pass through it.** They stand in its *sign*, the stretch of their road named for it, from **15 Thirivale** to **43 Thirivale**. The figure itself is better than fifty degrees south of them. It stands highest at midnight around **6 Myrnselt**, and if you want to see it, that is the night and you will want a clear southern horizon.
 
 ## Nodd
 
-Nodd is the Warden-sovereign of [[The Dreaming|the Dreaming]], and they are not a deity. The distinction is not pedantry. A deity is sustained by worship and dies without it; Nodd is a spirit — a [[Loci]] of a scale nothing else in Ahvantir approaches, born of a place rather than a creature, and the place is the collective sleep of everyone who has ever slept here.
+Nodd is the Warden-sovereign of [[The Dreaming|the Dreaming]], and they are not a deity. The distinction is not pedantry. A deity is sustained by worship and dies without it; Nodd is a spirit — a [[Loci|Locus]] of a scale nothing else in Ahvantir approaches, born of a place rather than a creature, and the place is the collective sleep of everyone who has ever slept here.
 
 They were popular. That is the word for it. Humans liked them and spirits liked them, which is a short list of things true of both, and what made it possible was their power, their reach, and a neutrality that everyone was prepared to take at face value.
 

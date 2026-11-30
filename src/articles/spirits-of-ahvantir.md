@@ -41,7 +41,7 @@ This independence of existence is both the strength and the complexity of spirit
 
 Spirits vary enormously in power, from the simplest hearth-spirits — minor entities whose presence is barely distinguishable from the warmth of a well-kept fire — to entities like the Primordem, who shaped the political history of an entire archipelago, or Nodd, whose power rivals the deities of the established pantheons.
 
-The primary mechanism of spirit power is the Claim — the territory a spirit governs, shaped by the pacts and resonances that tie them to it. Within a Claim, a spirit's authority approaches absolute. A Warden at the heart of their territory can do things that would be impossible for them outside it. A Loci is, in some sense, indistinguishable from the place it inhabits — its power and its domain are the same thing.
+The primary mechanism of spirit power is the Claim — the territory a spirit governs, shaped by the pacts and resonances that tie them to it. Within a Claim, a spirit's authority approaches absolute. A Warden at the heart of their territory can do things that would be impossible for them outside it. A Locus is, in some sense, indistinguishable from the place it inhabits — its power and its domain are the same thing.
 
 Scale matters accordingly. A spirit whose domain is a single hearth is powerful in that hearth and nowhere else. A spirit whose domain is a mountain range is powerful across that entire range. Nodd, whose domain is the Dreaming — an entire plane — is sovereign over an expanse that has no mortal equivalent, which is why their power reaches a level that invites comparison to divinity even though the mechanisms are entirely different.
 
@@ -61,7 +61,7 @@ The spiritual taxonomy of Ahvantir is incomplete and contested, and the list bel
 
 **Wardens** — Among the most powerful native spirits, Wardens are entities that have established deep sovereignty over significant territories. They are shaped by long interaction with their domains and are often among the oldest spirits in any given region. [[Claims and Wardens]] sets out what a Claim is and what holding one means.
 
-**The Primordem** — Eleven spirits sealed beneath Aru'Mas, born from the specific emotional residue of the Landing War. A category unto themselves in terms of origin, nature, and threat. See [[The Primordem]] for full documentation.
+**The Primordem** — Twelve spirits sealed beneath Aru'Mas, eleven of them born from the specific emotional residue of the Landing War and the twelfth sealed separately. A category unto themselves in terms of origin, nature, and threat. See [[The Primordem]] for full documentation.
 
 ## What the Scholars Dispute
 
