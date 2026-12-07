@@ -11,11 +11,11 @@ The Sunspear, the smallest and fastest ship in the [[Starleaper Fleet]], is a ve
 
 ## Design and Features
 
-## Speed and Maneuverability
+### Speed and Maneuverability
 
 The Sunspear’s sleek design and cutting-edge magical propulsion systems allow it to outpace any other ship in the fleet. Built with lightweight but durable materials, its hull is etched with runes of aerodynamic enhancement and magical wind manipulation, ensuring that it moves with unparalleled swiftness through both the Astral Sea and planetary atmospheres.
 
-## Size and Crew
+### Size and Crew
 
 As the smallest ship in the fleet, the Sunspear requires a more compact crew than the larger Starleapers. Typically, it carries:
 
@@ -26,7 +26,7 @@ As the smallest ship in the fleet, the Sunspear requires a more compact crew tha
 
 The smaller crew allows for a more intimate and efficient operation, especially during high-stakes missions.
 
-## Diplomatic Refinement
+### Diplomatic Refinement
 
 The interior of the Sunspear is luxurious but practical, reflecting its dual purpose as a diplomatic vessel and a ship for critical missions. Key features include:
 

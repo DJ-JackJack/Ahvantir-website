@@ -13,19 +13,19 @@ Ragmarket is a haven for the city’s criminal underworld, a refuge for outcasts
 
 ## District Layout and Atmosphere
 
-## Architecture and Streets
+### Architecture and Streets
 
 - Patchwork Structures: Homes and businesses in Ragmarket are built from scavenged materials—scraps of wood, canvas, and sheet metal. Many are designed to be dismantled and moved on short notice, a reflection of the district’s transient nature.
 - Shifting Pathways: The district’s layout is a constantly evolving maze, with pathways rerouted overnight and entire sections disappearing as quickly as they appeared.
 - Guiding Symbols: Residents rely on a unique system of colored flags and shadow signs—symbols etched into walls or painted onto structures—to navigate the ever-changing landscape. Outsiders who fail to understand these signs often find themselves hopelessly lost.
 
-## Atmosphere
+### Atmosphere
 
 Ragmarket hums with a palpable tension, its streets alive with whispered deals, hushed conversations, and the faint clang of hidden forges. The air is heavy with smoke, the aroma of street food, and the acrid scent of desperation. Shadows seem to linger unnaturally, giving the district an ominous, shifting quality.
 
 ## Life in Ragmarket
 
-## The Residents
+### The Residents
 
 The people of Ragmarket are as varied as its chaotic streets, bound together by necessity and a shared rejection of the city’s formal authority.
 
@@ -36,7 +36,7 @@ The people of Ragmarket are as varied as its chaotic streets, bound together by 
 
 ## Economy and Trade
 
-## The Marketplace of Shadows
+### The Marketplace of Shadows
 
 Ragmarket’s economy revolves around its thriving black market, where almost anything can be bought or sold—for the right price.
 
@@ -46,14 +46,14 @@ Ragmarket’s economy revolves around its thriving black market, where almost an
 
 ## Gang-Enforced Justice
 
-## Factions and Power
+### Factions and Power
 
 In the absence of formal law, justice in Ragmarket is dictated by the gangs and factions that control its streets. These groups wield power through violence, intimidation, and a network of informants.
 
 - The [[Looming Grasp]]: One of the most feared factions in Ragmarket, this criminal syndicate enforces its will with ruthless efficiency. Known for its focus on wealth and secrecy, the Grasp deals harshly with anyone who jeopardizes its operations.
 - The [[Hand of Throk]]: Though not officially based in Ragmarket, this group’s altruistic but criminal activities often bring them into conflict with the district’s more ruthless elements.
 
-## Rules and Consequences
+### Rules and Consequences
 
 The gangs of Ragmarket maintain order through a loose system of unspoken rules:
 
@@ -65,22 +65,22 @@ Justice is often swift and brutal, with public displays of punishment serving as
 
 ## Culture and Identity
 
-## A Testament to Survival
+### A Testament to Survival
 
 Despite its grim reputation, Ragmarket is a testament to human resourcefulness and adaptability. Its residents have created a functioning society in the face of hardship, relying on trust, ingenuity, and a willingness to adapt.
 
-## Traditions and Rituals
+### Traditions and Rituals
 
 - The Trader’s Token: A small medallion given to those who prove their trustworthiness. Displaying this token can grant access to certain deals or safe passage through hostile areas.
 - The Shadow Feast: An annual gathering where food and stories are shared among the district’s residents, fostering a rare sense of unity.
 
 ## Perceptions of Ragmarket
 
-## From Within
+### From Within
 
 To its residents, Ragmarket is both a refuge and a trap. It offers freedom from the constraints of the city’s laws but demands constant vigilance and adaptability.
 
-## From Outside
+### From Outside
 
 To outsiders, Ragmarket is a den of thieves and criminals—a place of danger and lawlessness. Yet, for those in need of something that cannot be found elsewhere, it is also a place of opportunity.
 

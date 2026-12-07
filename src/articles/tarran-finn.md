@@ -49,13 +49,13 @@ Though Tarran Finn may never achieve the fame he once dreamed of, his contributi
 
 ## Mental characteristics
 
-## Morality & Philosophy
+### Morality & Philosophy
 
 Tarran lives by a simple creed: helping others succeed is the greatest success of all. He believes that every adventurer deserves a fair chance to prove themselves, and he takes pride in providing the guidance and support they need to thrive. Tarran’s ultimate goal, though he rarely admits it, is to one day prove his own worth by venturing beyond Aru’Mas and into the wider world of Ahvantir.
 
 ## Social
 
-## Contacts & Relations
+### Contacts & Relations
 
 - The Rookie Adventurers: Tarran is beloved by the city’s adventuring rookies, many of whom owe their early successes to his guidance. His journal is filled with stories of the people he has mentored.
 - Skiv (Ratfolk Guide): A local guide and acquaintance of Tarran, Skiv is one of the few people Tarran watches over closely. Though currently embroiled in trouble with the [[All Are One]] Gang, Tarran holds out hope for Skiv’s redemption.

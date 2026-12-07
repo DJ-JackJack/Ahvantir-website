@@ -11,11 +11,11 @@ The Goliath is the largest and most formidable vessel of the [[Starleaper Fleet]
 
 ## Design and Features
 
-## Immense Size and Capacity
+### Immense Size and Capacity
 
 The Goliath’s massive size dwarfs the other ships in the Fleet, allowing it to carry vast quantities of cargo or large numbers of passengers. Its lower decks are dedicated to storage, designed to hold everything from trade goods to food supplies, with modular compartments that can be rearranged to accommodate refugees and their belongings.
 
-## Defensive Capabilities
+### Defensive Capabilities
 
 The Goliath is outfitted with state-of-the-art defensive measures, making it the most resilient ship in the Fleet:
 
@@ -23,11 +23,11 @@ The Goliath is outfitted with state-of-the-art defensive measures, making it the
 - Barrier Shields: The ship’s magical barrier can repel energy-based and physical assaults, ensuring the safety of its crew and passengers.
 - Arcane Turrets: While not primarily a combat vessel, the Goliath is equipped with defensive turrets capable of firing bursts of concentrated magical energy to deter attackers or clear obstacles in its path.
 
-## Slow but Steady
+### Slow but Steady
 
 The Goliath’s immense size and heavy defensive measures make it significantly slower than the other ships in the Starleaper Fleet. However, its strength and dependability compensate for its lack of speed. The ship is known for being a steady presence in chaotic situations, able to hold its ground against nearly any threat.
 
-## Accommodations for Refugees
+### Accommodations for Refugees
 
 In addition to its cargo holds, the Goliath features specialized living quarters for displaced individuals. These quarters are simple but comfortable, with enough space to provide dignity and safety for hundreds of people. Enchanted kitchens and medical bays ensure that basic needs are met during long journeys, while communal areas offer space for rest and recovery.
 
@@ -49,7 +49,7 @@ The Goliath has become a symbol of hope for countless worlds, its arrival signal
 
 ## Crews and Command
 
-## Leadership and Crew
+### Leadership and Crew
 
 The Goliath’s size and complexity require a large and highly skilled crew. Key personnel include:
 
@@ -58,7 +58,7 @@ The Goliath’s size and complexity require a large and highly skilled crew. Key
 - Defenders: Trained warriors and mages responsible for protecting the ship and its passengers.
 - Medics and Counselors: Crewmembers skilled in healing magic and emotional support, providing care to those rescued by the Goliath.
 
-## Teamwork and Coordination
+### Teamwork and Coordination
 
 The crew of the Goliath works closely with other ships in the Fleet, often serving as the central hub during large-scale operations. Smaller ships like the [[Sunspear]] are sometimes used to scout or clear a path for the Goliath, ensuring its safe passage.
 

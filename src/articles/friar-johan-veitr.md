@@ -21,11 +21,11 @@ Initially disoriented, Johan interpreted his arrival as divine providence, belie
 
 ## Life in Aru'Mas
 
-## The Stall in Temple Way
+### The Stall in Temple Way
 
 Johan's modest stall is a simple setup amidst the grandeur of Temple Way. It features a crude wooden cross, a few hand-copied passages from the Bible, and a small collection plate. Despite his humble resources, Johan passionately preaches about his monotheistic faith to anyone willing to listen.
 
-## Reception by the People
+### Reception by the People
 
 The citizens of Aru'Mas view Johan as a curious oddity. Many attend his sermons out of fascination rather than genuine interest in conversion. His tales of a world without magic, governed solely by faith, intrigue scholars and theologians alike, while children are enchanted by his animated parables and stories.
 

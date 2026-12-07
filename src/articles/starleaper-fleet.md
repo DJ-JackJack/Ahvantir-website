@@ -68,15 +68,15 @@ Each ship is a seamless blend of form and function, with features including:
 
 ## The Starleaper Fleet’s Influence on Aru’Mas
 
-## Multiversal Reputation
+### Multiversal Reputation
 
 The Fleet is a key factor in Aru’Mas’s reputation as a city of adventure, opportunity, and diplomacy. Its captains and crew are seen as emissaries of the city’s ideals, and their successes are celebrated as collective victories for Aru’Mas.
 
-## Espionage and Security
+### Espionage and Security
 
 While its intelligence-gathering efforts are largely secret, the Fleet’s covert operations play a crucial role in safeguarding Aru’Mas from external threats. By staying informed about potential enemies, the city can act preemptively to protect its people and maintain its standing as a multiversal hub.
 
-## Cultural Exchange
+### Cultural Exchange
 
 The Fleet’s voyages also bring cultural exchange, introducing the people of Aru’Mas to new ideas, art, and traditions. The city’s Temple District and Far-Farewell Market often feature goods, performers, and practices brought back by the Fleet, enriching the city’s vibrant multicultural identity.
 

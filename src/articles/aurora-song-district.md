@@ -57,7 +57,7 @@ At the heart of the district lies the Oasis of Spirits, a lush park that serves 
 
 ## Life in the Aurora Song District
 
-## The Residents
+### The Residents
 
 The people of the Aurora Song District are as diverse and colorful as the district itself.
 
@@ -66,17 +66,17 @@ The people of the Aurora Song District are as diverse and colorful as the distri
 - Inventors and Innovators: Tinkerers, artificers, and alchemists work tirelessly to create the next breakthrough invention.
 - Merchants and Vendors: Street vendors and shopkeepers cater to both locals and visitors, selling everything from rare spices to magical trinkets.
 
-## Daily Atmosphere
+### Daily Atmosphere
 
-## Mornings
+### Mornings
 
 The district awakens with the gentle hum of activity as artisans open their workshops and performers rehearse in quiet corners of the Oasis. Street vendors set up their stalls, filling the air with the scent of fresh-baked pastries and exotic teas.
 
-## Afternoons
+### Afternoons
 
 By midday, the streets are alive with energy. Markets bustle with buyers and sellers, street performances draw crowds, and workshops hum with activity. The district is at its most vibrant, a sensory feast of color, sound, and aroma.
 
-## Evenings
+### Evenings
 
 As the sun sets, the district transforms. The Oasis of Spirits becomes a stage for dazzling performances, while taverns and theaters fill with patrons eager to be entertained. Lanterns cast a warm glow over the streets, creating a magical ambiance.
 

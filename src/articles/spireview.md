@@ -42,7 +42,7 @@ This subdistrict is home to the [[Tetherjumps]] Central Control Building, a key 
 
 ## Life in Spireview
 
-## The Residents
+### The Residents
 
 The people of Spireview are disciplined and focused, their lives shaped by the district’s militarized nature.
 
@@ -50,7 +50,7 @@ The people of Spireview are disciplined and focused, their lives shaped by the d
 - Military Families: Families of legionnaires contribute to the community, often working as merchants, artisans, or caretakers within the district.
 - Civilian Workers: A smaller but vital segment of the population includes scribes, engineers, and laborers who support the district’s operations.
 
-## Daily Atmosphere
+### Daily Atmosphere
 
 Spireview’s streets are orderly and bustling with purpose. Soldiers march in formation to training grounds, merchants deliver supplies to warehouses, and messengers shuttle between offices with updates and orders. The atmosphere is serious but not oppressive, marked by a quiet camaraderie and mutual respect.
 

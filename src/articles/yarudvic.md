@@ -46,15 +46,15 @@ Though not affiliated with the [[Order of Harmony]], Yarudvic has become an unof
 
 ## Rumors and Stories of Yarudvic
 
-## A Demonic Past
+### A Demonic Past
 
 Legends abound that Yarudvic was once a brutal demon prince, infamous for his cruelty and insatiable hunger for suffering. Some say he was cast out of the Abyss for unknown reasons, while others believe he chose exile after a moment of clarity or guilt. Yarudvic neither confirms nor denies these tales, responding only with a faint smile and a change of subject.
 
-## The Price of Admission
+### The Price of Admission
 
 It is whispered that those who seek refuge in the Last Chance must reveal their darkest secrets to Yarudvic before they are allowed entry. While this is untrue, the belief persists, adding an air of mystery to his sanctuary.
 
-## Protector of the Vulnerable
+### Protector of the Vulnerable
 
 Many stories tell of Yarudvic protecting the Last Chance and its inhabitants with terrifying ferocity. One tale speaks of a gang of thieves who tried to rob the inn; they were never seen again, though a faint scent of brimstone lingered in the air for days.
 

@@ -32,14 +32,14 @@ Crackle is both a recreational drug and a tool for manipulation, exploited by cr
 
 ## Methods of Use
 
-## Ingestion
+### Ingestion
 
 When consumed orally, Crackle induces a serene sense of calm coupled with a curious and exploratory mindset. This effect is accompanied by a mild "buzz" of energy, making users feel alert and focused.
 
 - Duration: Effects last for several hours, though the aftermath often includes exhaustion and irritability.
 - Addiction Potential: Crackle's euphoric calm and energy make it highly addictive, with users frequently increasing their doses to recapture the initial effects.
 
-## Injection (Pressed into Wounds)
+### Injection (Pressed into Wounds)
 
 When shards of Crackle are crushed and pressed into a fresh wound, the substance’s effects take a far darker turn.
 
@@ -51,14 +51,14 @@ When shards of Crackle are crushed and pressed into a fresh wound, the substance
 
 ## Cultural and Criminal Impact
 
-## In Aru’Mas
+### In Aru’Mas
 
 Crackle plays a significant role in the city’s underworld, particularly within Ragmarket, where its trade fuels much of the criminal economy.
 
 - Criminal Enterprises: The [[Looming Grasp]] is believed to be the primary distributor of Crackle in the city, maintaining tight control over its supply and cultivating dependence among its users.
 - Social Consequences: Crackle’s addictive properties have devastated many lives in Aru’Mas, particularly among the city’s lower classes, where desperation often drives people to experiment with the drug.
 
-## As a Tool of Control
+### As a Tool of Control
 
 The hallucinogenic effects of Crackle’s injection method make it a tool for manipulation and coercion.
 
@@ -67,14 +67,14 @@ The hallucinogenic effects of Crackle’s injection method make it a tool for ma
 
 ## Production and Distribution
 
-## Natural Mining
+### Natural Mining
 
 Crackle is extracted from veins in Ahvantir’s mountains, where its connection to spiritual energy makes its deposits sporadic and difficult to locate.
 
 - Dangerous Conditions: Mining Crackle is perilous due to its proximity to spiritual hotspots and the risk of exposure to the substance itself.
 - Smuggling: Once mined, Crackle is smuggled into the city through secret routes, bypassing the watchful eyes of the [[Runeguard]].
 
-## Cultivation in Aru’Mas
+### Cultivation in Aru’Mas
 
 Through alchemical ingenuity, criminal organizations in the city have developed methods to artificially grow Crackle.
 
@@ -83,14 +83,14 @@ Through alchemical ingenuity, criminal organizations in the city have developed 
 
 ## Law Enforcement and Public Perception
 
-## Efforts to Curb Crackle Use
+### Efforts to Curb Crackle Use
 
 The city’s authorities, including the [[Order of Valor]] and the Runeguard, are aware of Crackle’s devastating effects but struggle to combat its spread.
 
 - Enforcement Challenges: The transient nature of Ragmarket and the secrecy of its operations make rooting out Crackle production and distribution a near-impossible task.
 - Rehabilitation Programs: The [[Order of Harmony]] has established small-scale programs to help those addicted to Crackle, though the stigma and cost of treatment often deter people from seeking help.
 
-## Public Opinion
+### Public Opinion
 
 Crackle is viewed as a scourge among the city’s more affluent citizens, but within impoverished districts like the Spillway, its use is often seen as a tragic inevitability.
 

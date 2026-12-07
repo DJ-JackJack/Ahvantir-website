@@ -59,11 +59,11 @@ It is said that fighters who perform with exceptional honor and skill may receiv
 
 ## Legends and Tales
 
-## The Duelist’s Return
+### The Duelist’s Return
 
 One of the most famous stories tells of a young fighter who was grievously injured during a match. As their opponent moved in for the finishing blow, a glowing figure appeared behind the attacker, its blade parrying the strike and giving the injured fighter time to recover. Witnesses claimed it was Kadrin himself, intervening to protect a fighter who had shown exceptional honor earlier in the match.
 
-## The Ghost’s Challenge
+### The Ghost’s Challenge
 
 Another tale recounts the experience of a disgraced fighter who tried to re-enter the arena after years of cheating. The night before their match, they were visited by Kadrin’s spirit, who issued a silent challenge by raising his blade. The fighter, overwhelmed by guilt and fear, confessed their past deeds and withdrew from the match, leaving a note vowing to live honorably from then on.
 

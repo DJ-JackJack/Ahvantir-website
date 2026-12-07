@@ -13,7 +13,7 @@ The Royal Family of Aru'Mas holds a unique position of influence within the city
 
 ## Key Members of the Royal Family
 
-## King [[Voren Ilderas]]
+### King [[Voren Ilderas]]
 
 - Title: King of Aru'Mas
 - Age: 54
@@ -21,7 +21,7 @@ The Royal Family of Aru'Mas holds a unique position of influence within the city
 - Personality and Reputation: King Voren is known for his measured and pragmatic approach to leadership. He is seen as a stabilizing force in a city where multiversal politics, adventurers, and trade dynamics can create constant flux. His public image is that of a monarch who values order and tradition but is flexible enough to adapt to the rapidly changing needs of the city. However, he is sometimes criticized for his conservative stance on who can pass through Aru'Mas into the archipelago of Ahvantir. Many citizens see him as a fatherly figure—wise and steady—but others, especially among the more radical adventurers and traders, view him as somewhat cautious and unwilling to take risks.
 - Public Perception: The nobility holds King Voren in high regard, viewing him as a protector of their interests and the upholder of the city's traditions. Among the general populace, however, opinions are more mixed. While he is respected for his wisdom and diplomacy, his cautious nature sometimes frustrates those seeking quicker action or broader access to the wealth and opportunities that Ahvantir represents.
 
-## Queen [[Thara Ilderas]]
+### Queen [[Thara Ilderas]]
 
 - Title: Queen of Aru'Mas
 - Age: 50
@@ -29,15 +29,15 @@ The Royal Family of Aru'Mas holds a unique position of influence within the city
 - Personality and Reputation: Queen Thara is seen as a charismatic and compassionate leader who excels in diplomacy and public relations. She is beloved by the people for her frequent charity work and her involvement in improving the lives of the working class. Known for her intelligence and calm demeanor, Thara is adept at navigating complex political waters. Despite her noble status, she is a champion of Aru'Mas' multiversal identity, often advocating for greater cultural exchanges and fewer restrictions on who can enter the city.
 - Public Perception: Queen Thara is wildly popular with the general public and is often considered the heart of the royal family. Her charm and generosity have made her beloved by people from all walks of life, particularly in the lower classes, who see her as a caring and approachable figure. Even adventurers and traders, who sometimes bristle at the monarchy’s conservative policies, appreciate her openness and willingness to listen.
 
-## [[Heir Apparent|Crown Prince Kaelen]] Ilderas
+### [[Heir Apparent|Crown Prince Kaelen]] Ilderas
 
 - Title: Heir Apparent to the Throne
 - Age: 29
-- Role: As the heir to the throne, Crown Prince Kaelen has been groomed to take on the responsibilities of leadership from a young age. While he is still learning the ropes of governance, he has already proven himself a capable leader, particularly in areas of defense and foreign relations. Kaelen has also shown an interest in working with the adventurers’ guilds, a sign that he may one day favor loosening some of the restrictions surrounding access to Ahvantir.
-- Personality and Reputation: Kaelen is bold and ambitious, much like his mother, Queen Thara, but has inherited his father’s sense of duty and diplomacy. He has a reputation for being somewhat impatient with the slow-moving nature of traditional governance, and many see him as someone who will bring about significant changes when he ascends to the throne. Kaelen is also known for his prowess in combat and often trains with adventurers, occasionally joining them on minor quests, a rarity for someone of royal blood. This hands-on approach has endeared him to many.
-- Public Perception: Among the youth and the more adventurous spirits of the city, Kaelen is highly admired. He represents a younger, more dynamic generation of leadership that many believe could steer Aru'Mas into a new golden age of adventure and expansion. The nobility, however, is cautious about his seemingly impulsive tendencies, fearing that he might disrupt the delicate balance that King Voren has worked hard to maintain. Nonetheless, Kaelen’s popularity continues to grow, especially among adventurers and guild members who see him as a potential ally.
+- Role: As the heir to the throne, Crown Prince Kaelen has been groomed to take on the responsibilities of leadership from a young age. While he is still learning the ropes of governance, he has already proven himself a capable leader, particularly in areas of defense and foreign relations. Kaelen has also shown an interest in working with the adventurers’ guilds, a sign that he may one day favor loosening some of the restrictions surrounding access to Ahvantir. King Voren routinely seats him on the ruling council in his own stead, which gives the heir a voice in the chamber without a seat of his own.
+- Personality and Reputation: Kaelen is bold and ambitious, much like his mother, Queen Thara, but has inherited his father’s sense of duty and diplomacy, though he spends that diplomacy where he holds leverage and abandons it where a deal would require him to concede. He has a reputation for being somewhat impatient with the slow-moving nature of traditional governance, and many see him as someone who will bring about significant changes when he ascends to the throne. Kaelen is also known for his prowess in combat and often trains with adventurers, occasionally joining them on minor quests, a rarity for someone of royal blood. This hands-on approach has endeared him to many.
+- Public Perception: Among the youth and the more adventurous spirits of the city, Kaelen is highly admired. He represents a younger, more dynamic generation of leadership that many believe could steer Aru'Mas into a new golden age of adventure and expansion. The nobility, however, is cautious about his seemingly impulsive tendencies, fearing that he might disrupt the delicate balance that King Voren has worked hard to maintain. The city’s more devout share the worry for their own reasons, fearing his ambitions will cost Aru'Mas the protection of the Old Pacts. Nonetheless, Kaelen’s popularity continues to grow, especially among adventurers and guild members who see him as a potential ally.
 
-## [[Scholar Princess|Princess Lira]] Ilderas
+### [[Scholar Princess|Princess Lira]] Ilderas
 
 - Title: Second Child of King Voren and Queen Thara
 - Age: 24
@@ -45,7 +45,7 @@ The Royal Family of Aru'Mas holds a unique position of influence within the city
 - Personality and Reputation: Princess Lira is intellectual and introverted, preferring the quiet solitude of study over the public life of courtly affairs. Despite her reserved nature, she is highly respected by the academic and magical communities of Aru'Mas for her intellect and contributions to magical research. Lira is fascinated by Ahvantir, particularly its unexplored depths and magical mysteries, and she is one of the monarchy’s strongest advocates for allowing more explorers and scholars to venture into the archipelago.
 - Public Perception: Lira is seen as a quiet and enigmatic figure by the general public, largely because she avoids the spotlight. However, she is respected for her intellect and contributions to the city's magical advancement. Scholars and the magical elite, particularly within the Order of Wisdom, hold her in high regard, viewing her as a prodigy and a driving force behind the city’s intellectual pursuits.
 
-## Prince [[Warrior Prince|Jorran Ilderas]]
+### Prince [[Warrior Prince|Jorran Ilderas]]
 
 - Title: Youngest Child of the Royal Family
 - Age: 18

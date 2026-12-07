@@ -18,11 +18,11 @@ Asgoraviel's form is both awe-inspiring and terrifying, reflecting his celestial
 
 ## The War on Aru’Mas
 
-## Arrival in Ahvantir
+### Arrival in Ahvantir
 
 Asgoraviel’s entry into Ahvantir tore through the spiritual fabric of the archipelago, causing widespread turmoil. Unlike other [[Usurpers]] who subtly infiltrate or manipulate the land, Asgoraviel descended in a blaze of light and fury, proclaiming himself the righteous ruler of Ahvantir. Declaring Aru’Mas a haven of corruption and chaos, he waged war on the city, intent on subjugating its people under his rigid, absolute rule.
 
-## The Conflict
+### The Conflict
 
 Asgoraviel’s war on Aru’Mas was long and brutal. His celestial legions, formed from corrupted spirits and mortals coerced into his service, assaulted the city’s defenses relentlessly. His forces wielded divine magic twisted into instruments of tyranny, striking fear into the hearts of even the bravest defenders.
 
@@ -30,46 +30,46 @@ The conflict reached its peak when a coalition of [[The Sunspear Legion|Legionna
 
 ## Asgoraviel’s Imprisonment
 
-## The Cavern of Chains
+### The Cavern of Chains
 
 The cavern where Asgoraviel is imprisoned lies beneath the [[Heartspire]], hidden behind layers of magical barriers and physical fortifications. Known as the Cavern of Chains, it is an imposing, otherworldly space suffused with oppressive energy.
 
 - The Seal: Asgoraviel is bound by runic chains crafted from [[Rune Steel]], etched with wards designed by the [[Order of Wisdom]] and reinforced by celestial magic. The chains pulse faintly, glowing brighter whenever the Archangel attempts to resist his bonds.
 - The Cage: Surrounding him is a gilded cage of magical origin, designed to suppress his divine aura and prevent him from influencing the outside world. The cage is guarded by elite members of the Runeguard, who rotate shifts to ensure constant vigilance.
 
-## The Role of the Order of Wisdom
+### The Role of the Order of Wisdom
 
 The Order of Wisdom is responsible for maintaining Asgoraviel’s imprisonment. Their scholars periodically inspect the seals, reinforcing the wards and ensuring that no cracks form in the bindings. This task is considered both an honor and a heavy burden, as prolonged exposure to Asgoraviel’s presence can lead to paranoia, nightmares, and even fanaticism.
 
-## The Role of the Runeguard
+### The Role of the Runeguard
 
 The Runeguard serves as Asgoraviel’s physical jailers, tasked with guarding the cavern and defending it against any who might seek to free or harm him. Only the most disciplined and loyal members are assigned to this duty, as Asgoraviel’s persuasive power is a constant threat.
 
 ## Legends and Rumors
 
-## The Chains That Weaken
+### The Chains That Weaken
 
 There is a persistent rumor that Asgoraviel’s bindings weaken whenever significant chaos or lawlessness occurs within Aru’Mas. Some believe this is evidence that his essence is tied to the city itself, feeding off the imbalance he perceives.
 
-## The Whispered Prophecies
+### The Whispered Prophecies
 
 It is said that Asgoraviel speaks in cryptic whispers to those who guard him, promising power and salvation in exchange for their aid. While most resist, there are tales of weaker-minded guards succumbing to his influence, vanishing into the city with no trace.
 
-## The Prophecy of Freedom
+### The Prophecy of Freedom
 
 An ancient prophecy, whispered among the more superstitious citizens, claims that Asgoraviel will one day break free during a time of great moral collapse in Aru’Mas. Some see this as a warning to uphold the city’s laws and values, while others fear it is an inevitable reckoning.
 
 ## Cultural and Political Impact
 
-## [[The Church of the Threefold Path]]
+### [[The Church of the Threefold Path]]
 
 The [[Order of Valor]] and Order of Wisdom hold differing views on Asgoraviel. While both agree on the necessity of his imprisonment, the Order of Valor sees him as a cautionary tale about the dangers of unchecked power, while the Order of Wisdom views him as a complex figure worthy of study, believing there may be lessons to glean from his fall.
 
-## The People’s Fear and Fascination
+### The People’s Fear and Fascination
 
 To the citizens of Aru’Mas, Asgoraviel is both a distant threat and a source of grim fascination. Stories of his war are told as cautionary tales, warning against hubris and tyranny. Some, however, see him as a misunderstood figure, a potential savior wrongfully condemned. This belief is rare but dangerous, as it has led to secret cults seeking to free him.
 
-## Political Tensions
+### Political Tensions
 
 The continued presence of Asgoraviel beneath the city is a point of contention for some factions. Critics argue that his imprisonment endangers Aru’Mas, believing he should be destroyed outright or exiled. Others, particularly scholars, argue that his bindings provide a unique opportunity to study celestial power and the nature of the Usurpers.
 

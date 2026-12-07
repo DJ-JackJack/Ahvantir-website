@@ -43,11 +43,11 @@ Legends tell of instances where Elira has appeared to travelers in the form of a
 
 ## Cultural and Spiritual Significance
 
-## A Symbol of Collective Responsibility
+### A Symbol of Collective Responsibility
 
 To the Fendfolk, Widow Elira is both a cautionary figure and a grim enforcer of the [[Law of Gyfting]], the cultural taboo against withholding aid from those in need. Her tale is often told to children to instill the importance of generosity and communal care.
 
-## Ritual Offerings
+### Ritual Offerings
 
 To appease Elira and protect their fields, farmers often leave offerings at the edges of their land, particularly before harvests. Common offerings include:
 
@@ -55,35 +55,35 @@ To appease Elira and protect their fields, farmers often leave offerings at the 
 - Milk or water
 - Woven charms representing abundance, often shaped like loaves of bread or full baskets
 
-## The Widow’s Harvest
+### The Widow’s Harvest
 
 In especially difficult years, some Fendfolk leave a portion of their first harvest in a secluded spot, believing that sharing even a small part of their bounty will appease Elira and ensure the rest of the harvest is plentiful.
 
 ## Legends and Tales
 
-## The Greedy Farmer
+### The Greedy Farmer
 
 A well-known tale recounts the fate of a farmer who hoarded his grain during a famine, refusing to share even with starving children. One morning, his fields were found completely barren, and his stored grain had turned to ash. That night, villagers heard Elira’s wailing louder than ever, and the farmer disappeared, leaving only his boots in the field where Elira had died.
 
-## The Silent Blessing
+### The Silent Blessing
 
 Another story tells of a widow who, despite having little for herself, shared her last loaf of bread with a stranger who appeared at her door. The next morning, her fields were brimming with golden wheat, and her livestock, once sickly, had recovered. Many believe the stranger was Elira, testing the widow’s generosity.
 
-## The Wandering Spirit
+### The Wandering Spirit
 
 On moonless nights, travelers in the Fend sometimes report seeing a gaunt woman wandering the fields, her head bowed as if in sorrow. Those who call out to her find themselves unable to move, their limbs heavy with dread. It is said that if the woman raises her head to meet your gaze, you will be cursed unless you leave an offering behind.
 
 ## Superstitions and Practices
 
-## Planting Rituals
+### Planting Rituals
 
 Before planting, many farmers sprinkle salt at the edges of their fields, believing it will ward off Elira’s curse and ensure a bountiful harvest.
 
-## The Widow’s Lament
+### The Widow’s Lament
 
 On nights when Elira’s wails are heard, families often gather together and share stories or meals. This act of unity is believed to ward off her influence, as she is less likely to curse those who care for one another.
 
-## Amends for Selfishness
+### Amends for Selfishness
 
 Those who fear they have drawn Elira’s ire often perform acts of public generosity, such as donating food or helping neighbors in need. These acts are thought to placate her and lift her curse.
 

@@ -11,20 +11,20 @@ The Usurper Detection and Response System is a critical element of [[Aru'Mas]]'s
 
 ## Detection Systems and How They Work
 
-## Arcane Resonance Array
+### Arcane Resonance Array
 
 The detection system is powered by an intricate network of magical sensors collectively known as the Arcane Resonance Array. These sensors are strategically embedded throughout the city, often disguised within architectural features such as streetlamps, statues, or decorative runes on walls.
 
 - Functionality: The array is attuned to the unique energy signatures of extraplanar entities. Usurpers emit a distinct type of magical resonance, which the sensors detect as soon as it begins to manifest.
 - Signal Processing: Once a signal is detected, it is relayed to a central control hub located in the [[Runeguard]] Citadel in the [[Heartspire]]. Advanced magical algorithms analyze the signal to determine its source, strength, and potential threat level.
 
-## The Leyline Amplifier Network
+### The Leyline Amplifier Network
 
 To ensure no corner of the city is left unmonitored, the Arcane Resonance Array is supported by the Leyline Amplifier Network, which channels energy from Ahvantir's natural ley lines to boost the sensitivity and range of the detection system. These amplifiers also help maintain the system's functionality during periods of high magical activity or interference.
 
 ## Response Protocols
 
-## Emergency Alerts
+### Emergency Alerts
 
 When a Usurper is detected, an immediate Red Alert is issued. This alert system has both magical and mundane components:
 
@@ -32,20 +32,20 @@ When a Usurper is detected, an immediate Red Alert is issued. This alert system 
 - Auditory Warnings: Sirens wail through the district, their pitch modulated to ensure clarity even in crowded and noisy areas.
 - Magical Markers: A subtle but visible shimmer outlines the affected area, helping Runeguard units identify the boundaries of the threat zone.
 
-## Deployment of Runeguard Units
+### Deployment of Runeguard Units
 
 The nearest standby units of the Runeguard are dispatched immediately to the location. These units are trained to:
 
 - Engage or Contain: Depending on the Usurper's nature, they will attempt to detain it peacefully or drive it back to its origin plane using magical suppression tools and combat techniques.
 - Minimize Collateral Damage: The Runeguard is tasked with prioritizing the safety of citizens and minimizing harm to infrastructure during engagements.
 
-## Backup Support
+### Backup Support
 
 If the detected Usurper proves too powerful, reinforcements are called in, including elite members of the [[Vanguard of Valor]] or specialized Runeguard casters capable of high-level banishment spells.
 
 ## Challenges and Potential Disruptions
 
-## False Alarms
+### False Alarms
 
 The system's high sensitivity occasionally leads to false alarms, which can cause significant disruptions:
 
@@ -53,7 +53,7 @@ The system's high sensitivity occasionally leads to false alarms, which can caus
 - Economic Impact: False alarms in busy districts like the Far-Farewell Market or [[Driftmoor Haven]] can temporarily halt trade and commerce, frustrating merchants and customers alike.
 - Strain on Resources: Each false alarm diverts valuable Runeguard resources that could be needed elsewhere, potentially leaving other parts of the city vulnerable.
 
-## Interference and Sabotage
+### Interference and Sabotage
 
 The detection system is not immune to tampering or failure:
 
@@ -63,11 +63,11 @@ The detection system is not immune to tampering or failure:
 
 ## Public Perception
 
-## Support and Appreciation
+### Support and Appreciation
 
 Many citizens view the system as a necessary safeguard against the chaos that Usurpers could bring. Stories of past Usurper incursions, such as Asgoraviel's failed siege, bolster public support for the system's existence and upkeep.
 
-## Criticism and Distrust
+### Criticism and Distrust
 
 However, not everyone sees the system in a positive light:
 

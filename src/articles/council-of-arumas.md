@@ -27,6 +27,8 @@ need not depend on a noble house for a bed.
 
 - **One member of the Royal Family.** Generally the ruling monarch, currently King [[Voren Ilderas]].
   The seat may be filled by another member of the family in the monarch's stead as circumstances require.
+  King Voren routinely sends [[Heir Apparent|Crown Prince Kaelen]] in his stead, which makes the heir a
+  familiar presence in the chamber without giving him a seat of his own.
 - **Two delegates from the Noble Houses.** These are not permanent appointments.
   The houses represented, and the individuals sent, are chosen by the ruling monarch before each meeting,
   and depend largely on the matter under discussion. A session on harbour tariffs and a session on wall

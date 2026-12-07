@@ -41,33 +41,33 @@ Arielle rarely interacts directly with people beyond guiding them. She does not 
 
 ## Cultural and Spiritual Significance
 
-## Symbol of Generosity and Sacrifice
+### Symbol of Generosity and Sacrifice
 
 Arielle’s story has become a parable about the importance of selflessness and community. Merchants and locals invoke her name when helping others, saying, “Arielle walks with those who give freely.”
 
-## The Lantern Ceremony
+### The Lantern Ceremony
 
 Once a year, the market hosts a Lantern Ceremony to honor Arielle’s sacrifice. Merchants light hundreds of lanterns, which are hung throughout the district to symbolize her guiding light. The ceremony includes a moment of silence, storytelling, and donations to aid the poor or displaced.
 
-## Merchants’ Offerings
+### Merchants’ Offerings
 
 Many market stalls keep small charms shaped like lanterns as a tribute to Arielle. Some vendors place offerings of fruit or bread near their stalls, believing it ensures her protection and goodwill.
 
 ## Legends and Superstitions
 
-## The Lantern’s Favor
+### The Lantern’s Favor
 
 It is said that those who follow Arielle’s light without hesitation will find themselves blessed with good fortune for the remainder of the day. This blessing often manifests as unexpected sales, finding lost items, or avoiding potential mishaps.
 
-## The Flickering Light
+### The Flickering Light
 
 When Arielle’s lantern light flickers rapidly, it is believed to be a warning of danger—either a looming fire, an accident, or even an act of theft. Merchants who see this sign often respond by double-checking their wares or taking precautions.
 
-## The Smoke Sigil
+### The Smoke Sigil
 
 Arielle is said to leave behind faint, smoky marks near the stalls of particularly kind or fair merchants. These marks are thought to bring prosperity and protection to the vendor, though they fade quickly and cannot be preserved.
 
-## The Rescued Child
+### The Rescued Child
 
 A persistent tale tells of a child who became lost in the market late at night and was found at dawn sitting near a glowing lantern that no one recognized. The child claimed a kind woman had led them there and told them to wait. To this day, some believe the story is proof of Arielle’s protective influence.
 

@@ -48,28 +48,7 @@ Queen Thara is beloved by the people of Aru'Mas. Her charitable work and frequen
 
 Queen Thara Ilderas is a beloved and influential figure in Aru'Mas, renowned for her compassion, diplomatic acumen, and dedication to the welfare of all the city’s citizens. Her strong partnerships with the nobility, merchants, and common folk alike have made her a key figure in maintaining peace and prosperity in the city. Through her tireless efforts in diplomacy, charity, and religious devotion, Thara has secured her place as not just a queen, but as a symbol of unity and harmony for Aru'Mas.
 
-## Relationships
-
-## Voren Ilderas
-
-Spouse (Vital)
-
-Towards Thara Ilderas
-
-5 5
-
-Honest
-
-## Thara Ilderas
-
-Spouse (Vital)
-
-Towards Voren Ilderas
-
-5 5
-
-Honest
-
+## Connections
 - Family: [[Ilderas Dynasty]]
 - Spouse: [[Voren Ilderas]]
 

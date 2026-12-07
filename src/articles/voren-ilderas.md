@@ -41,28 +41,7 @@ Despite his accomplishments, King Voren's reign has not been without challenges.
 
 King Voren Ilderas is a ruler defined by stability, prudence, and a deep sense of duty to his city. He is a monarch who values tradition and order above all else, ensuring that Aru'Mas remains a strong, independent multiversal hub. Though not without his critics, particularly among those eager for greater expansion into Ahvantir, Voren's reign has been marked by diplomacy and careful governance. His legacy will likely be one of cautious leadership and preservation, leaving Aru'Mas poised for future growth under the next generation of leadership.
 
-## Relationships
-
-## Voren Ilderas
-
-Spouse (Vital)
-
-Towards Thara Ilderas
-
-5 5
-
-Honest
-
-## Thara Ilderas
-
-Spouse (Vital)
-
-Towards Voren Ilderas
-
-5 5
-
-Honest
-
+## Connections
 - Family: [[Ilderas Dynasty]]
 - Spouse: [[Thara Ilderas]]
 

@@ -15,7 +15,7 @@ Hearthstone is a lively residential district that embodies the industrious and h
 
 ## District Layout
 
-## Upper Hearth
+### Upper Hearth
 
 The Upper Hearth, located on slightly elevated ground, is the more established and affluent section of Hearthstone.
 
@@ -27,7 +27,7 @@ The Upper Hearth, located on slightly elevated ground, is the more established a
   - The Hearth Square: A bustling plaza where neighbors gather for celebrations, markets, and public meetings.
   - Stonemason’s Guildhall: A modest but important building where skilled laborers coordinate work and apprenticeships, contributing to the district’s reputation for craftsmanship.
 
-## Lower Hearth
+### Lower Hearth
 
 The Lower Hearth, located south of the Spillway, has a grittier but no less vibrant character.
 
@@ -43,7 +43,7 @@ The Lower Hearth, located south of the Spillway, has a grittier but no less vibr
 
 ## Life in Hearthstone
 
-## The People
+### The People
 
 The residents of Hearthstone are defined by their industriousness, creativity, and strong community values.
 
@@ -51,32 +51,32 @@ The residents of Hearthstone are defined by their industriousness, creativity, a
 - Merchants and Vendors: The markets in both the Upper and Lower Hearth provide a livelihood for merchants who sell their goods to locals and travelers alike.
 - Families: Hearthstone is a family-oriented district, with many multi-generational households that take pride in their contributions to the community.
 
-## Daily Life
+### Daily Life
 
 - Morning Hustle: The day begins with the sounds of hammering, the clinking of tools, and the chatter of merchants setting up their stalls.
 - Evening Gatherings: At sunset, neighbors gather in public spaces to share meals, stories, and news, reinforcing the district’s strong sense of belonging.
 
 ## Subdistricts and Landmarks
 
-## The Hearthforge
+### The Hearthforge
 
 A small subdistrict within Upper Hearth, the Hearthforge is where many of the district’s artisans and craftspeople live and work. Blacksmiths, carpenters, and jewelers can be found here, their workshops bustling with activity. The Hearthforge Foundry, a communal forge, is a centerpiece of this area, providing tools and resources for local smiths.
 
-## The Riverbend Commons
+### The Riverbend Commons
 
 Located where the Lower Hearth meets the Spillway, the Riverbend Commons is a gathering place for residents of both sections. Its central feature is a modest but charming amphitheater used for performances, debates, and storytelling.
 
 ## Relationships with Other Districts
 
-## Temple Way
+### Temple Way
 
 Hearthstone’s proximity to Temple Way allows its residents to participate in the spiritual life of Aru’Mas. Many residents frequent the temples for blessings, healing, and guidance, and the district benefits from its connection to the [[Order of Harmony]].
 
-## Spireview
+### Spireview
 
 Hearthstone’s skilled laborers and artisans often work on contracts for the [[The Sunspear Legion|Sunspear Legion]] and other military operations in Spireview, creating weapons, armor, and other supplies.
 
-## The Spillway
+### The Spillway
 
 Despite its challenges, the Spillway’s proximity fosters a sense of solidarity among Hearthstone residents. Many families in the Lower Hearth share ties with Spillway inhabitants, and community efforts often focus on improving conditions for their struggling neighbors.
 

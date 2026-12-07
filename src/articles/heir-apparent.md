@@ -12,7 +12,7 @@ date_added: "2026-06-06"
 
 - Age: 29
 - Title: Crown Prince of Aru’Mas, Heir to the Throne
-- Role: Military Commander, Strategist, and key figure in the ruling council of Aru’Mas.
+- Role: Military Commander, Strategist, and the Crown’s usual delegate to the ruling council of Aru’Mas, where he sits in King Voren’s stead rather than in a seat of his own.
 
 ## Overview
 
@@ -32,7 +32,7 @@ Despite his martial prowess and strategic acumen, Kaelen’s rise has not been w
 
 Kaelen is a charismatic, bold, and driven leader, known for his confidence and ability to inspire loyalty among his followers. His approach to leadership is centered on strength, decisiveness, and strategic foresight. He believes that Aru’Mas’ survival and prosperity depend on its ability to project power, both within the city and across Ahvantir.
 
-Kaelen has a pragmatic and sometimes ruthless approach to decision-making. He values results over tradition, often favoring military solutions to conflicts that others might seek to resolve through diplomacy. He is willing to take risks, viewing caution as a weakness that could hinder the city’s potential. This mindset has made him a divisive figure within the ruling council, as well as among the citizens of Aru’Mas.
+Kaelen has a pragmatic and sometimes ruthless approach to decision-making. He values results over tradition, often favoring military solutions to conflicts that others might seek to resolve through diplomacy. He is willing to take risks, viewing caution as a weakness that could hinder the city’s potential. This mindset has made him a divisive figure within the ruling council, where King Voren routinely seats him in his own stead, as well as among the citizens of Aru’Mas.
 
 Despite his aggressive tactics, Kaelen is not without a sense of duty. He genuinely believes that his actions are necessary to ensure Aru’Mas’ safety and future. He sees himself as a protector of the city, willing to make difficult choices to safeguard its people and secure its place as a dominant force in the archipelago.
 
@@ -40,14 +40,14 @@ Despite his aggressive tactics, Kaelen is not without a sense of duty. He genuin
 
 Crown Prince Kaelen is admired by many in Aru’Mas for his martial prowess and unflinching dedication to the city’s defense. His willingness to lead from the front has earned him a reputation as a warrior-prince, someone who understands the dangers of Ahvantir and is not afraid to confront them directly.
 
-However, Kaelen’s aggressive strategies and focus on expansion have also made him a polarizing figure. While some view him as the strong leader the city needs, others see him as a potential destabilizer who risks violating the Old Pacts that protect Aru’Mas. His frequent clashes with High Priest Alabaster Sayn over spiritual policy have contributed to his controversial image, particularly among more spiritually minded citizens who fear that his ambitions could bring spiritual retaliation.
+However, Kaelen’s aggressive strategies and focus on expansion have also made him a polarizing figure, and the division falls along consistent lines. Among the city’s youth, its soldiers and its adventurers, his boldness reads as the resolve Aru’Mas needs. The nobility is wary of him, fearing that his impulsiveness could unsettle the balance King Voren has worked to maintain. So are the more spiritually minded citizens, who see a potential destabilizer who risks violating the Old Pacts that protect Aru’Mas, and who fear that his ambitions could bring spiritual retaliation. His frequent clashes with High Priest Alabaster Sayn over spiritual policy have contributed to that image.
 
 Among the city’s military and adventurers’ guilds, Kaelen is highly respected. He maintains strong relationships with groups like the Sunsworn Fellowship and the Stormwalkers, who align with his vision of strength and expansion. His presence on the battlefield, combined with his strategic decisions, has solidified his reputation as a capable commander and a symbol of Aru’Mas’ martial strength.
 
 ## Major Achievements and Contributions
 
 - The Battle of Varyss Ridge: One of Kaelen’s most notable victories, where he led the Sunspear Legion against a coalition of rogue spirits and bandits threatening the city’s northern borders. His tactical decisions and personal bravery on the front lines turned the tide of the battle, securing Aru’Mas’ northern trade routes and earning him widespread acclaim.
-- Fortification of the Wards: Kaelen has been a key proponent of strengthening the city’s defensive wards, working closely with the [[Runeguard]] to implement new arcane fortifications along the city’s perimeter. This initiative has made Aru’Mas more resilient to spiritual incursions, though it has also sparked debates over the potential impact on the city’s spiritual harmony.
+- Fortification of the Wards: Kaelen has been a key proponent of strengthening the city’s defensive wards, working closely with the [[Runeguard]] to implement new arcane fortifications along the city’s perimeter. His programme covers new ward lines only: restoring the older ones belongs to [[Scholar Princess|Princess Lira]]’s Arcane Restoration Initiative, and the physical walls and the garrisons holding them fall to [[Warrior Prince|Prince Jorran]]. This initiative has made Aru’Mas more resilient to spiritual incursions, though it has also sparked debates over the potential impact on the city’s spiritual harmony.
 - The Expansion Initiative: Kaelen has pushed for the Expansion Initiative, a series of plans aimed at extending Aru’Mas’ influence deeper into Ahvantir’s untamed regions. The initiative includes securing new trade routes, establishing fortified outposts, and negotiating alliances with powerful spirits. While these efforts have the potential to significantly increase Aru’Mas’ power, they also carry the risk of disrupting the Old Pacts.
 
 ## Relationship with the Royal Family
@@ -78,7 +78,7 @@ Crown Prince Kaelen’s leadership is defined by both impressive strengths and n
 ## Weaknesses
 
 - Over-Ambition: Kaelen’s relentless pursuit of expansion and dominance can sometimes cloud his judgment, leading him to underestimate spiritual risks or the potential fallout from breaking the Old Pacts. His impatience for results can make him dismissive of caution, creating tensions with more diplomatic figures like Alabaster Sayn.
-- Limited Diplomatic Skills: While Kaelen is a charismatic leader, his diplomatic skills are limited compared to his military prowess. He often struggles to navigate complex negotiations that require compromise, preferring direct action over prolonged diplomacy. This has led to friction with spiritual leaders and cautious factions within the city.
+- Refusal to Concede: Kaelen negotiates well from a position of strength. His standing with the adventurers’ guilds and the pacts the Expansion Initiative has secured with powerful spirits were both won where he held something the other party wanted. What he will not do is give ground. Negotiations that turn on compromise rather than exchange tend to end with him leaving the table, which is the root of his friction with the spiritual leadership and with the cautious factions within the city.
 - Family Tensions: Kaelen’s relationship with his father and younger brother is marked by unresolved tensions, particularly regarding their differing views on leadership. His perceived disdain for King Voren’s cautious approach and his critical attitude toward Jorran’s impulsiveness create internal conflicts within the royal family.
 
 ---

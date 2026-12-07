@@ -46,11 +46,11 @@ When not actively intervening, Varrick drifts silently through the harbor, watch
 
 ## Cultural and Spiritual Significance
 
-## Symbol of Justice
+### Symbol of Justice
 
 Varrick’s story has become a cautionary tale about the dangers of corruption and the importance of fairness. Sailors and merchants alike invoke his name to remind themselves to conduct business honestly, saying, “May Captain Varrick keep you honest.”
 
-## Offerings to the Captain
+### Offerings to the Captain
 
 To honor or appease Varrick, sailors often leave offerings at the water’s edge:
 
@@ -58,23 +58,23 @@ To honor or appease Varrick, sailors often leave offerings at the water’s edge
 - Coins: Tossed into the harbor as an offering for safe passage.
 - Lanterns: Lit on the docks in his memory, particularly on stormy nights.
 
-## The Harbor’s Guardian
+### The Harbor’s Guardian
 
 Despite his vengeful nature, Varrick is viewed as a protector of the harbor. His name is spoken with reverence, and his presence is seen as both a warning and a blessing. Many believe that as long as he lingers, Aru’Mas’s harbor will remain prosperous and safe from calamity.
 
 ## Legends and Tales
 
-## The Ghostly Warning
+### The Ghostly Warning
 
 One famous tale tells of a merchant captain who planned to betray her crew and sell them into slavery. On the eve of her plan, she was visited by Varrick, who appeared in her quarters and spoke a single word: “Remember.” Shaken, she confessed her plot to the crew and begged for forgiveness. That night, the storm that had threatened to capsize their ship suddenly abated, and they reached the harbor safely.
 
-## The Lost Cargo
+### The Lost Cargo
 
 In another story, a smuggler’s ship vanished without a trace, its crew and cargo swallowed by the sea. Days later, crates bearing the smuggler’s markings washed ashore, each one empty but for a single gold coin engraved with a crude image of a ship sinking beneath the waves. To this day, it is said that anyone who finds one of these coins is marked by Varrick’s curse.
 
 ## Superstitions and Practices
 
-## Avoiding Varrick’s Wrath
+### Avoiding Varrick’s Wrath
 
 To avoid provoking the captain’s spirit, sailors adhere to several customs:
 
@@ -82,7 +82,7 @@ To avoid provoking the captain’s spirit, sailors adhere to several customs:
 - Respect the Waves: Disrespecting the sea, such as polluting the water or mocking spirits, is thought to anger him.
 - Honoring Agreements: Keeping promises, particularly those made at sea, is seen as essential to earning Varrick’s favor.
 
-## The Lantern’s Glow
+### The Lantern’s Glow
 
 Dockworkers sometimes claim to see a faint lantern light moving across the harbor at night. This is interpreted as a sign that Varrick is patrolling the waters. Many take it as a good omen, believing it signifies that the harbor is under his watchful eye.
 

@@ -11,20 +11,20 @@ The Spillway is a densely packed district situated around the western gate of Ar
 
 ## District Layout
 
-## Architecture and Streets
+### Architecture and Streets
 
 - Crowded Tenements: Most of the Spillway’s residents live in overcrowded multi-story buildings, built from a patchwork of materials scavenged from other parts of the city or salvaged from the sea. These tenements are often shared by multiple families, creating tight-knit but cramped living conditions.
 - Makeshift Homes: On the fringes of the district, near where the city’s walls meet the untamed sprawl beyond, makeshift shacks and lean-tos serve as temporary shelters for the most vulnerable residents or new arrivals who have yet to find stable housing.
 - Narrow Alleys: The streets of the Spillway are a labyrinth of narrow passageways, many too small for carts or wagons. These alleys are alive with movement—children playing, merchants hawking their wares, and neighbors sharing news or lending a helping hand.
 
-## Markets and Public Spaces
+### Markets and Public Spaces
 
 - The Spillgate Commons: An open space near the western gate serves as the district’s main marketplace. Here, vendors sell affordable goods, including second-hand clothing, simple meals, and household essentials. The market is chaotic but vital, a lifeline for the district’s residents.
 - Community Corners: Impromptu gathering spaces form in small courtyards or intersections, where residents organize aid efforts, hold meetings, or simply socialize.
 
 ## Life in the Spillway
 
-## The Residents
+### The Residents
 
 The people of the Spillway are among the most resourceful and determined in Aru’Mas, their lives shaped by a combination of hardship and ingenuity.
 
@@ -32,18 +32,18 @@ The people of the Spillway are among the most resourceful and determined in Aru�
 - Street Vendors: A significant portion of the population relies on informal markets, selling handmade goods, simple meals, or services like sewing, repairs, or fortune-telling.
 - Families and Newcomers: The Spillway is home to large families who have lived there for generations, as well as newcomers seeking their first foothold in the city. The latter often arrive with little more than hope and ambition, making the Spillway a place of beginnings as much as struggle.
 
-## Daily Life
+### Daily Life
 
 - Morning Hustle: The day begins early in the Spillway, with the clatter of carts and the voices of merchants setting up their stalls. Workers leave for jobs in other districts, while children help their families with chores or errands.
 - Evening Gatherings: At night, the district’s alleys and courtyards glow with lantern light. Residents share meals, trade stories, and come together to celebrate small victories or support those in need.
 
 ## Challenges and Community Spirit
 
-## Economic Hardship
+### Economic Hardship
 
 The Spillway’s residents often struggle to make ends meet, relying on informal economies and community networks to survive. Many face food insecurity, lack of medical care, and the constant threat of eviction or displacement.
 
-## Community Initiatives
+### Community Initiatives
 
 Despite the city’s slow progress on promised reforms, the residents of the Spillway have taken matters into their own hands:
 
@@ -57,22 +57,22 @@ Despite the city’s slow progress on promised reforms, the residents of the Spi
 
 ## Culture and Identity
 
-## Expressions of Resilience
+### Expressions of Resilience
 
 The Spillway is a district of unpolished creativity and raw expression. Colorful murals, painted by local artists on tenement walls, tell stories of hope, struggle, and triumph. Music, both joyous and mournful, drifts through the streets, often accompanied by makeshift instruments.
 
-## Festivals and Traditions
+### Festivals and Traditions
 
 - The Lantern Vigil: On the longest night of the year, residents light lanterns and float them down the canals that run through the district, symbolizing hope and guidance for better days ahead.
 - Street Fairs: While not as extravagant as the festivals in wealthier districts, the Spillway’s street fairs showcase the ingenuity and pride of its residents, featuring performances, handmade goods, and food prepared with care.
 
 ## Perception of the Spillway
 
-## From Within
+### From Within
 
 To its residents, the Spillway is more than just a place of hardship—it is home. Its challenges foster strong bonds and a deep sense of community, with neighbors relying on one another for support and companionship.
 
-## From Outside
+### From Outside
 
 The Spillway is often viewed by other districts with a mix of pity and disdain. While some admire the residents’ resilience, others see the district as a blight on the city’s image. Efforts to improve the Spillway’s conditions are often undermined by bureaucratic delays or competing priorities.
 

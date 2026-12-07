@@ -53,11 +53,11 @@ On nights when all three moons—Miras, Toris, and Keltas—are visible in the s
 
 ## Legends and Tales
 
-## The Artist’s Redemption
+### The Artist’s Redemption
 
 One popular tale tells of a renowned artist who visited the Temple District and saw the Painted Child’s spectral work. Struck by the beauty and sorrow in the ephemeral drawings, the artist dedicated their life to nurturing young talent, founding an academy for orphans and street children in the child’s honor. It is said that the artist occasionally received ghostly inspirations for their work, which they attributed to the Painted Child.
 
-## The Lost Merchant
+### The Lost Merchant
 
 A less cheerful story recounts a merchant who ignored the Painted Child in life, refusing to offer food or warmth. Years later, after becoming wealthy, the merchant found their home inexplicably covered in ghostly drawings of starving children. Haunted by these images, the merchant gave away their fortune to help the poor. Only then did the drawings fade, leaving the merchant to live the rest of their days in quiet penance.
 

@@ -13,14 +13,14 @@ Despite their symbolic names, both the Shield and the Sword are highly offensive
 
 ## Design and Features
 
-## Unified Design with Complementary Roles
+### Unified Design with Complementary Roles
 
 The Shield and the Sword share an identical exterior design, with sleek, heavily reinforced hulls and a striking silhouette that conveys both strength and agility. While their roles are similar, subtle differences in their enchantments and weapon configurations allow them to adapt to a variety of threats.
 
 - The Shield: Slightly more defensively enchanted, the Shield is designed to intercept and neutralize threats that would endanger its charge vessel. Its wards are focused on absorbing magical attacks and deflecting incoming projectiles.
 - The Sword: Specializing in raw firepower, the Sword focuses on neutralizing threats before they can reach their target. Its enchantments enhance the range and power of its offensive weaponry.
 
-## Weaponry and Defenses
+### Weaponry and Defenses
 
 Both ships are equipped with formidable armaments, designed to protect the fleet from planar predators, pirates, and otherworldly threats:
 
@@ -29,7 +29,7 @@ Both ships are equipped with formidable armaments, designed to protect the fleet
 - Runic Reinforcements: Their hulls are reinforced with layers of [[Rune Steel]], making them highly resistant to both physical and magical attacks.
 - Defensive Wards: A network of enchantments creates an energy barrier around each ship, capable of absorbing powerful magical or kinetic impacts.
 
-## Complementary Coordination
+### Complementary Coordination
 
 The Shield and the Sword are often deployed in tandem, with the Shield focusing on protecting the charge vessel while the Sword takes the lead in neutralizing threats. Their crews are trained to coordinate seamlessly, ensuring that their combined efforts create an impenetrable defense.
 
@@ -52,7 +52,7 @@ Perhaps the most solemn role of these ships is their willingness to sacrifice th
 
 ## Crews and Command
 
-## Elite Personnel
+### Elite Personnel
 
 The Shield and the Sword are manned by some of the most loyal and skilled individuals in the Starleaper Fleet. Their crews are rigorously vetted, chosen not only for their combat prowess but also for their unwavering dedication to the fleet’s mission.
 
@@ -63,7 +63,7 @@ Key roles aboard these ships include:
 - Defensive Artificers: Mages who manage the ships’ defensive wards and energy barriers, adapting their enchantments to counter evolving threats.
 - Combat Teams: Highly trained warriors who engage in boarding actions or repel attackers attempting to breach the ship.
 
-## A Brotherhood of Heroes
+### A Brotherhood of Heroes
 
 The crews of the Shield and the Sword share a bond of camaraderie and purpose, viewing themselves as the unsung heroes of the fleet. Their willingness to face overwhelming odds to protect others has earned them a reputation for valor unmatched within the Starleaper Fleet.
 
@@ -81,11 +81,11 @@ Another well-known tale describes how the Sword single-handedly engaged a massiv
 
 ## Cultural Significance
 
-## In Aru’Mas
+### In Aru’Mas
 
 The Shield and the Sword are celebrated as symbols of duty and sacrifice. Their crews are viewed as living heroes, and their families are revered for their connection to such honored service. Ceremonies and festivals often include tributes to these vessels, particularly during the annual Day of Guardians, which commemorates their contributions to the city’s safety.
 
-## Across the Multiverse
+### Across the Multiverse
 
 For those who have been saved by these ships, the Shield and the Sword represent hope and protection. Their reputation as defenders of the vulnerable has spread far beyond Ahvantir, inspiring awe and gratitude among the multiverse’s countless worlds.
 

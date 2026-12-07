@@ -12,7 +12,7 @@ Nestled within the bustling district of [[Driftmoor Haven]], Wayfarer’s Wharf 
 
 ## The Wharf’s Unique Architecture
 
-## Floating Platforms
+### Floating Platforms
 
 The centerpiece of the Wharf is its floating platforms, immense structures of wood and enchanted metal that hover above the waterline. These platforms are suspended by a combination of [[Rune Steel]] tethers and gravity-defying enchantments, allowing them to adjust height depending on the size of the vessel being serviced.
 
@@ -21,11 +21,11 @@ The centerpiece of the Wharf is its floating platforms, immense structures of wo
 - Enchanted Stability:
   - The platforms hum faintly with magic, ensuring that they remain stable even under heavy loads. However, violent storms or magical interference can disrupt their balance, making work on the Wharf a high-risk endeavor.
 
-## Precarious Walkways
+### Precarious Walkways
 
 A network of rope bridges, suspended wooden walkways, and spiral staircases connects the floating platforms to the harbor below. These pathways sway gently with the wind, providing a thrilling (and sometimes terrifying) experience for those brave enough to traverse them.
 
-## Crane Towers and Loading Zones
+### Crane Towers and Loading Zones
 
 Massive cranes, operated both manually and magically, loom over the platforms, lifting goods and cargo from the ships to the bustling market below. These cranes are feats of ingenuity, blending mechanical design with arcane enhancements to handle the enormous weight of planar goods.
 
@@ -42,7 +42,7 @@ Wayfarer’s Wharf is a sensory overload, filled with the sights, sounds, and sm
 
 ## Life and Work on the Wharf
 
-## The Perilous Occupation
+### The Perilous Occupation
 
 Working on Wayfarer’s Wharf is not for the faint-hearted. Dockhands and sailors must contend with:
 
@@ -52,7 +52,7 @@ Working on Wayfarer’s Wharf is not for the faint-hearted. Dockhands and sailor
 
 Despite the dangers, many consider it a badge of honor to work on the Wharf. The camaraderie among its workers is strong, forged through shared hardship and the thrill of interacting with the unknown.
 
-## The Thrill of Trade
+### The Thrill of Trade
 
 Merchants and traders thrive in the Wharf’s high-energy environment. Goods from across the multiverse arrive daily, including:
 
@@ -62,21 +62,21 @@ Merchants and traders thrive in the Wharf’s high-energy environment. Goods fro
 
 ## Events and Legends
 
-## The Lantern Run
+### The Lantern Run
 
 A legendary race among dockworkers, the Lantern Run occurs whenever a new astral vessel arrives in port. Participants sprint across swaying walkways, delivering glowing signal lanterns to the cranes. The first to light all their designated lanterns wins, earning not only bragging rights but also a hefty prize from the [[Merchants Guild]].
 
-## The Phantom Ship
+### The Phantom Ship
 
 Stories circulate of a ghostly vessel that occasionally appears moored at one of the floating platforms. This Phantom Ship never unloads cargo, and its crew is said to be spectral figures clad in tattered cloaks. Workers claim that anyone who boards the ship vanishes without a trace.
 
 ## Cultural and Economic Significance
 
-## A Nexus of Opportunity
+### A Nexus of Opportunity
 
 Wayfarer’s Wharf is more than just a port; it’s a gateway to the multiverse. Its bustling trade fuels the economy of Driftmoor Haven, and its reputation as a hub for adventurers draws newcomers eager for work, riches, and glory.
 
-## Artistic Inspiration
+### Artistic Inspiration
 
 The Wharf is a frequent subject for the city’s artists and storytellers, who are captivated by its mix of beauty and danger. Paintings of towering astral ships and poems about daring dockworkers are popular in the [[Aurora Song District]].
 
